@@ -1,0 +1,6166 @@
+# sent_id = albner-test-0001
+# text = Mici nxorri nga rrethimi bashkëluftëtarët e tij në një betejë që shqiptarët e fituan .
+1	Mici	B-PER	B-PER	both
+2	nxorri	O	O	-
+3	nga	O	O	-
+4	rrethimi	O	O	-
+5	bashkëluftëtarët	O	O	-
+6	e	O	O	-
+7	tij	O	O	-
+8	në	O	O	-
+9	një	O	O	-
+10	betejë	O	O	-
+11	që	O	O	-
+12	shqiptarët	O	B-MISC	-
+13	e	O	O	-
+14	fituan	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0002
+# text = Për meritat kulturore në Shqipëri jepet urdhri që mban emrin e poetit kombëtar .
+1	Për	O	O	-
+2	meritat	O	O	-
+3	kulturore	O	O	-
+4	në	O	O	-
+5	Shqipëri	B-LOC	B-LOC	both
+6	jepet	O	O	-
+7	urdhri	O	O	-
+8	që	O	O	-
+9	mban	O	O	-
+10	emrin	O	O	-
+11	e	O	O	-
+12	poetit	O	O	-
+13	kombëtar	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0003
+# text = Tepelena është një vendbanim i hershëm që lidhet me ndërtimin e një kështjelle në shek VII .
+1	Tepelena	B-LOC	B-LOC	both
+2	është	O	O	-
+3	një	O	O	-
+4	vendbanim	O	O	-
+5	i	O	O	-
+6	hershëm	O	O	-
+7	që	O	O	-
+8	lidhet	O	O	-
+9	me	O	O	-
+10	ndërtimin	O	O	-
+11	e	O	O	-
+12	një	O	O	-
+13	kështjelle	O	O	-
+14	në	O	O	-
+15	shek	O	B-MISC	-
+16	VII	O	I-MISC	-
+17	.	O	O	-
+
+# sent_id = albner-test-0004
+# text = Në kohën e Micit , bajraktar ishte kushëriri i tij i dytë Halili i Binak Alisë .
+1	Në	O	O	-
+2	kohën	O	O	-
+3	e	O	O	-
+4	Micit	B-PER	B-PER	both
+5	,	O	O	-
+6	bajraktar	O	B-MISC	-
+7	ishte	O	O	-
+8	kushëriri	O	O	-
+9	i	O	O	-
+10	tij	O	O	-
+11	i	O	O	-
+12	dytë	O	O	-
+13	Halili	B-PER	B-PER	megi
+14	i	O	O	-
+15	Binak	B-PER	B-PER	megi
+16	Alisë	I-PER	I-PER	megi
+17	.	O	O	-
+
+# sent_id = albner-test-0005
+# text = Në vitet '90 Kadareja loboi për Kosovën dhe përkrahu bombardimet e NATO-s kundër Serbisë .
+1	Në	O	O	-
+2	vitet	O	O	-
+3	'90	O	O	-
+4	Kadareja	B-PER	B-PER	both
+5	loboi	O	O	-
+6	për	O	O	-
+7	Kosovën	B-LOC	B-LOC	both
+8	dhe	O	O	-
+9	përkrahu	O	O	-
+10	bombardimet	O	O	-
+11	e	O	O	-
+12	NATO-s	B-ORG	B-ORG	both
+13	kundër	O	O	-
+14	Serbisë	B-LOC	B-LOC	both
+15	.	O	O	-
+
+# sent_id = albner-test-0006
+# text = Argjentina është vendi i tetë më i madh në botë për nga sipërfaqja .
+1	Argjentina	B-LOC	B-LOC	both
+2	është	O	O	-
+3	vendi	O	O	-
+4	i	O	O	-
+5	tetë	O	O	-
+6	më	O	O	-
+7	i	O	O	-
+8	madh	O	O	-
+9	në	O	O	-
+10	botë	O	O	-
+11	për	O	O	-
+12	nga	O	O	-
+13	sipërfaqja	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0007
+# text = Krahas udhëheqësve të tjerë politikë e ushtarakë të Lidhjes luftoi për mbrojtjen e Plavës e Gucisë kundër forcave të Malit të Zi .
+1	Krahas	O	O	-
+2	udhëheqësve	O	O	-
+3	të	O	O	-
+4	tjerë	O	O	-
+5	politikë	O	O	-
+6	e	O	O	-
+7	ushtarakë	O	O	-
+8	të	O	O	-
+9	Lidhjes	B-ORG	B-ORG	both
+10	luftoi	O	O	-
+11	për	O	O	-
+12	mbrojtjen	O	O	-
+13	e	O	O	-
+14	Plavës	B-LOC	B-LOC	both
+15	e	O	O	-
+16	Gucisë	B-LOC	B-LOC	both
+17	kundër	O	O	-
+18	forcave	O	O	-
+19	të	O	O	-
+20	Malit	B-LOC	B-LOC	both
+21	të	I-LOC	I-LOC	both
+22	Zi	I-LOC	I-LOC	both
+23	.	O	O	-
+
+# sent_id = albner-test-0008
+# text = Klima e Shqipërisë ka ndryshime të mëdha nga një krahinë në tjetrën .
+1	Klima	O	O	-
+2	e	O	O	-
+3	Shqipërisë	B-LOC	B-LOC	both
+4	ka	O	O	-
+5	ndryshime	O	O	-
+6	të	O	O	-
+7	mëdha	O	O	-
+8	nga	O	O	-
+9	një	O	O	-
+10	krahinë	O	O	-
+11	në	O	O	-
+12	tjetrën	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0009
+# text = Pak vite më pas nisi të punonte avokat .
+1	Pak	O	O	-
+2	vite	O	O	-
+3	më	O	O	-
+4	pas	O	O	-
+5	nisi	O	O	-
+6	të	O	O	-
+7	punonte	O	O	-
+8	avokat	O	O	-
+9	.	O	O	-
+
+# sent_id = albner-test-0010
+# text = Mendohet se kjo qe e mundur në sajë të mbrojtjes nga vetë diktatori Enver Hoxha .
+1	Mendohet	O	O	-
+2	se	O	O	-
+3	kjo	O	O	-
+4	qe	O	O	-
+5	e	O	O	-
+6	mundur	O	O	-
+7	në	O	O	-
+8	sajë	O	O	-
+9	të	O	O	-
+10	mbrojtjes	O	O	-
+11	nga	O	O	-
+12	vetë	O	O	-
+13	diktatori	O	B-MISC	-
+14	Enver	B-PER	B-PER	both
+15	Hoxha	I-PER	I-PER	both
+16	.	O	O	-
+
+# sent_id = albner-test-0011
+# text = Taksonomia është fusha e cila studion marrëdhëniet e grupeve të ndryshme biologjike dhe i kategorizon ato në bazë të ngjashmërive ose ndryshimeve që shfaqin .
+1	Taksonomia	O	O	-
+2	është	O	O	-
+3	fusha	O	O	-
+4	e	O	O	-
+5	cila	O	O	-
+6	studion	O	O	-
+7	marrëdhëniet	O	O	-
+8	e	O	O	-
+9	grupeve	O	O	-
+10	të	O	O	-
+11	ndryshme	O	O	-
+12	biologjike	O	O	-
+13	dhe	O	O	-
+14	i	O	O	-
+15	kategorizon	O	O	-
+16	ato	O	O	-
+17	në	O	O	-
+18	bazë	O	O	-
+19	të	O	O	-
+20	ngjashmërive	O	O	-
+21	ose	O	O	-
+22	ndryshimeve	O	O	-
+23	që	O	O	-
+24	shfaqin	O	O	-
+25	.	O	O	-
+
+# sent_id = albner-test-0012
+# text = Ceremonia e varrimit u bë me 12 shkurt 1919 .
+1	Ceremonia	O	O	-
+2	e	O	O	-
+3	varrimit	O	O	-
+4	u	O	O	-
+5	bë	O	O	-
+6	me	O	O	-
+7	12	O	O	-
+8	shkurt	O	O	-
+9	1919	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0013
+# text = Për shembull , zhvillimi i teorisë së elektromagnetizmit çoi në krijimin e pajisjeve të shumta elektrike ( televizori , kompjuteri , pajisjet shtepiake ) .
+1	Për	O	O	-
+2	shembull	O	O	-
+3	,	O	O	-
+4	zhvillimi	O	O	-
+5	i	O	O	-
+6	teorisë	O	O	-
+7	së	O	O	-
+8	elektromagnetizmit	O	O	-
+9	çoi	O	O	-
+10	në	O	O	-
+11	krijimin	O	O	-
+12	e	O	O	-
+13	pajisjeve	O	O	-
+14	të	O	O	-
+15	shumta	O	O	-
+16	elektrike	O	O	-
+17	(	O	O	-
+18	televizori	O	O	-
+19	,	O	O	-
+20	kompjuteri	O	O	-
+21	,	O	O	-
+22	pajisjet	O	O	-
+23	shtepiake	O	O	-
+24	)	O	O	-
+25	.	O	O	-
+
+# sent_id = albner-test-0014
+# text = Njihet si poeti më i madh i Rilindjes Kombëtare , hartues tekstesh , përkthyesi i parë i pjesëve të Kuranit në gjuhë shqipe dhe veprimtar i shquar i arsimit kombëtar shqiptar .
+1	Njihet	O	O	-
+2	si	O	O	-
+3	poeti	O	O	-
+4	më	O	O	-
+5	i	O	O	-
+6	madh	O	O	-
+7	i	O	O	-
+8	Rilindjes	O	B-MISC	-
+9	Kombëtare	O	I-MISC	-
+10	,	O	O	-
+11	hartues	O	O	-
+12	tekstesh	O	O	-
+13	,	O	O	-
+14	përkthyesi	O	O	-
+15	i	O	O	-
+16	parë	O	O	-
+17	i	O	O	-
+18	pjesëve	O	O	-
+19	të	O	O	-
+20	Kuranit	O	B-MISC	-
+21	në	O	O	-
+22	gjuhë	O	B-MISC	-
+23	shqipe	O	I-MISC	-
+24	dhe	O	O	-
+25	veprimtar	O	O	-
+26	i	O	O	-
+27	shquar	O	O	-
+28	i	O	O	-
+29	arsimit	O	O	-
+30	kombëtar	O	O	-
+31	shqiptar	O	B-MISC	-
+32	.	O	O	-
+
+# sent_id = albner-test-0015
+# text = Metoda shkencore përdor arsyetime a priori ose a posteriori .
+1	Metoda	O	O	-
+2	shkencore	O	O	-
+3	përdor	O	O	-
+4	arsyetime	O	O	-
+5	a	O	O	-
+6	priori	O	O	-
+7	ose	O	O	-
+8	a	O	O	-
+9	posteriori	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0016
+# text = Ai lindi në fshatin Frashër të Vilajetit të Janinës ( sot në rrethin e Përmetit ) .
+1	Ai	O	O	-
+2	lindi	O	O	-
+3	në	O	O	-
+4	fshatin	O	O	-
+5	Frashër	B-LOC	B-LOC	both
+6	të	O	O	-
+7	Vilajetit	O	B-LOC	-
+8	të	O	I-LOC	-
+9	Janinës	B-LOC	I-LOC	both
+10	(	O	O	-
+11	sot	O	O	-
+12	në	O	O	-
+13	rrethin	O	B-LOC	-
+14	e	O	I-LOC	-
+15	Përmetit	B-LOC	I-LOC	both
+16	)	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0017
+# text = Asim Vokshi ( Gjakovë , 1909 - Spanjë , 4 tetor 1937 ) ka qenë ushtarak , pjesë e Grupit Komunist të Tiranës .
+1	Asim	B-PER	B-PER	both
+2	Vokshi	I-PER	I-PER	both
+3	(	O	O	-
+4	Gjakovë	B-LOC	B-LOC	both
+5	,	O	O	-
+6	1909	O	O	-
+7	-	O	O	-
+8	Spanjë	B-LOC	B-LOC	both
+9	,	O	O	-
+10	4	O	O	-
+11	tetor	O	O	-
+12	1937	O	O	-
+13	)	O	O	-
+14	ka	O	O	-
+15	qenë	O	O	-
+16	ushtarak	O	O	-
+17	,	O	O	-
+18	pjesë	O	O	-
+19	e	O	O	-
+20	Grupit	B-ORG	B-ORG	both
+21	Komunist	I-ORG	I-ORG	both
+22	të	I-ORG	I-ORG	both
+23	Tiranës	I-ORG	I-ORG	both
+24	.	O	O	-
+
+# sent_id = albner-test-0018
+# text = Nëntori ka 30 ditë .
+1	Nëntori	O	O	-
+2	ka	O	O	-
+3	30	O	O	-
+4	ditë	O	O	-
+5	.	O	O	-
+
+# sent_id = albner-test-0019
+# text = Mori pjesë gjallërisht në Lëvizjen e qershorit duke lëvizur në zonën e Malësisë së Gjakovës .
+1	Mori	O	O	-
+2	pjesë	O	O	-
+3	gjallërisht	O	O	-
+4	në	O	O	-
+5	Lëvizjen	O	B-MISC	-
+6	e	O	I-MISC	-
+7	qershorit	O	I-MISC	-
+8	duke	O	O	-
+9	lëvizur	O	O	-
+10	në	O	O	-
+11	zonën	O	O	-
+12	e	O	O	-
+13	Malësisë	B-LOC	B-LOC	both
+14	së	I-LOC	I-LOC	both
+15	Gjakovës	I-LOC	I-LOC	both
+16	.	O	O	-
+
+# sent_id = albner-test-0020
+# text = Terminali kryesor i vendit është në Durrës .
+1	Terminali	O	O	-
+2	kryesor	O	O	-
+3	i	O	O	-
+4	vendit	O	O	-
+5	është	O	O	-
+6	në	O	O	-
+7	Durrës	B-LOC	B-LOC	both
+8	.	O	O	-
+
+# sent_id = albner-test-0021
+# text = Më 1892 i paraqiti Sulltan Abdyl Hamidit një memorandum , i cili propozonte ndër të tjera federalizimin e Rumelisë .
+1	Më	O	O	-
+2	1892	O	O	-
+3	i	O	O	-
+4	paraqiti	O	O	-
+5	Sulltan	O	B-PER	-
+6	Abdyl	B-PER	I-PER	both
+7	Hamidit	I-PER	I-PER	both
+8	një	O	O	-
+9	memorandum	O	O	-
+10	,	O	O	-
+11	i	O	O	-
+12	cili	O	O	-
+13	propozonte	O	O	-
+14	ndër	O	O	-
+15	të	O	O	-
+16	tjera	O	O	-
+17	federalizimin	O	B-MISC	-
+18	e	O	I-MISC	-
+19	Rumelisë	B-LOC	I-MISC	both
+20	.	O	O	-
+
+# sent_id = albner-test-0022
+# text = U krijua Lidhja Shqiptare e Prizrenit e njohur më shpesh sot si Lidhja e Prizrenit .
+1	U	O	O	-
+2	krijua	O	O	-
+3	Lidhja	B-ORG	B-ORG	both
+4	Shqiptare	I-ORG	I-ORG	both
+5	e	I-ORG	I-ORG	both
+6	Prizrenit	I-ORG	I-ORG	both
+7	e	O	O	-
+8	njohur	O	O	-
+9	më	O	O	-
+10	shpesh	O	O	-
+11	sot	O	O	-
+12	si	O	O	-
+13	Lidhja	B-ORG	B-ORG	both
+14	e	I-ORG	I-ORG	both
+15	Prizrenit	I-ORG	I-ORG	both
+16	.	O	O	-
+
+# sent_id = albner-test-0023
+# text = Zë vend themelor si përkthyes dhe përpilues i librit të parë të botuar si dhe përkthimit të parë në gjuhën shqipe , një libër liturgjik kishtar i titulluar `` Meshari '' .
+1	Zë	O	O	-
+2	vend	O	O	-
+3	themelor	O	O	-
+4	si	O	O	-
+5	përkthyes	O	O	-
+6	dhe	O	O	-
+7	përpilues	O	O	-
+8	i	O	O	-
+9	librit	O	O	-
+10	të	O	O	-
+11	parë	O	O	-
+12	të	O	O	-
+13	botuar	O	O	-
+14	si	O	O	-
+15	dhe	O	O	-
+16	përkthimit	O	O	-
+17	të	O	O	-
+18	parë	O	O	-
+19	në	O	O	-
+20	gjuhën	O	B-MISC	-
+21	shqipe	O	I-MISC	-
+22	,	O	O	-
+23	një	O	O	-
+24	libër	O	O	-
+25	liturgjik	O	O	-
+26	kishtar	O	O	-
+27	i	O	O	-
+28	titulluar	O	O	-
+29	``	O	O	-
+30	Meshari	O	B-MISC	-
+31	''	O	O	-
+32	.	O	O	-
+
+# sent_id = albner-test-0024
+# text = Ai thuhet se sfidoi realizmin socialist me realizëm subjektiv .
+1	Ai	O	O	-
+2	thuhet	O	O	-
+3	se	O	O	-
+4	sfidoi	O	O	-
+5	realizmin	O	B-MISC	-
+6	socialist	O	I-MISC	-
+7	me	O	O	-
+8	realizëm	O	O	-
+9	subjektiv	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0025
+# text = Me Triumfin e Legalitetit , Kelmendi emigroi në Bari , Brindisi dhe më pas në Vjenë , dhe Kosovë .
+1	Me	O	O	-
+2	Triumfin	O	O	-
+3	e	O	O	-
+4	Legalitetit	O	B-MISC	-
+5	,	O	O	-
+6	Kelmendi	B-PER	B-PER	both
+7	emigroi	O	O	-
+8	në	O	O	-
+9	Bari	B-LOC	B-LOC	both
+10	,	O	O	-
+11	Brindisi	B-LOC	B-LOC	both
+12	dhe	O	O	-
+13	më	O	O	-
+14	pas	O	O	-
+15	në	O	O	-
+16	Vjenë	B-LOC	B-LOC	both
+17	,	O	O	-
+18	dhe	O	O	-
+19	Kosovë	B-LOC	B-LOC	both
+20	.	O	O	-
+
+# sent_id = albner-test-0026
+# text = Ishte i biri i Sulë Kelmendit .
+1	Ishte	O	O	-
+2	i	O	O	-
+3	biri	O	O	-
+4	i	O	O	-
+5	Sulë	B-PER	B-PER	both
+6	Kelmendit	I-PER	I-PER	both
+7	.	O	O	-
+
+# sent_id = albner-test-0027
+# text = Vepra e parë e Barletit është `` Rrethimi i Shkodrës '' e shkruar në gjuhën latine .
+1	Vepra	O	O	-
+2	e	O	O	-
+3	parë	O	O	-
+4	e	O	O	-
+5	Barletit	B-PER	B-PER	both
+6	është	O	O	-
+7	``	O	O	-
+8	Rrethimi	O	B-MISC	-
+9	i	O	I-MISC	-
+10	Shkodrës	B-LOC	I-MISC	both
+11	''	O	O	-
+12	e	O	O	-
+13	shkruar	O	O	-
+14	në	O	O	-
+15	gjuhën	O	B-MISC	-
+16	latine	O	I-MISC	-
+17	.	O	O	-
+
+# sent_id = albner-test-0028
+# text = Mori pjesë , si komandant ushtarak , në krye të forcave të Lidhjes në aksionin e Gjakovës , në shtator 1878 kundër Mehmet Ali Pashës .
+1	Mori	O	O	-
+2	pjesë	O	O	-
+3	,	O	O	-
+4	si	O	O	-
+5	komandant	O	B-MISC	-
+6	ushtarak	O	I-MISC	-
+7	,	O	O	-
+8	në	O	O	-
+9	krye	O	O	-
+10	të	O	O	-
+11	forcave	O	O	-
+12	të	O	O	-
+13	Lidhjes	B-ORG	B-ORG	both
+14	në	O	O	-
+15	aksionin	O	B-MISC	-
+16	e	O	I-MISC	-
+17	Gjakovës	B-LOC	I-MISC	both
+18	,	O	O	-
+19	në	O	O	-
+20	shtator	O	O	-
+21	1878	O	O	-
+22	kundër	O	O	-
+23	Mehmet	B-PER	B-PER	both
+24	Ali	I-PER	I-PER	both
+25	Pashës	O	I-PER	-
+26	.	O	O	-
+
+# sent_id = albner-test-0029
+# text = Në vitin 1856 kaloi në Shkodër si përkthyes në shërbim të administratës lokale .
+1	Në	O	O	-
+2	vitin	O	O	-
+3	1856	O	O	-
+4	kaloi	O	O	-
+5	në	O	O	-
+6	Shkodër	B-LOC	B-LOC	both
+7	si	O	O	-
+8	përkthyes	O	O	-
+9	në	O	O	-
+10	shërbim	O	O	-
+11	të	O	O	-
+12	administratës	O	B-ORG	-
+13	lokale	O	I-ORG	-
+14	.	O	O	-
+
+# sent_id = albner-test-0030
+# text = Filozofia e mëvonshme moderne zakonisht konsiderohet të ketë filluar me filozofinë e Immanuel Kantit në fillimin e shekullit XIX .
+1	Filozofia	O	O	-
+2	e	O	O	-
+3	mëvonshme	O	O	-
+4	moderne	O	O	-
+5	zakonisht	O	O	-
+6	konsiderohet	O	O	-
+7	të	O	O	-
+8	ketë	O	O	-
+9	filluar	O	O	-
+10	me	O	O	-
+11	filozofinë	O	O	-
+12	e	O	O	-
+13	Immanuel	B-PER	B-PER	both
+14	Kantit	I-PER	I-PER	both
+15	në	O	O	-
+16	fillimin	O	O	-
+17	e	O	O	-
+18	shekullit	O	B-MISC	-
+19	XIX	O	I-MISC	-
+20	.	O	O	-
+
+# sent_id = albner-test-0031
+# text = Për këtë qëllim Toptani bashkëpunoi edhe me Serbinë dhe Greqinë .
+1	Për	O	O	-
+2	këtë	O	O	-
+3	qëllim	O	O	-
+4	Toptani	B-PER	B-PER	both
+5	bashkëpunoi	O	O	-
+6	edhe	O	O	-
+7	me	O	O	-
+8	Serbinë	B-ORG	B-LOC	megi
+9	dhe	O	O	-
+10	Greqinë	B-ORG	B-LOC	megi
+11	.	O	O	-
+
+# sent_id = albner-test-0032
+# text = Në tetor të 1863 pasi qe graduar nëpunës i gradës së tretë , Pashko Vasa u kthye në Stamboll ku punoi stazhier për zyrën e korrespondencës me vendet e huaja .
+1	Në	O	O	-
+2	tetor	O	O	-
+3	të	O	O	-
+4	1863	O	O	-
+5	pasi	O	O	-
+6	qe	O	O	-
+7	graduar	O	O	-
+8	nëpunës	O	O	-
+9	i	O	O	-
+10	gradës	O	O	-
+11	së	O	O	-
+12	tretë	O	O	-
+13	,	O	O	-
+14	Pashko	B-PER	B-PER	both
+15	Vasa	I-PER	I-PER	both
+16	u	O	O	-
+17	kthye	O	O	-
+18	në	O	O	-
+19	Stamboll	B-LOC	B-LOC	both
+20	ku	O	O	-
+21	punoi	O	O	-
+22	stazhier	O	O	-
+23	për	O	O	-
+24	zyrën	O	B-ORG	-
+25	e	O	I-ORG	-
+26	korrespondencës	O	I-ORG	-
+27	me	O	O	-
+28	vendet	O	O	-
+29	e	O	O	-
+30	huaja	O	O	-
+31	.	O	O	-
+
+# sent_id = albner-test-0033
+# text = Kontributi i tij numron 22 vepra të shtrira në 4 gjuhë , duke filluar me turqishten , persishten , greqishten dhe shqipen .
+1	Kontributi	O	O	-
+2	i	O	O	-
+3	tij	O	O	-
+4	numron	O	O	-
+5	22	O	O	-
+6	vepra	O	O	-
+7	të	O	O	-
+8	shtrira	O	O	-
+9	në	O	O	-
+10	4	O	O	-
+11	gjuhë	O	O	-
+12	,	O	O	-
+13	duke	O	O	-
+14	filluar	O	O	-
+15	me	O	O	-
+16	turqishten	O	B-MISC	-
+17	,	O	O	-
+18	persishten	O	B-MISC	-
+19	,	O	O	-
+20	greqishten	O	B-MISC	-
+21	dhe	O	O	-
+22	shqipen	O	B-MISC	-
+23	.	O	O	-
+
+# sent_id = albner-test-0034
+# text = I braktisur më në fund edhe nga të bijtë dhe sundimtarë të tjerë krahinorë , Ali Pashë Tepelena bëri një qëndresë këmbëngulëse .
+1	I	O	O	-
+2	braktisur	O	O	-
+3	më	O	O	-
+4	në	O	O	-
+5	fund	O	O	-
+6	edhe	O	O	-
+7	nga	O	O	-
+8	të	O	O	-
+9	bijtë	O	O	-
+10	dhe	O	O	-
+11	sundimtarë	O	O	-
+12	të	O	O	-
+13	tjerë	O	O	-
+14	krahinorë	O	O	-
+15	,	O	O	-
+16	Ali	B-PER	B-PER	both
+17	Pashë	I-PER	I-PER	both
+18	Tepelena	I-PER	I-PER	both
+19	bëri	O	O	-
+20	një	O	O	-
+21	qëndresë	O	O	-
+22	këmbëngulëse	O	O	-
+23	.	O	O	-
+
+# sent_id = albner-test-0035
+# text = Radët qenë zhvendosur nga Morea në shekullin e XVI , saktësisht nga Koroni .
+1	Radët	B-PER	B-PER	megi
+2	qenë	O	O	-
+3	zhvendosur	O	O	-
+4	nga	O	O	-
+5	Morea	B-LOC	B-LOC	both
+6	në	O	O	-
+7	shekullin	O	B-MISC	-
+8	e	O	I-MISC	-
+9	XVI	O	I-MISC	-
+10	,	O	O	-
+11	saktësisht	O	O	-
+12	nga	O	O	-
+13	Koroni	B-LOC	B-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0036
+# text = Qe ndër nismëtarët për vetëdijësimin e shqiptarëve të trevave të Gucisë , Plavës dhe Rrugovës që të merreshin vesh për rrezikun që u kanosej nga Traktati i Shën Stefanit .
+1	Qe	O	O	-
+2	ndër	O	O	-
+3	nismëtarët	O	O	-
+4	për	O	O	-
+5	vetëdijësimin	O	O	-
+6	e	O	O	-
+7	shqiptarëve	O	B-MISC	-
+8	të	O	O	-
+9	trevave	O	O	-
+10	të	O	O	-
+11	Gucisë	B-LOC	B-LOC	both
+12	,	O	O	-
+13	Plavës	B-LOC	B-LOC	both
+14	dhe	O	O	-
+15	Rrugovës	B-LOC	B-LOC	both
+16	që	O	O	-
+17	të	O	O	-
+18	merreshin	O	O	-
+19	vesh	O	O	-
+20	për	O	O	-
+21	rrezikun	O	O	-
+22	që	O	O	-
+23	u	O	O	-
+24	kanosej	O	O	-
+25	nga	O	O	-
+26	Traktati	O	B-MISC	-
+27	i	O	I-MISC	-
+28	Shën	B-LOC	I-MISC	alex
+29	Stefanit	I-LOC	I-MISC	alex
+30	.	O	O	-
+
+# sent_id = albner-test-0037
+# text = U lind më 1828 në Plavë ose në Guci , i biri i Hasan ose Hysen bëj Shabanagës .
+1	U	O	O	-
+2	lind	O	O	-
+3	më	O	O	-
+4	1828	O	O	-
+5	në	O	O	-
+6	Plavë	B-LOC	B-LOC	both
+7	ose	O	O	-
+8	në	O	O	-
+9	Guci	B-LOC	B-LOC	both
+10	,	O	O	-
+11	i	O	O	-
+12	biri	O	O	-
+13	i	O	O	-
+14	Hasan	B-PER	B-PER	both
+15	ose	O	O	-
+16	Hysen	B-PER	B-PER	both
+17	bëj	I-PER	I-PER	both
+18	Shabanagës	I-PER	I-PER	both
+19	.	O	O	-
+
+# sent_id = albner-test-0038
+# text = Meshari është botuar me alfabetin latin të tipit gjysmëgotik , i zakonshëm në atë kohë në Italinë veriore .
+1	Meshari	O	B-MISC	-
+2	është	O	O	-
+3	botuar	O	O	-
+4	me	O	O	-
+5	alfabetin	O	O	-
+6	latin	O	B-MISC	-
+7	të	O	O	-
+8	tipit	O	O	-
+9	gjysmëgotik	O	B-MISC	-
+10	,	O	O	-
+11	i	O	O	-
+12	zakonshëm	O	O	-
+13	në	O	O	-
+14	atë	O	O	-
+15	kohë	O	O	-
+16	në	O	O	-
+17	Italinë	B-LOC	B-LOC	both
+18	veriore	O	I-LOC	-
+19	.	O	O	-
+
+# sent_id = albner-test-0039
+# text = Kadareja u lind më 28 janar 1936 në lagjen Palorto të Gjirokastrës ,
+1	Kadareja	B-PER	B-PER	both
+2	u	O	O	-
+3	lind	O	O	-
+4	më	O	O	-
+5	28	O	O	-
+6	janar	O	O	-
+7	1936	O	O	-
+8	në	O	O	-
+9	lagjen	O	B-LOC	-
+10	Palorto	B-LOC	I-LOC	megi
+11	të	O	O	-
+12	Gjirokastrës	B-LOC	B-LOC	megi
+13	,	O	O	-
+
+# sent_id = albner-test-0040
+# text = Letërsia e Ismail Kadaresë pas vitit 1990 bart të njëjtat tipare thelbësore të asaj të mëparshme .
+1	Letërsia	O	O	-
+2	e	O	O	-
+3	Ismail	B-PER	B-PER	both
+4	Kadaresë	I-PER	I-PER	both
+5	pas	O	O	-
+6	vitit	O	O	-
+7	1990	O	O	-
+8	bart	O	O	-
+9	të	O	O	-
+10	njëjtat	O	O	-
+11	tipare	O	O	-
+12	thelbësore	O	O	-
+13	të	O	O	-
+14	asaj	O	O	-
+15	të	O	O	-
+16	mëparshme	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0041
+# text = Këshilli e caktoi ministër pa portofol të qeverisë dhe komandant të përgjithshëm te forcave të armatosura .
+1	Këshilli	O	B-ORG	-
+2	e	O	O	-
+3	caktoi	O	O	-
+4	ministër	O	O	-
+5	pa	O	O	-
+6	portofol	O	O	-
+7	të	O	O	-
+8	qeverisë	O	B-ORG	-
+9	dhe	O	O	-
+10	komandant	O	O	-
+11	të	O	O	-
+12	përgjithshëm	O	O	-
+13	te	O	O	-
+14	forcave	O	O	-
+15	të	O	O	-
+16	armatosura	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0042
+# text = Agolli u bë poeti i tokës dhe i dashurisë , shkrimtari i filozofisë dhe i dhimbjes njerëzore .
+1	Agolli	B-PER	B-LOC	both
+2	u	O	O	-
+3	bë	O	O	-
+4	poeti	O	O	-
+5	i	O	O	-
+6	tokës	O	O	-
+7	dhe	O	O	-
+8	i	O	O	-
+9	dashurisë	O	O	-
+10	,	O	O	-
+11	shkrimtari	O	O	-
+12	i	O	O	-
+13	filozofisë	O	O	-
+14	dhe	O	O	-
+15	i	O	O	-
+16	dhimbjes	O	O	-
+17	njerëzore	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0043
+# text = I ati u vra kur Aliu qe nëntë apo dhjetë vjeç dhe ai u rrit nga e ëma .
+1	I	O	O	-
+2	ati	O	O	-
+3	u	O	O	-
+4	vra	O	O	-
+5	kur	O	O	-
+6	Aliu	B-PER	B-PER	both
+7	qe	O	O	-
+8	nëntë	O	O	-
+9	apo	O	O	-
+10	dhjetë	O	O	-
+11	vjeç	O	O	-
+12	dhe	O	O	-
+13	ai	O	O	-
+14	u	O	O	-
+15	rrit	O	O	-
+16	nga	O	O	-
+17	e	O	O	-
+18	ëma	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0044
+# text = Luftoi edhe kundra serbëve gjatë Luftës së Parë Ballkanike .
+1	Luftoi	O	O	-
+2	edhe	O	O	-
+3	kundra	O	O	-
+4	serbëve	O	B-MISC	-
+5	gjatë	O	O	-
+6	Luftës	O	B-MISC	-
+7	së	O	I-MISC	-
+8	Parë	O	I-MISC	-
+9	Ballkanike	O	I-MISC	-
+10	.	O	O	-
+
+# sent_id = albner-test-0045
+# text = Naumi student mori pjesë në revoltat e 1821 të Vllahisë e Moldavisë .
+1	Naumi	B-PER	B-PER	both
+2	student	O	O	-
+3	mori	O	O	-
+4	pjesë	O	O	-
+5	në	O	O	-
+6	revoltat	O	O	-
+7	e	O	O	-
+8	1821	O	O	-
+9	të	O	O	-
+10	Vllahisë	B-LOC	B-LOC	both
+11	e	O	O	-
+12	Moldavisë	B-LOC	B-LOC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0046
+# text = Qysh në moshë të njomë ungji e çoi nipin e tij te kolegji i françeskanëve në Çiprovec .
+1	Qysh	O	O	-
+2	në	O	O	-
+3	moshë	O	O	-
+4	të	O	O	-
+5	njomë	O	O	-
+6	ungji	O	O	-
+7	e	O	O	-
+8	çoi	O	O	-
+9	nipin	O	O	-
+10	e	O	O	-
+11	tij	O	O	-
+12	te	O	O	-
+13	kolegji	O	B-ORG	-
+14	i	O	I-ORG	-
+15	françeskanëve	O	I-ORG	-
+16	në	O	O	-
+17	Çiprovec	B-LOC	B-LOC	both
+18	.	O	O	-
+
+# sent_id = albner-test-0047
+# text = Vepra e dytë dhe më e plotë e Barletit , me të cilën u bë i famshëm , është `` Historia e Skënderbeut ''
+1	Vepra	O	O	-
+2	e	O	O	-
+3	dytë	O	O	-
+4	dhe	O	O	-
+5	më	O	O	-
+6	e	O	O	-
+7	plotë	O	O	-
+8	e	O	O	-
+9	Barletit	B-PER	B-PER	both
+10	,	O	O	-
+11	me	O	O	-
+12	të	O	O	-
+13	cilën	O	O	-
+14	u	O	O	-
+15	bë	O	O	-
+16	i	O	O	-
+17	famshëm	O	O	-
+18	,	O	O	-
+19	është	O	O	-
+20	``	O	O	-
+21	Historia	O	B-MISC	-
+22	e	O	I-MISC	-
+23	Skënderbeut	B-PER	I-MISC	megi
+24	''	O	O	-
+
+# sent_id = albner-test-0048
+# text = Për këtë vepër Barleti u mbështet tek dëshmitë e të tjerëve .
+1	Për	O	O	-
+2	këtë	O	O	-
+3	vepër	O	O	-
+4	Barleti	B-PER	B-PER	both
+5	u	O	O	-
+6	mbështet	O	O	-
+7	tek	O	O	-
+8	dëshmitë	O	O	-
+9	e	O	O	-
+10	të	O	O	-
+11	tjerëve	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0049
+# text = Fushat gjenden kryesisht përgjatë lumenjve kryesore si : Vjosë , Devoll , Osum , Shkumbin , Erzen , Mat e Drin .
+1	Fushat	O	O	-
+2	gjenden	O	O	-
+3	kryesisht	O	O	-
+4	përgjatë	O	O	-
+5	lumenjve	O	O	-
+6	kryesore	O	O	-
+7	si	O	O	-
+8	:	O	O	-
+9	Vjosë	B-LOC	B-LOC	both
+10	,	O	O	-
+11	Devoll	B-LOC	B-LOC	both
+12	,	O	O	-
+13	Osum	B-LOC	B-LOC	both
+14	,	O	O	-
+15	Shkumbin	B-LOC	B-LOC	both
+16	,	O	O	-
+17	Erzen	B-LOC	B-LOC	both
+18	,	O	O	-
+19	Mat	B-LOC	B-LOC	both
+20	e	O	O	-
+21	Drin	B-LOC	B-LOC	both
+22	.	O	O	-
+
+# sent_id = albner-test-0050
+# text = Elena Gjika u lind me 22 janar 1828 në Bukuresht .
+1	Elena	B-PER	B-PER	both
+2	Gjika	I-PER	I-PER	both
+3	u	O	O	-
+4	lind	O	O	-
+5	me	O	O	-
+6	22	O	O	-
+7	janar	O	O	-
+8	1828	O	O	-
+9	në	O	O	-
+10	Bukuresht	B-LOC	B-LOC	both
+11	.	O	O	-
+
+# sent_id = albner-test-0051
+# text = Shkoi në Athinë , ku kontaktet me politikanët arbërorë po i ndillnin nevojën për rimëkëmbjen e vendit të origjinës .
+1	Shkoi	O	O	-
+2	në	O	O	-
+3	Athinë	B-LOC	B-LOC	both
+4	,	O	O	-
+5	ku	O	O	-
+6	kontaktet	O	O	-
+7	me	O	O	-
+8	politikanët	O	O	-
+9	arbërorë	O	B-MISC	-
+10	po	O	O	-
+11	i	O	O	-
+12	ndillnin	O	O	-
+13	nevojën	O	O	-
+14	për	O	O	-
+15	rimëkëmbjen	O	O	-
+16	e	O	O	-
+17	vendit	O	O	-
+18	të	O	O	-
+19	origjinës	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0052
+# text = Tereza i zgjeroi përpjekjet e saj drejtë vendeve komuniste që kishin refuzuar Misionarët e Bamirësisë .
+1	Tereza	B-PER	B-PER	both
+2	i	O	O	-
+3	zgjeroi	O	O	-
+4	përpjekjet	O	O	-
+5	e	O	O	-
+6	saj	O	O	-
+7	drejtë	O	O	-
+8	vendeve	O	O	-
+9	komuniste	O	O	-
+10	që	O	O	-
+11	kishin	O	O	-
+12	refuzuar	O	O	-
+13	Misionarët	B-ORG	B-ORG	both
+14	e	I-ORG	I-ORG	both
+15	Bamirësisë	I-ORG	I-ORG	both
+16	.	O	O	-
+
+# sent_id = albner-test-0053
+# text = Ai ruante edhe skicë-idetë e varianteve paraprake .
+1	Ai	O	O	-
+2	ruante	O	O	-
+3	edhe	O	O	-
+4	skicë-idetë	O	O	-
+5	e	O	O	-
+6	varianteve	O	O	-
+7	paraprake	O	O	-
+8	.	O	O	-
+
+# sent_id = albner-test-0054
+# text = OKB-ja në vitin 2005 ka pasur 191 anëtarë të regjistruar .
+1	OKB-ja	B-ORG	B-ORG	both
+2	në	O	O	-
+3	vitin	O	O	-
+4	2005	O	O	-
+5	ka	O	O	-
+6	pasur	O	O	-
+7	191	O	O	-
+8	anëtarë	O	O	-
+9	të	O	O	-
+10	regjistruar	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0055
+# text = Migjeni kishte bindje të përparuara për kohën e tij .
+1	Migjeni	B-PER	B-PER	both
+2	kishte	O	O	-
+3	bindje	O	O	-
+4	të	O	O	-
+5	përparuara	O	O	-
+6	për	O	O	-
+7	kohën	O	O	-
+8	e	O	O	-
+9	tij	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0056
+# text = Nisi të shkruajë kur ishte ende i ri , fillimisht poezi , me të cilat u bë i njohur , e më pas edhe prozë .
+1	Nisi	O	O	-
+2	të	O	O	-
+3	shkruajë	O	O	-
+4	kur	O	O	-
+5	ishte	O	O	-
+6	ende	O	O	-
+7	i	O	O	-
+8	ri	O	O	-
+9	,	O	O	-
+10	fillimisht	O	O	-
+11	poezi	O	O	-
+12	,	O	O	-
+13	me	O	O	-
+14	të	O	O	-
+15	cilat	O	O	-
+16	u	O	O	-
+17	bë	O	O	-
+18	i	O	O	-
+19	njohur	O	O	-
+20	,	O	O	-
+21	e	O	O	-
+22	më	O	O	-
+23	pas	O	O	-
+24	edhe	O	O	-
+25	prozë	O	O	-
+26	.	O	O	-
+
+# sent_id = albner-test-0057
+# text = Rëndësia e teorisë në praktikë nuk duhet mbivlerësuar siç ndodh shpesh .
+1	Rëndësia	O	O	-
+2	e	O	O	-
+3	teorisë	O	O	-
+4	në	O	O	-
+5	praktikë	O	O	-
+6	nuk	O	O	-
+7	duhet	O	O	-
+8	mbivlerësuar	O	O	-
+9	siç	O	O	-
+10	ndodh	O	O	-
+11	shpesh	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0058
+# text = Teoria klasike e evolucionit u formulua nga Çarls Darvini në mesin e shekullit XIX .
+1	Teoria	O	O	-
+2	klasike	O	O	-
+3	e	O	O	-
+4	evolucionit	O	O	-
+5	u	O	O	-
+6	formulua	O	O	-
+7	nga	O	O	-
+8	Çarls	B-PER	B-PER	both
+9	Darvini	I-PER	I-PER	both
+10	në	O	O	-
+11	mesin	O	O	-
+12	e	O	O	-
+13	shekullit	O	B-MISC	-
+14	XIX	O	I-MISC	-
+15	.	O	O	-
+
+# sent_id = albner-test-0059
+# text = Relativiteti special dhe relativiteti Galilean i mekanikës Njutoniane bien dakort kur shpejtësitë e trupave janë të vogla në krahasim me atë të dritës .
+1	Relativiteti	O	O	-
+2	special	O	O	-
+3	dhe	O	O	-
+4	relativiteti	O	O	-
+5	Galilean	O	B-MISC	-
+6	i	O	O	-
+7	mekanikës	O	B-MISC	-
+8	Njutoniane	O	I-MISC	-
+9	bien	O	O	-
+10	dakort	O	O	-
+11	kur	O	O	-
+12	shpejtësitë	O	O	-
+13	e	O	O	-
+14	trupave	O	O	-
+15	janë	O	O	-
+16	të	O	O	-
+17	vogla	O	O	-
+18	në	O	O	-
+19	krahasim	O	O	-
+20	me	O	O	-
+21	atë	O	O	-
+22	të	O	O	-
+23	dritës	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0060
+# text = Shkaqe te shumta mund të sjellin ndryshime në kodin gjenetik , që njihen si mutacione .
+1	Shkaqe	O	O	-
+2	te	O	O	-
+3	shumta	O	O	-
+4	mund	O	O	-
+5	të	O	O	-
+6	sjellin	O	O	-
+7	ndryshime	O	O	-
+8	në	O	O	-
+9	kodin	O	O	-
+10	gjenetik	O	O	-
+11	,	O	O	-
+12	që	O	O	-
+13	njihen	O	O	-
+14	si	O	O	-
+15	mutacione	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0061
+# text = Ishte fëmija i katërt i Halit bëj Frashërit ( 1797–1859 ) dhe Emine hanëm Myteveliu ( 1814–1861 ) .
+1	Ishte	O	O	-
+2	fëmija	O	O	-
+3	i	O	O	-
+4	katërt	O	O	-
+5	i	O	O	-
+6	Halit	B-PER	B-PER	both
+7	bëj	I-PER	I-PER	both
+8	Frashërit	I-PER	I-PER	both
+9	(	O	O	-
+10	1797–1859	O	O	-
+11	)	O	O	-
+12	dhe	O	O	-
+13	Emine	B-PER	B-PER	both
+14	hanëm	I-PER	I-PER	both
+15	Myteveliu	I-PER	I-PER	both
+16	(	O	O	-
+17	1814–1861	O	O	-
+18	)	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0062
+# text = Naimi i këndoi mallit e dashurisë për atdhe , krenarisë kombëtare dhe të kaluarës së lavdishme të shqiptarëve .
+1	Naimi	B-PER	B-PER	both
+2	i	O	O	-
+3	këndoi	O	O	-
+4	mallit	O	O	-
+5	e	O	O	-
+6	dashurisë	O	O	-
+7	për	O	O	-
+8	atdhe	O	O	-
+9	,	O	O	-
+10	krenarisë	O	O	-
+11	kombëtare	O	O	-
+12	dhe	O	O	-
+13	të	O	O	-
+14	kaluarës	O	O	-
+15	së	O	O	-
+16	lavdishme	O	O	-
+17	të	O	O	-
+18	shqiptarëve	O	B-MISC	-
+19	.	O	O	-
+
+# sent_id = albner-test-0063
+# text = Lufta për mbrojtjen e Krujës ishte një ndër fitoret më të rëndësishme të Skënderbeut .
+1	Lufta	O	B-MISC	-
+2	për	O	I-MISC	-
+3	mbrojtjen	O	I-MISC	-
+4	e	O	I-MISC	-
+5	Krujës	B-LOC	I-MISC	both
+6	ishte	O	O	-
+7	një	O	O	-
+8	ndër	O	O	-
+9	fitoret	O	O	-
+10	më	O	O	-
+11	të	O	O	-
+12	rëndësishme	O	O	-
+13	të	O	O	-
+14	Skënderbeut	B-PER	B-PER	both
+15	.	O	O	-
+
+# sent_id = albner-test-0064
+# text = Shqiptarët flasin gjuhën shqipe , e cila përbën një degë të veçantë në familjen e gjuhëve indo-evropiane .
+1	Shqiptarët	O	B-MISC	-
+2	flasin	O	O	-
+3	gjuhën	O	B-MISC	-
+4	shqipe	O	I-MISC	-
+5	,	O	O	-
+6	e	O	O	-
+7	cila	O	O	-
+8	përbën	O	O	-
+9	një	O	O	-
+10	degë	O	O	-
+11	të	O	O	-
+12	veçantë	O	O	-
+13	në	O	O	-
+14	familjen	O	O	-
+15	e	O	O	-
+16	gjuhëve	O	O	-
+17	indo-evropiane	O	B-MISC	-
+18	.	O	O	-
+
+# sent_id = albner-test-0065
+# text = Luginat e saj më të gjëra janë ato të lumenjve Drin , Shkumbin dhe Vjosë , që lehtësojne , njëkohësisht , lidhjen e brendshme të Ballkanit me detin Adriatik dhe të Azisë së Vogël me viset e Mesdheut .
+1	Luginat	O	O	-
+2	e	O	O	-
+3	saj	O	O	-
+4	më	O	O	-
+5	të	O	O	-
+6	gjëra	O	O	-
+7	janë	O	O	-
+8	ato	O	O	-
+9	të	O	O	-
+10	lumenjve	O	O	-
+11	Drin	B-LOC	B-LOC	both
+12	,	O	O	-
+13	Shkumbin	B-LOC	B-LOC	both
+14	dhe	O	O	-
+15	Vjosë	B-LOC	B-LOC	both
+16	,	O	O	-
+17	që	O	O	-
+18	lehtësojne	O	O	-
+19	,	O	O	-
+20	njëkohësisht	O	O	-
+21	,	O	O	-
+22	lidhjen	O	O	-
+23	e	O	O	-
+24	brendshme	O	O	-
+25	të	O	O	-
+26	Ballkanit	B-LOC	B-LOC	both
+27	me	O	O	-
+28	detin	O	B-LOC	-
+29	Adriatik	B-LOC	I-LOC	both
+30	dhe	O	O	-
+31	të	O	O	-
+32	Azisë	B-LOC	B-LOC	both
+33	së	I-LOC	I-LOC	both
+34	Vogël	I-LOC	I-LOC	both
+35	me	O	O	-
+36	viset	O	O	-
+37	e	O	O	-
+38	Mesdheut	B-LOC	B-LOC	both
+39	.	O	O	-
+
+# sent_id = albner-test-0066
+# text = Ka dhënë ndihmesë vendimtare për themelimin e një gjuhe letrare shqipe .
+1	Ka	O	O	-
+2	dhënë	O	O	-
+3	ndihmesë	O	O	-
+4	vendimtare	O	O	-
+5	për	O	O	-
+6	themelimin	O	O	-
+7	e	O	O	-
+8	një	O	O	-
+9	gjuhe	O	B-MISC	-
+10	letrare	O	I-MISC	-
+11	shqipe	O	I-MISC	-
+12	.	O	O	-
+
+# sent_id = albner-test-0067
+# text = Eshtrat e Naimit shteti shqiptar i solli në Shqipëri në kuadrin e 25 vjetorit të Pavarësisë , më 2 qershor 1937 .
+1	Eshtrat	O	O	-
+2	e	O	O	-
+3	Naimit	B-PER	B-PER	both
+4	shteti	O	O	-
+5	shqiptar	O	B-MISC	-
+6	i	O	O	-
+7	solli	O	O	-
+8	në	O	O	-
+9	Shqipëri	B-LOC	B-LOC	both
+10	në	O	O	-
+11	kuadrin	O	O	-
+12	e	O	O	-
+13	25	O	O	-
+14	vjetorit	O	O	-
+15	të	O	O	-
+16	Pavarësisë	O	O	-
+17	,	O	O	-
+18	më	O	O	-
+19	2	O	O	-
+20	qershor	O	O	-
+21	1937	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0068
+# text = Vepra e tij njihet për subjekt të ngjeshur dhe mendim të thellë të shprehur shpesh me anë të parabolës .
+1	Vepra	O	O	-
+2	e	O	O	-
+3	tij	O	O	-
+4	njihet	O	O	-
+5	për	O	O	-
+6	subjekt	O	O	-
+7	të	O	O	-
+8	ngjeshur	O	O	-
+9	dhe	O	O	-
+10	mendim	O	O	-
+11	të	O	O	-
+12	thellë	O	O	-
+13	të	O	O	-
+14	shprehur	O	O	-
+15	shpesh	O	O	-
+16	me	O	O	-
+17	anë	O	O	-
+18	të	O	O	-
+19	parabolës	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0069
+# text = Idealizmi është doktrina epistemologjike sipas së cilës asgjë nuk mund të njihet përtej mendjeve të qenieve që janë të afta të mendojnë .
+1	Idealizmi	O	O	-
+2	është	O	O	-
+3	doktrina	O	O	-
+4	epistemologjike	O	O	-
+5	sipas	O	O	-
+6	së	O	O	-
+7	cilës	O	O	-
+8	asgjë	O	O	-
+9	nuk	O	O	-
+10	mund	O	O	-
+11	të	O	O	-
+12	njihet	O	O	-
+13	përtej	O	O	-
+14	mendjeve	O	O	-
+15	të	O	O	-
+16	qenieve	O	O	-
+17	që	O	O	-
+18	janë	O	O	-
+19	të	O	O	-
+20	afta	O	O	-
+21	të	O	O	-
+22	mendojnë	O	O	-
+23	.	O	O	-
+
+# sent_id = albner-test-0070
+# text = Aty zuri miqësi me gazetarët dhe intelektualët përparimtarë Namık Kemal , Ebüzziya Tevfik , etj .
+1	Aty	O	O	-
+2	zuri	O	O	-
+3	miqësi	O	O	-
+4	me	O	O	-
+5	gazetarët	O	O	-
+6	dhe	O	O	-
+7	intelektualët	O	O	-
+8	përparimtarë	O	O	-
+9	Namık	B-PER	B-PER	both
+10	Kemal	I-PER	I-PER	both
+11	,	O	O	-
+12	Ebüzziya	B-PER	B-PER	both
+13	Tevfik	I-PER	I-PER	both
+14	,	O	O	-
+15	etj	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0071
+# text = Ai synoi një poezi më të përveçme , me më shumë individualitet .
+1	Ai	O	O	-
+2	synoi	O	O	-
+3	një	O	O	-
+4	poezi	O	O	-
+5	më	O	O	-
+6	të	O	O	-
+7	përveçme	O	O	-
+8	,	O	O	-
+9	me	O	O	-
+10	më	O	O	-
+11	shumë	O	O	-
+12	individualitet	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0072
+# text = Mësimet e para i mori në vendlindje së bashku me Naimin në teqenë e Frashërit nga myderrizi Mustafa efendi Tetova .
+1	Mësimet	O	O	-
+2	e	O	O	-
+3	para	O	O	-
+4	i	O	O	-
+5	mori	O	O	-
+6	në	O	O	-
+7	vendlindje	O	O	-
+8	së	O	O	-
+9	bashku	O	O	-
+10	me	O	O	-
+11	Naimin	B-PER	B-PER	both
+12	në	O	O	-
+13	teqenë	B-LOC	B-LOC	notes
+14	e	I-LOC	I-LOC	notes
+15	Frashërit	I-LOC	I-LOC	notes
+16	nga	O	O	-
+17	myderrizi	O	O	-
+18	Mustafa	B-PER	B-PER	both
+19	efendi	I-PER	I-PER	both
+20	Tetova	I-PER	I-PER	both
+21	.	O	O	-
+
+# sent_id = albner-test-0073
+# text = Migjeni përshkroi një tablo të gjallë dhe rrëqethëse të gëlltitjes së vështirë të masave të shtypura dhe të shfrytëzuara .
+1	Migjeni	B-PER	B-PER	both
+2	përshkroi	O	O	-
+3	një	O	O	-
+4	tablo	O	O	-
+5	të	O	O	-
+6	gjallë	O	O	-
+7	dhe	O	O	-
+8	rrëqethëse	O	O	-
+9	të	O	O	-
+10	gëlltitjes	O	O	-
+11	së	O	O	-
+12	vështirë	O	O	-
+13	të	O	O	-
+14	masave	O	O	-
+15	të	O	O	-
+16	shtypura	O	O	-
+17	dhe	O	O	-
+18	të	O	O	-
+19	shfrytëzuara	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0074
+# text = Vitet e fundit ai e ndan kohën mes Francës dhe Shqipërisë .
+1	Vitet	O	O	-
+2	e	O	O	-
+3	fundit	O	O	-
+4	ai	O	O	-
+5	e	O	O	-
+6	ndan	O	O	-
+7	kohën	O	O	-
+8	mes	O	O	-
+9	Francës	B-LOC	B-LOC	both
+10	dhe	O	O	-
+11	Shqipërisë	B-LOC	B-LOC	both
+12	.	O	O	-
+
+# sent_id = albner-test-0075
+# text = Kjo pjesë e elektrodinamikës , njihet si elektrodinamika klasike .
+1	Kjo	O	O	-
+2	pjesë	O	O	-
+3	e	O	O	-
+4	elektrodinamikës	O	O	-
+5	,	O	O	-
+6	njihet	O	O	-
+7	si	O	O	-
+8	elektrodinamika	O	O	-
+9	klasike	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0076
+# text = Emri qershor vjen nga qershitë , të cilat behën në këtë kohë .
+1	Emri	O	O	-
+2	qershor	O	B-MISC	-
+3	vjen	O	O	-
+4	nga	O	O	-
+5	qershitë	O	O	-
+6	,	O	O	-
+7	të	O	O	-
+8	cilat	O	O	-
+9	behën	O	O	-
+10	në	O	O	-
+11	këtë	O	O	-
+12	kohë	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0077
+# text = Përballe saj qëndrojne malet e zonës së Kurveleshit ndërsa më në jug mali i Golikut .
+1	Përballe	O	O	-
+2	saj	O	O	-
+3	qëndrojne	O	O	-
+4	malet	O	O	-
+5	e	O	O	-
+6	zonës	O	O	-
+7	së	O	O	-
+8	Kurveleshit	B-LOC	B-LOC	both
+9	ndërsa	O	O	-
+10	më	O	O	-
+11	në	O	O	-
+12	jug	O	O	-
+13	mali	B-LOC	B-LOC	alex
+14	i	I-LOC	I-LOC	alex
+15	Golikut	I-LOC	I-LOC	alex
+16	.	O	O	-
+
+# sent_id = albner-test-0078
+# text = Në pasthënie shprehen shkoqur ndjenjat atdhedashëse që e kanë frymëzuar .
+1	Në	O	O	-
+2	pasthënie	O	O	-
+3	shprehen	O	O	-
+4	shkoqur	O	O	-
+5	ndjenjat	O	O	-
+6	atdhedashëse	O	O	-
+7	që	O	O	-
+8	e	O	O	-
+9	kanë	O	O	-
+10	frymëzuar	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0079
+# text = Pas themelimit të Lidhjes , e cila e adoptoi këtë platformë , Abdyl Frashëri u shqua si udhëheqës , organizator , diplomat dhe aktivist i saj .
+1	Pas	O	O	-
+2	themelimit	O	O	-
+3	të	O	O	-
+4	Lidhjes	B-ORG	B-ORG	both
+5	,	O	O	-
+6	e	O	O	-
+7	cila	O	O	-
+8	e	O	O	-
+9	adoptoi	O	O	-
+10	këtë	O	O	-
+11	platformë	O	O	-
+12	,	O	O	-
+13	Abdyl	B-PER	B-PER	both
+14	Frashëri	I-PER	I-PER	both
+15	u	O	O	-
+16	shqua	O	O	-
+17	si	O	O	-
+18	udhëheqës	O	O	-
+19	,	O	O	-
+20	organizator	O	O	-
+21	,	O	O	-
+22	diplomat	O	O	-
+23	dhe	O	O	-
+24	aktivist	O	O	-
+25	i	O	O	-
+26	saj	O	O	-
+27	.	O	O	-
+
+# sent_id = albner-test-0080
+# text = Duke qenë se Meshari përmban tekste nga Dhiata e vjetër dhe Dhiata e re , ai nuk është shumë i vështirë për t'u interpretuar .
+1	Duke	O	O	-
+2	qenë	O	O	-
+3	se	O	O	-
+4	Meshari	O	B-MISC	-
+5	përmban	O	O	-
+6	tekste	O	O	-
+7	nga	O	O	-
+8	Dhiata	O	B-MISC	-
+9	e	O	I-MISC	-
+10	vjetër	O	I-MISC	-
+11	dhe	O	O	-
+12	Dhiata	O	B-MISC	-
+13	e	O	I-MISC	-
+14	re	O	I-MISC	-
+15	,	O	O	-
+16	ai	O	O	-
+17	nuk	O	O	-
+18	është	O	O	-
+19	shumë	O	O	-
+20	i	O	O	-
+21	vështirë	O	O	-
+22	për	O	O	-
+23	t'u	O	O	-
+24	interpretuar	O	O	-
+25	.	O	O	-
+
+# sent_id = albner-test-0081
+# text = Ndërroi jetë më 1895 te shtëpia e Taq Budës .
+1	Ndërroi	O	O	-
+2	jetë	O	O	-
+3	më	O	O	-
+4	1895	O	O	-
+5	te	O	O	-
+6	shtëpia	O	O	-
+7	e	O	O	-
+8	Taq	B-PER	B-PER	both
+9	Budës	I-PER	I-PER	both
+10	.	O	O	-
+
+# sent_id = albner-test-0082
+# text = Ali pashë Shabanagaj i njohur më së shumti si Ali pashë Gucia ( 1828 - 5 mars 1888 ) ka qenë çifligar .
+1	Ali	B-PER	B-PER	both
+2	pashë	I-PER	I-PER	both
+3	Shabanagaj	I-PER	I-PER	both
+4	i	O	O	-
+5	njohur	O	O	-
+6	më	O	O	-
+7	së	O	O	-
+8	shumti	O	O	-
+9	si	O	O	-
+10	Ali	B-PER	B-PER	both
+11	pashë	I-PER	I-PER	both
+12	Gucia	I-PER	I-PER	both
+13	(	O	O	-
+14	1828	O	O	-
+15	-	O	O	-
+16	5	O	O	-
+17	mars	O	O	-
+18	1888	O	O	-
+19	)	O	O	-
+20	ka	O	O	-
+21	qenë	O	O	-
+22	çifligar	O	O	-
+23	.	O	O	-
+
+# sent_id = albner-test-0083
+# text = Pasi ia dorëzoi pushtetin Komisionit , u nis në Nicë , ku kishte gruan dhe fëmijët .
+1	Pasi	O	O	-
+2	ia	O	O	-
+3	dorëzoi	O	O	-
+4	pushtetin	O	O	-
+5	Komisionit	O	B-ORG	-
+6	,	O	O	-
+7	u	O	O	-
+8	nis	O	O	-
+9	në	O	O	-
+10	Nicë	B-LOC	O	both
+11	,	O	O	-
+12	ku	O	O	-
+13	kishte	O	O	-
+14	gruan	O	O	-
+15	dhe	O	O	-
+16	fëmijët	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0084
+# text = Së bashku me bashkëluftëtarët e vet kosovarë , vuri në jetë vendimet e Gjirokastrës .
+1	Së	O	O	-
+2	bashku	O	O	-
+3	me	O	O	-
+4	bashkëluftëtarët	O	O	-
+5	e	O	O	-
+6	vet	O	O	-
+7	kosovarë	O	B-MISC	-
+8	,	O	O	-
+9	vuri	O	O	-
+10	në	O	O	-
+11	jetë	O	O	-
+12	vendimet	O	O	-
+13	e	O	O	-
+14	Gjirokastrës	B-LOC	B-LOC	both
+15	.	O	O	-
+
+# sent_id = albner-test-0085
+# text = Kostandin Ndelka , i njohur si Kostandin Kristoforidhi ( Elbasan , 22 maj 1827 - 7 mars 1895 ) qe gjuhëtar dhe përkthyes shqiptar .
+1	Kostandin	B-PER	B-PER	both
+2	Ndelka	I-PER	I-PER	both
+3	,	O	O	-
+4	i	O	O	-
+5	njohur	O	O	-
+6	si	O	O	-
+7	Kostandin	B-PER	B-PER	both
+8	Kristoforidhi	I-PER	I-PER	both
+9	(	O	O	-
+10	Elbasan	B-LOC	B-LOC	both
+11	,	O	O	-
+12	22	O	O	-
+13	maj	O	O	-
+14	1827	O	O	-
+15	-	O	O	-
+16	7	O	O	-
+17	mars	O	O	-
+18	1895	O	O	-
+19	)	O	O	-
+20	qe	O	O	-
+21	gjuhëtar	O	O	-
+22	dhe	O	O	-
+23	përkthyes	O	O	-
+24	shqiptar	O	B-MISC	-
+25	.	O	O	-
+
+# sent_id = albner-test-0086
+# text = Konflikti mes dy brezave arriti kulmin .
+1	Konflikti	O	O	-
+2	mes	O	O	-
+3	dy	O	O	-
+4	brezave	O	O	-
+5	arriti	O	O	-
+6	kulmin	O	O	-
+7	.	O	O	-
+
+# sent_id = albner-test-0087
+# text = Më 1494 u priftërua pas studimeve teologjike në Venedik dhe Padova , dhe u emërua famullitar në kishën e Shën Shtjefnit në Piovene .
+1	Më	O	O	-
+2	1494	O	O	-
+3	u	O	O	-
+4	priftërua	O	O	-
+5	pas	O	O	-
+6	studimeve	O	O	-
+7	teologjike	O	O	-
+8	në	O	O	-
+9	Venedik	B-LOC	B-LOC	both
+10	dhe	O	O	-
+11	Padova	B-LOC	B-LOC	both
+12	,	O	O	-
+13	dhe	O	O	-
+14	u	O	O	-
+15	emërua	O	O	-
+16	famullitar	O	O	-
+17	në	O	O	-
+18	kishën	B-LOC	B-LOC	notes
+19	e	I-LOC	I-LOC	notes
+20	Shën	I-LOC	I-LOC	notes
+21	Shtjefnit	I-LOC	I-LOC	notes
+22	në	O	O	-
+23	Piovene	B-LOC	B-LOC	both
+24	.	O	O	-
+
+# sent_id = albner-test-0088
+# text = Zhvillimi i fizikes i ka dhënë përgjigje shumë pyetjeve të filozofëve të lashtë , por gjithashtu ka ngritur edhe pyetje të reja .
+1	Zhvillimi	O	O	-
+2	i	O	O	-
+3	fizikes	O	O	-
+4	i	O	O	-
+5	ka	O	O	-
+6	dhënë	O	O	-
+7	përgjigje	O	O	-
+8	shumë	O	O	-
+9	pyetjeve	O	O	-
+10	të	O	O	-
+11	filozofëve	O	O	-
+12	të	O	O	-
+13	lashtë	O	O	-
+14	,	O	O	-
+15	por	O	O	-
+16	gjithashtu	O	O	-
+17	ka	O	O	-
+18	ngritur	O	O	-
+19	edhe	O	O	-
+20	pyetje	O	O	-
+21	të	O	O	-
+22	reja	O	O	-
+23	.	O	O	-
+
+# sent_id = albner-test-0089
+# text = Falë tij letërsia shqipe u bë e njohur , e lexuar dhe e çmuar .
+1	Falë	O	O	-
+2	tij	O	O	-
+3	letërsia	O	B-MISC	-
+4	shqipe	O	I-MISC	-
+5	u	O	O	-
+6	bë	O	O	-
+7	e	O	O	-
+8	njohur	O	O	-
+9	,	O	O	-
+10	e	O	O	-
+11	lexuar	O	O	-
+12	dhe	O	O	-
+13	e	O	O	-
+14	çmuar	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0090
+# text = Tepelena është qytet dhe kryeqendër e rrethit me të njëjtin emër në jug të Shqipërisë dhe ka një sipërfaqe prej 817 km² .
+1	Tepelena	B-LOC	B-LOC	both
+2	është	O	O	-
+3	qytet	O	O	-
+4	dhe	O	O	-
+5	kryeqendër	O	O	-
+6	e	O	O	-
+7	rrethit	O	O	-
+8	me	O	O	-
+9	të	O	O	-
+10	njëjtin	O	O	-
+11	emër	O	O	-
+12	në	O	O	-
+13	jug	O	O	-
+14	të	O	O	-
+15	Shqipërisë	B-LOC	B-LOC	both
+16	dhe	O	O	-
+17	ka	O	O	-
+18	një	O	O	-
+19	sipërfaqe	O	O	-
+20	prej	O	O	-
+21	817	O	O	-
+22	km²	O	O	-
+23	.	O	O	-
+
+# sent_id = albner-test-0091
+# text = Ai mori pjesë në një mbledhje të shkrimtarëve të brezit të vjetër dhe atij të ri , në vitin 1961 .
+1	Ai	O	O	-
+2	mori	O	O	-
+3	pjesë	O	O	-
+4	në	O	O	-
+5	një	O	O	-
+6	mbledhje	O	O	-
+7	të	O	O	-
+8	shkrimtarëve	O	O	-
+9	të	O	O	-
+10	brezit	O	O	-
+11	të	O	O	-
+12	vjetër	O	O	-
+13	dhe	O	O	-
+14	atij	O	O	-
+15	të	O	O	-
+16	ri	O	O	-
+17	,	O	O	-
+18	në	O	O	-
+19	vitin	O	O	-
+20	1961	O	O	-
+21	.	O	O	-
+
+# sent_id = albner-test-0092
+# text = Më 17 nëntor u kthye në Vjenë .
+1	Më	O	O	-
+2	17	O	O	-
+3	nëntor	O	O	-
+4	u	O	O	-
+5	kthye	O	O	-
+6	në	O	O	-
+7	Vjenë	B-LOC	B-LOC	both
+8	.	O	O	-
+
+# sent_id = albner-test-0093
+# text = Kishte njohuri në anglishte e serbishte dhe më vonë mësoi edhe arabishten .
+1	Kishte	O	O	-
+2	njohuri	O	O	-
+3	në	O	O	-
+4	anglishte	O	B-MISC	-
+5	e	O	O	-
+6	serbishte	O	B-MISC	-
+7	dhe	O	O	-
+8	më	O	O	-
+9	vonë	O	O	-
+10	mësoi	O	O	-
+11	edhe	O	O	-
+12	arabishten	O	B-MISC	-
+13	.	O	O	-
+
+# sent_id = albner-test-0094
+# text = Ato arritën pikën e tyre kulmore me ftesën për anëtarësim në NATO që vendi ynë mori në Samitin e Bukureshit në prill 2008 .
+1	Ato	O	O	-
+2	arritën	O	O	-
+3	pikën	O	O	-
+4	e	O	O	-
+5	tyre	O	O	-
+6	kulmore	O	O	-
+7	me	O	O	-
+8	ftesën	O	O	-
+9	për	O	O	-
+10	anëtarësim	O	O	-
+11	në	O	O	-
+12	NATO	B-ORG	B-ORG	both
+13	që	O	O	-
+14	vendi	O	O	-
+15	ynë	O	O	-
+16	mori	O	O	-
+17	në	O	O	-
+18	Samitin	B-ORG	B-ORG	notes
+19	e	I-ORG	I-ORG	notes
+20	Bukureshit	I-ORG	I-ORG	notes
+21	në	O	O	-
+22	prill	O	O	-
+23	2008	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0095
+# text = Relativiteti është një përgjithësim i mekanikes klasike që përshkruan objekte masive ose objekte që lëvizin me shpejtësi shumë të mëdha , ose sisteme shumë masive .
+1	Relativiteti	O	O	-
+2	është	O	O	-
+3	një	O	O	-
+4	përgjithësim	O	O	-
+5	i	O	O	-
+6	mekanikes	O	O	-
+7	klasike	O	O	-
+8	që	O	O	-
+9	përshkruan	O	O	-
+10	objekte	O	O	-
+11	masive	O	O	-
+12	ose	O	O	-
+13	objekte	O	O	-
+14	që	O	O	-
+15	lëvizin	O	O	-
+16	me	O	O	-
+17	shpejtësi	O	O	-
+18	shumë	O	O	-
+19	të	O	O	-
+20	mëdha	O	O	-
+21	,	O	O	-
+22	ose	O	O	-
+23	sisteme	O	O	-
+24	shumë	O	O	-
+25	masive	O	O	-
+26	.	O	O	-
+
+# sent_id = albner-test-0096
+# text = Fjalori u botua më 1904 në Athinë dhe më 1961 në Tiranë .
+1	Fjalori	O	O	-
+2	u	O	O	-
+3	botua	O	O	-
+4	më	O	O	-
+5	1904	O	O	-
+6	në	O	O	-
+7	Athinë	B-LOC	B-LOC	both
+8	dhe	O	O	-
+9	më	O	O	-
+10	1961	O	O	-
+11	në	O	O	-
+12	Tiranë	B-LOC	B-LOC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0097
+# text = Informatika është shkenca që studion strukturën , metodikat , algoritmet , mekanizmat e përpunimit të informacionit .
+1	Informatika	O	O	-
+2	është	O	O	-
+3	shkenca	O	O	-
+4	që	O	O	-
+5	studion	O	O	-
+6	strukturën	O	O	-
+7	,	O	O	-
+8	metodikat	O	O	-
+9	,	O	O	-
+10	algoritmet	O	O	-
+11	,	O	O	-
+12	mekanizmat	O	O	-
+13	e	O	O	-
+14	përpunimit	O	O	-
+15	të	O	O	-
+16	informacionit	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0098
+# text = Ai bashkëpunoi me Ali Kelmendin .
+1	Ai	O	O	-
+2	bashkëpunoi	O	O	-
+3	me	O	O	-
+4	Ali	B-PER	B-PER	both
+5	Kelmendin	I-PER	I-PER	both
+6	.	O	O	-
+
+# sent_id = albner-test-0099
+# text = Elektromagnetizmi përshkruan bashkëveprimet e thërrmijave të ngarkuara , me fushat elektrike dhe magnetike .
+1	Elektromagnetizmi	O	O	-
+2	përshkruan	O	O	-
+3	bashkëveprimet	O	O	-
+4	e	O	O	-
+5	thërrmijave	O	O	-
+6	të	O	O	-
+7	ngarkuara	O	O	-
+8	,	O	O	-
+9	me	O	O	-
+10	fushat	O	O	-
+11	elektrike	O	O	-
+12	dhe	O	O	-
+13	magnetike	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0100
+# text = Proceset integruese të FA të nisura në vitin 1992 u ridimensionunan pas vitit 1997 , në përputhje me realitetet e krijuara .
+1	Proceset	O	O	-
+2	integruese	O	O	-
+3	të	O	O	-
+4	FA	B-ORG	B-ORG	both
+5	të	O	O	-
+6	nisura	O	O	-
+7	në	O	O	-
+8	vitin	O	O	-
+9	1992	O	O	-
+10	u	O	O	-
+11	ridimensionunan	O	O	-
+12	pas	O	O	-
+13	vitit	O	O	-
+14	1997	O	O	-
+15	,	O	O	-
+16	në	O	O	-
+17	përputhje	O	O	-
+18	me	O	O	-
+19	realitetet	O	O	-
+20	e	O	O	-
+21	krijuara	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0101
+# text = Kur ishte 14 vjeç , mbaroi mësimet e shkollës qytetëse greqishte të qytetit .
+1	Kur	O	O	-
+2	ishte	O	O	-
+3	14	O	O	-
+4	vjeç	O	O	-
+5	,	O	O	-
+6	mbaroi	O	O	-
+7	mësimet	O	O	-
+8	e	O	O	-
+9	shkollës	O	O	-
+10	qytetëse	O	O	-
+11	greqishte	O	B-MISC	-
+12	të	O	O	-
+13	qytetit	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0102
+# text = MPB porositi që ai të mbahej në kalanë e Gjirokastrës .
+1	MPB	B-ORG	B-ORG	both
+2	porositi	O	O	-
+3	që	O	O	-
+4	ai	O	O	-
+5	të	O	O	-
+6	mbahej	O	O	-
+7	në	O	O	-
+8	kalanë	B-LOC	B-LOC	notes
+9	e	I-LOC	I-LOC	notes
+10	Gjirokastrës	I-LOC	I-LOC	notes
+11	.	O	O	-
+
+# sent_id = albner-test-0103
+# text = Më 1888 u kthye në Elbasan ku punoi si gjyqtar .
+1	Më	O	O	-
+2	1888	O	O	-
+3	u	O	O	-
+4	kthye	O	O	-
+5	në	O	O	-
+6	Elbasan	B-LOC	B-LOC	both
+7	ku	O	O	-
+8	punoi	O	O	-
+9	si	O	O	-
+10	gjyqtar	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0104
+# text = Ato në nëntor u ndeshën me ushtrinë osmane duke e thyer .
+1	Ato	O	O	-
+2	në	O	O	-
+3	nëntor	O	O	-
+4	u	O	O	-
+5	ndeshën	O	O	-
+6	me	O	O	-
+7	ushtrinë	O	O	-
+8	osmane	O	B-MISC	-
+9	duke	O	O	-
+10	e	O	O	-
+11	thyer	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0105
+# text = Më 1868 emërohet drejtor i gjimnazit komunal në Corigliano Calabro , prej ku dha dorëheqjen më 1873 .
+1	Më	O	O	-
+2	1868	O	O	-
+3	emërohet	O	O	-
+4	drejtor	O	B-MISC	-
+5	i	O	O	-
+6	gjimnazit	O	B-ORG	-
+7	komunal	O	I-ORG	-
+8	në	O	O	-
+9	Corigliano	B-LOC	B-LOC	both
+10	Calabro	I-LOC	I-LOC	both
+11	,	O	O	-
+12	prej	O	O	-
+13	ku	O	O	-
+14	dha	O	O	-
+15	dorëheqjen	O	O	-
+16	më	O	O	-
+17	1873	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0106
+# text = Ajo na bën të ndihemi dinjitozë përballë botës së madhe .
+1	Ajo	O	O	-
+2	na	O	O	-
+3	bën	O	O	-
+4	të	O	O	-
+5	ndihemi	O	O	-
+6	dinjitozë	O	O	-
+7	përballë	O	O	-
+8	botës	O	O	-
+9	së	O	O	-
+10	madhe	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0107
+# text = Në 1913 në Konferencen e ambasadoreve në Londer u njoh shteti shqiptar dhe kufijte e sotme të tij .
+1	Në	O	O	-
+2	1913	O	O	-
+3	në	O	O	-
+4	Konferencen	B-ORG	B-MISC	both
+5	e	I-ORG	I-MISC	both
+6	ambasadoreve	I-ORG	I-MISC	both
+7	në	O	O	-
+8	Londer	B-LOC	B-LOC	both
+9	u	O	O	-
+10	njoh	O	O	-
+11	shteti	O	O	-
+12	shqiptar	O	B-MISC	-
+13	dhe	O	O	-
+14	kufijte	O	O	-
+15	e	O	O	-
+16	sotme	O	O	-
+17	të	O	O	-
+18	tij	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0108
+# text = Në kryeqytetin osman mbante kontakte me figurat kulturore shqiptare .
+1	Në	O	O	-
+2	kryeqytetin	O	O	-
+3	osman	O	B-MISC	-
+4	mbante	O	O	-
+5	kontakte	O	O	-
+6	me	O	O	-
+7	figurat	O	O	-
+8	kulturore	O	O	-
+9	shqiptare	O	B-MISC	-
+10	.	O	O	-
+
+# sent_id = albner-test-0109
+# text = Pashko Vasa qe veprimtar i Lëvizjes Kombëtare Shqiptare .
+1	Pashko	B-PER	B-PER	both
+2	Vasa	I-PER	I-PER	both
+3	qe	O	O	-
+4	veprimtar	O	O	-
+5	i	O	O	-
+6	Lëvizjes	O	B-MISC	-
+7	Kombëtare	O	I-MISC	-
+8	Shqiptare	O	I-MISC	-
+9	.	O	O	-
+
+# sent_id = albner-test-0110
+# text = Asim Vokshi ndoqi Akademinë Ushtarake në Itali prej nga u kthye më 1932 me gradën nëntoger .
+1	Asim	B-PER	B-PER	both
+2	Vokshi	I-PER	I-PER	both
+3	ndoqi	O	O	-
+4	Akademinë	B-ORG	B-ORG	both
+5	Ushtarake	I-ORG	I-ORG	both
+6	në	O	O	-
+7	Itali	B-LOC	B-LOC	both
+8	prej	O	O	-
+9	nga	O	O	-
+10	u	O	O	-
+11	kthye	O	O	-
+12	më	O	O	-
+13	1932	O	O	-
+14	me	O	O	-
+15	gradën	O	O	-
+16	nëntoger	O	B-MISC	-
+17	.	O	O	-
+
+# sent_id = albner-test-0111
+# text = Lindi në Ipek ( sot Pejë ) më 3 nëntor 1900 në kohën e Perandorisë Osmane .
+1	Lindi	O	O	-
+2	në	O	O	-
+3	Ipek	B-LOC	B-LOC	both
+4	(	O	O	-
+5	sot	O	O	-
+6	Pejë	B-LOC	B-LOC	both
+7	)	O	O	-
+8	më	O	O	-
+9	3	O	O	-
+10	nëntor	O	O	-
+11	1900	O	O	-
+12	në	O	O	-
+13	kohën	O	O	-
+14	e	O	O	-
+15	Perandorisë	B-LOC	B-MISC	both
+16	Osmane	I-LOC	B-MISC	both
+17	.	O	O	-
+
+# sent_id = albner-test-0112
+# text = Më 1882 boton në Stamboll një gramatikë shqipe në dialektin toskë .
+1	Më	O	O	-
+2	1882	O	O	-
+3	boton	O	O	-
+4	në	O	O	-
+5	Stamboll	B-LOC	B-LOC	both
+6	një	O	O	-
+7	gramatikë	O	O	-
+8	shqipe	O	B-MISC	-
+9	në	O	O	-
+10	dialektin	O	B-MISC	-
+11	toskë	O	I-MISC	-
+12	.	O	O	-
+
+# sent_id = albner-test-0113
+# text = Më 28 nëntor 1932 , me rastin e 20-vjetorit të Pavarësisë , me kërkesën e popullit të Vlorës dhe me vendim të Qeverisë Mbretërore , trupi i tij u zhvendos në Vlorë .
+1	Më	O	O	-
+2	28	O	O	-
+3	nëntor	O	O	-
+4	1932	O	O	-
+5	,	O	O	-
+6	me	O	O	-
+7	rastin	O	O	-
+8	e	O	O	-
+9	20-vjetorit	O	O	-
+10	të	O	O	-
+11	Pavarësisë	O	O	-
+12	,	O	O	-
+13	me	O	O	-
+14	kërkesën	O	O	-
+15	e	O	O	-
+16	popullit	O	O	-
+17	të	O	O	-
+18	Vlorës	B-LOC	B-LOC	both
+19	dhe	O	O	-
+20	me	O	O	-
+21	vendim	O	O	-
+22	të	O	O	-
+23	Qeverisë	B-ORG	B-ORG	alex
+24	Mbretërore	I-ORG	I-ORG	alex
+25	,	O	O	-
+26	trupi	O	O	-
+27	i	O	O	-
+28	tij	O	O	-
+29	u	O	O	-
+30	zhvendos	O	O	-
+31	në	O	O	-
+32	Vlorë	B-LOC	B-LOC	both
+33	.	O	O	-
+
+# sent_id = albner-test-0114
+# text = Klima për këtë nismë ishte parapërgatitur nga Syrjai dhe i biri .
+1	Klima	O	O	-
+2	për	O	O	-
+3	këtë	O	O	-
+4	nismë	O	O	-
+5	ishte	O	O	-
+6	parapërgatitur	O	O	-
+7	nga	O	O	-
+8	Syrjai	B-PER	B-PER	both
+9	dhe	O	O	-
+10	i	O	O	-
+11	biri	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0115
+# text = Barleti u lind dhe u rrit në Shkodër , atëherë pjesë e Republikës së Venedikut .
+1	Barleti	B-PER	B-PER	both
+2	u	O	O	-
+3	lind	O	O	-
+4	dhe	O	O	-
+5	u	O	O	-
+6	rrit	O	O	-
+7	në	O	O	-
+8	Shkodër	B-LOC	B-LOC	both
+9	,	O	O	-
+10	atëherë	O	O	-
+11	pjesë	O	O	-
+12	e	O	O	-
+13	Republikës	B-LOC	B-MISC	both
+14	së	I-LOC	I-MISC	both
+15	Venedikut	I-LOC	I-MISC	both
+16	.	O	O	-
+
+# sent_id = albner-test-0116
+# text = Ato shërbenin kryesisht për transport agrumesh .
+1	Ato	O	O	-
+2	shërbenin	O	O	-
+3	kryesisht	O	O	-
+4	për	O	O	-
+5	transport	O	O	-
+6	agrumesh	O	O	-
+7	.	O	O	-
+
+# sent_id = albner-test-0117
+# text = U strehua në fshatrat e Rrjollit dhe Barbullushit në rrethinat e Shkodrës .
+1	U	O	O	-
+2	strehua	O	O	-
+3	në	O	O	-
+4	fshatrat	O	O	-
+5	e	O	O	-
+6	Rrjollit	B-LOC	B-LOC	both
+7	dhe	O	O	-
+8	Barbullushit	B-LOC	B-LOC	both
+9	në	O	O	-
+10	rrethinat	O	O	-
+11	e	O	O	-
+12	Shkodrës	B-LOC	B-LOC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0118
+# text = Më 1845 u caktua kajmekam i kazasë së Gucisë , duke pasuar të atin në atë zyrë .
+1	Më	O	O	-
+2	1845	O	O	-
+3	u	O	O	-
+4	caktua	O	O	-
+5	kajmekam	O	O	-
+6	i	O	O	-
+7	kazasë	O	B-LOC	-
+8	së	O	I-LOC	-
+9	Gucisë	B-LOC	I-LOC	both
+10	,	O	O	-
+11	duke	O	O	-
+12	pasuar	O	O	-
+13	të	O	O	-
+14	atin	O	O	-
+15	në	O	O	-
+16	atë	O	O	-
+17	zyrë	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0119
+# text = Nënë Tereza më vonë mori çmime të tjera indiane , duke përfshirë edhe Bharat Ratna ( çmimin më të lartë civil të Indisë ) në 1980 .
+1	Nënë	O	B-PER	-
+2	Tereza	B-PER	I-PER	both
+3	më	O	O	-
+4	vonë	O	O	-
+5	mori	O	O	-
+6	çmime	O	O	-
+7	të	O	O	-
+8	tjera	O	O	-
+9	indiane	O	B-MISC	-
+10	,	O	O	-
+11	duke	O	O	-
+12	përfshirë	O	O	-
+13	edhe	O	O	-
+14	Bharat	O	B-MISC	-
+15	Ratna	O	I-MISC	-
+16	(	O	O	-
+17	çmimin	O	O	-
+18	më	O	O	-
+19	të	O	O	-
+20	lartë	O	O	-
+21	civil	O	O	-
+22	të	O	O	-
+23	Indisë	B-LOC	B-LOC	both
+24	)	O	O	-
+25	në	O	O	-
+26	1980	O	O	-
+27	.	O	O	-
+
+# sent_id = albner-test-0120
+# text = Atë traditë do ta vijojnë edhe autorët pasardhës të Shqipërisë veriore .
+1	Atë	O	O	-
+2	traditë	O	O	-
+3	do	O	O	-
+4	ta	O	O	-
+5	vijojnë	O	O	-
+6	edhe	O	O	-
+7	autorët	O	O	-
+8	pasardhës	O	O	-
+9	të	O	O	-
+10	Shqipërisë	B-LOC	B-LOC	both
+11	veriore	O	I-LOC	-
+12	.	O	O	-
+
+# sent_id = albner-test-0121
+# text = Skënderbeu në fillesë luftoi për Perandorinë Osmane dhe më pas drejtoi një kryengritje kundër saj .
+1	Skënderbeu	B-PER	B-PER	both
+2	në	O	O	-
+3	fillesë	O	O	-
+4	luftoi	O	O	-
+5	për	O	O	-
+6	Perandorinë	B-LOC	B-MISC	both
+7	Osmane	I-LOC	B-MISC	both
+8	dhe	O	O	-
+9	më	O	O	-
+10	pas	O	O	-
+11	drejtoi	O	O	-
+12	një	O	O	-
+13	kryengritje	O	O	-
+14	kundër	O	O	-
+15	saj	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0122
+# text = Më 1893 Haxhi Zeka me Bajram Currin organizuan kryengritjen që përfshiu Pejën , Gjakovën e vise të tjera të Kosovës kundër padrejtësive ekonomike e politike të perandorisë .
+1	Më	O	O	-
+2	1893	O	O	-
+3	Haxhi	O	B-PER	-
+4	Zeka	B-PER	I-PER	megi
+5	me	O	O	-
+6	Bajram	B-PER	B-PER	both
+7	Currin	I-PER	I-PER	both
+8	organizuan	O	O	-
+9	kryengritjen	O	O	-
+10	që	O	O	-
+11	përfshiu	O	O	-
+12	Pejën	B-LOC	B-LOC	both
+13	,	O	O	-
+14	Gjakovën	B-LOC	B-LOC	both
+15	e	O	O	-
+16	vise	O	O	-
+17	të	O	O	-
+18	tjera	O	O	-
+19	të	O	O	-
+20	Kosovës	B-LOC	B-LOC	both
+21	kundër	O	O	-
+22	padrejtësive	O	O	-
+23	ekonomike	O	O	-
+24	e	O	O	-
+25	politike	O	O	-
+26	të	O	O	-
+27	perandorisë	O	O	-
+28	.	O	O	-
+
+# sent_id = albner-test-0123
+# text = Më 5 Shtator 2017 , Katedralja e Shën Terezës , katedralja e parë Katolike Romake e quajtur për nder të Terezës , u shenjtërua në Kosovë .
+1	Më	O	O	-
+2	5	O	O	-
+3	Shtator	O	O	-
+4	2017	O	O	-
+5	,	O	O	-
+6	Katedralja	B-LOC	B-LOC	both
+7	e	I-LOC	I-LOC	both
+8	Shën	I-LOC	I-LOC	both
+9	Terezës	I-LOC	I-LOC	both
+10	,	O	O	-
+11	katedralja	O	O	-
+12	e	O	O	-
+13	parë	O	O	-
+14	Katolike	O	O	-
+15	Romake	O	O	-
+16	e	O	O	-
+17	quajtur	O	O	-
+18	për	O	O	-
+19	nder	O	O	-
+20	të	O	O	-
+21	Terezës	B-PER	B-PER	both
+22	,	O	O	-
+23	u	O	O	-
+24	shenjtërua	O	O	-
+25	në	O	O	-
+26	Kosovë	B-LOC	B-LOC	both
+27	.	O	O	-
+
+# sent_id = albner-test-0124
+# text = Në vitin 1988 Ismaili u bë anëtar i Institutit Francez .
+1	Në	O	O	-
+2	vitin	O	O	-
+3	1988	O	O	-
+4	Ismaili	B-PER	B-PER	both
+5	u	O	O	-
+6	bë	O	O	-
+7	anëtar	O	O	-
+8	i	O	O	-
+9	Institutit	B-ORG	B-ORG	both
+10	Francez	I-ORG	I-ORG	both
+11	.	O	O	-
+
+# sent_id = albner-test-0125
+# text = Ajo përfshin studimin e lëndës dhe lëvizjen e saj në fabrikën e hapësirë-kohës , si dhe konceptet e forcës dhe energjisë .
+1	Ajo	O	O	-
+2	përfshin	O	O	-
+3	studimin	O	O	-
+4	e	O	O	-
+5	lëndës	O	O	-
+6	dhe	O	O	-
+7	lëvizjen	O	O	-
+8	e	O	O	-
+9	saj	O	O	-
+10	në	O	O	-
+11	fabrikën	O	O	-
+12	e	O	O	-
+13	hapësirë-kohës	O	O	-
+14	,	O	O	-
+15	si	O	O	-
+16	dhe	O	O	-
+17	konceptet	O	O	-
+18	e	O	O	-
+19	forcës	O	O	-
+20	dhe	O	O	-
+21	energjisë	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0126
+# text = Atje dha leksione fizike , astronomie dhe psikologjie .
+1	Atje	O	O	-
+2	dha	O	O	-
+3	leksione	O	O	-
+4	fizike	O	O	-
+5	,	O	O	-
+6	astronomie	O	O	-
+7	dhe	O	O	-
+8	psikologjie	O	O	-
+9	.	O	O	-
+
+# sent_id = albner-test-0127
+# text = Kryesisht për tingujt e gjuhës shqipe që nuk i ka latinishtja ( g , gj , th , dh , z , x , i ) ka edhe pesë shkronja të posaçme .
+1	Kryesisht	O	O	-
+2	për	O	O	-
+3	tingujt	O	O	-
+4	e	O	O	-
+5	gjuhës	O	B-MISC	-
+6	shqipe	O	I-MISC	-
+7	që	O	O	-
+8	nuk	O	O	-
+9	i	O	O	-
+10	ka	O	O	-
+11	latinishtja	O	B-MISC	-
+12	(	O	O	-
+13	g	O	O	-
+14	,	O	O	-
+15	gj	O	O	-
+16	,	O	O	-
+17	th	O	O	-
+18	,	O	O	-
+19	dh	O	O	-
+20	,	O	O	-
+21	z	O	O	-
+22	,	O	O	-
+23	x	O	O	-
+24	,	O	O	-
+25	i	O	O	-
+26	)	O	O	-
+27	ka	O	O	-
+28	edhe	O	O	-
+29	pesë	O	O	-
+30	shkronja	O	O	-
+31	të	O	O	-
+32	posaçme	O	O	-
+33	.	O	O	-
+
+# sent_id = albner-test-0128
+# text = Skënderbeu u përpoq të siguronte ndihma për të çliruar territore tjera që ishin nën osmanët .
+1	Skënderbeu	B-PER	B-PER	both
+2	u	O	O	-
+3	përpoq	O	O	-
+4	të	O	O	-
+5	siguronte	O	O	-
+6	ndihma	O	O	-
+7	për	O	O	-
+8	të	O	O	-
+9	çliruar	O	O	-
+10	territore	O	O	-
+11	tjera	O	O	-
+12	që	O	O	-
+13	ishin	O	O	-
+14	nën	O	O	-
+15	osmanët	O	B-MISC	-
+16	.	O	O	-
+
+# sent_id = albner-test-0129
+# text = Astrofizika u zhvillua nga shkenca e vjetër e astronomisë .
+1	Astrofizika	O	O	-
+2	u	O	O	-
+3	zhvillua	O	O	-
+4	nga	O	O	-
+5	shkenca	O	O	-
+6	e	O	O	-
+7	vjetër	O	O	-
+8	e	O	O	-
+9	astronomisë	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0130
+# text = Nga viti 1945 deri në vitin 1952 , u rindertua porti i Durrësit dhe disa kalata betoni në Vlorë , Sarandë e Shëngjin .
+1	Nga	O	O	-
+2	viti	O	O	-
+3	1945	O	O	-
+4	deri	O	O	-
+5	në	O	O	-
+6	vitin	O	O	-
+7	1952	O	O	-
+8	,	O	O	-
+9	u	O	O	-
+10	rindertua	O	O	-
+11	porti	B-LOC	B-LOC	notes
+12	i	I-LOC	I-LOC	notes
+13	Durrësit	I-LOC	I-LOC	notes
+14	dhe	O	O	-
+15	disa	O	O	-
+16	kalata	O	O	-
+17	betoni	O	O	-
+18	në	O	O	-
+19	Vlorë	B-LOC	B-LOC	both
+20	,	O	O	-
+21	Sarandë	B-LOC	B-LOC	both
+22	e	O	O	-
+23	Shëngjin	B-LOC	B-LOC	both
+24	.	O	O	-
+
+# sent_id = albner-test-0131
+# text = Konsulli austro-hungarez në Vlorë , Lejhanec , i referohej Gurakuqit si `` sekretar '' i Ismail Qemalit .
+1	Konsulli	O	O	-
+2	austro-hungarez	O	B-MISC	-
+3	në	O	O	-
+4	Vlorë	B-LOC	B-LOC	both
+5	,	O	O	-
+6	Lejhanec	B-PER	B-PER	both
+7	,	O	O	-
+8	i	O	O	-
+9	referohej	O	O	-
+10	Gurakuqit	B-PER	B-PER	both
+11	si	O	O	-
+12	``	O	O	-
+13	sekretar	O	O	-
+14	''	O	O	-
+15	i	O	O	-
+16	Ismail	B-PER	B-PER	both
+17	Qemalit	I-PER	I-PER	both
+18	.	O	O	-
+
+# sent_id = albner-test-0132
+# text = Sulmet e ushtrive osmane për pushtimin e viseve shqiptare nisën në mesin e viteve 80 të shekullit XIV .
+1	Sulmet	O	O	-
+2	e	O	O	-
+3	ushtrive	O	B-ORG	-
+4	osmane	O	I-ORG	-
+5	për	O	O	-
+6	pushtimin	O	O	-
+7	e	O	O	-
+8	viseve	O	O	-
+9	shqiptare	O	B-MISC	-
+10	nisën	O	O	-
+11	në	O	O	-
+12	mesin	O	O	-
+13	e	O	O	-
+14	viteve	O	O	-
+15	80	O	O	-
+16	të	O	O	-
+17	shekullit	O	B-MISC	-
+18	XIV	O	I-MISC	-
+19	.	O	O	-
+
+# sent_id = albner-test-0133
+# text = Një vit më pas u emërua me rrogë nëpunës përkthimi në zyrën e shëndetësisë .
+1	Një	O	O	-
+2	vit	O	O	-
+3	më	O	O	-
+4	pas	O	O	-
+5	u	O	O	-
+6	emërua	O	O	-
+7	me	O	O	-
+8	rrogë	O	O	-
+9	nëpunës	O	O	-
+10	përkthimi	O	O	-
+11	në	O	O	-
+12	zyrën	O	B-ORG	-
+13	e	O	I-ORG	-
+14	shëndetësisë	O	I-ORG	-
+15	.	O	O	-
+
+# sent_id = albner-test-0134
+# text = Emri `` dhjetor '' është përkthim dhe adaptim nga Latinishtja për fjalën `` dhjetë '' ( `` decem '' ) .
+1	Emri	O	O	-
+2	``	O	O	-
+3	dhjetor	O	B-MISC	-
+4	''	O	O	-
+5	është	O	O	-
+6	përkthim	O	O	-
+7	dhe	O	O	-
+8	adaptim	O	O	-
+9	nga	O	O	-
+10	Latinishtja	O	B-MISC	-
+11	për	O	O	-
+12	fjalën	O	O	-
+13	``	O	O	-
+14	dhjetë	O	O	-
+15	''	O	O	-
+16	(	O	O	-
+17	``	O	O	-
+18	decem	O	O	-
+19	''	O	O	-
+20	)	O	O	-
+21	.	O	O	-
+
+# sent_id = albner-test-0135
+# text = U bë i njohur për rezistencën e tij më 7 prill 1939 ndaj forcave italiane gjatë pushtimit italian të Shqipërisë , ku ra dëshmor dhe pas vdekjes u nderua Hero i Popullit .
+1	U	O	O	-
+2	bë	O	O	-
+3	i	O	O	-
+4	njohur	O	O	-
+5	për	O	O	-
+6	rezistencën	O	O	-
+7	e	O	O	-
+8	tij	O	O	-
+9	më	O	O	-
+10	7	O	O	-
+11	prill	O	O	-
+12	1939	O	O	-
+13	ndaj	O	O	-
+14	forcave	O	B-ORG	-
+15	italiane	O	I-ORG	-
+16	gjatë	O	O	-
+17	pushtimit	O	B-MISC	-
+18	italian	O	I-MISC	-
+19	të	O	I-MISC	-
+20	Shqipërisë	B-LOC	I-MISC	both
+21	,	O	O	-
+22	ku	O	O	-
+23	ra	O	O	-
+24	dëshmor	O	O	-
+25	dhe	O	O	-
+26	pas	O	O	-
+27	vdekjes	O	O	-
+28	u	O	O	-
+29	nderua	O	O	-
+30	Hero	O	B-MISC	-
+31	i	O	I-MISC	-
+32	Popullit	O	I-MISC	-
+33	.	O	O	-
+
+# sent_id = albner-test-0136
+# text = Pasi u emërua vali në Tripoli , i mikluar nga nderimet dhe i përgëzuar për besnikërinë , nisi të dyshonte .
+1	Pasi	O	O	-
+2	u	O	O	-
+3	emërua	O	O	-
+4	vali	O	B-MISC	-
+5	në	O	O	-
+6	Tripoli	B-LOC	B-LOC	both
+7	,	O	O	-
+8	i	O	O	-
+9	mikluar	O	O	-
+10	nga	O	O	-
+11	nderimet	O	O	-
+12	dhe	O	O	-
+13	i	O	O	-
+14	përgëzuar	O	O	-
+15	për	O	O	-
+16	besnikërinë	O	O	-
+17	,	O	O	-
+18	nisi	O	O	-
+19	të	O	O	-
+20	dyshonte	O	O	-
+21	.	O	O	-
+
+# sent_id = albner-test-0137
+# text = Fizika e epokës së rilindjes mori formë nga shumë fizikanë , më i famshmi nga të cilët qe Isak Njutoni .
+1	Fizika	O	O	-
+2	e	O	O	-
+3	epokës	O	O	-
+4	së	O	O	-
+5	rilindjes	O	O	-
+6	mori	O	O	-
+7	formë	O	O	-
+8	nga	O	O	-
+9	shumë	O	O	-
+10	fizikanë	O	O	-
+11	,	O	O	-
+12	më	O	O	-
+13	i	O	O	-
+14	famshmi	O	O	-
+15	nga	O	O	-
+16	të	O	O	-
+17	cilët	O	O	-
+18	qe	O	O	-
+19	Isak	B-PER	B-PER	both
+20	Njutoni	I-PER	I-PER	both
+21	.	O	O	-
+
+# sent_id = albner-test-0138
+# text = Kur u vendos regjimi komunist në Shqipëri ai ishte vetëm 8 vjeç .
+1	Kur	O	O	-
+2	u	O	O	-
+3	vendos	O	O	-
+4	regjimi	O	B-MISC	-
+5	komunist	O	I-MISC	-
+6	në	O	O	-
+7	Shqipëri	B-LOC	B-LOC	both
+8	ai	O	O	-
+9	ishte	O	O	-
+10	vetëm	O	O	-
+11	8	O	O	-
+12	vjeç	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0139
+# text = Ishte shkrues poezish dhe sprovash letrare me pseudonimin `` Brutus '' , të cilat u përmblodhën në vëllimin `` Qortimet e vjeshtës '' .
+1	Ishte	O	O	-
+2	shkrues	O	O	-
+3	poezish	O	O	-
+4	dhe	O	O	-
+5	sprovash	O	O	-
+6	letrare	O	O	-
+7	me	O	O	-
+8	pseudonimin	O	O	-
+9	``	O	O	-
+10	Brutus	B-PER	B-PER	both
+11	''	O	O	-
+12	,	O	O	-
+13	të	O	O	-
+14	cilat	O	O	-
+15	u	O	O	-
+16	përmblodhën	O	O	-
+17	në	O	O	-
+18	vëllimin	O	O	-
+19	``	O	O	-
+20	Qortimet	O	B-MISC	-
+21	e	O	I-MISC	-
+22	vjeshtës	O	I-MISC	-
+23	''	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0140
+# text = Dorëshkrimet e tij u dërguan në Londër më 15 mars 1860 .
+1	Dorëshkrimet	O	O	-
+2	e	O	O	-
+3	tij	O	O	-
+4	u	O	O	-
+5	dërguan	O	O	-
+6	në	O	O	-
+7	Londër	B-LOC	B-LOC	both
+8	më	O	O	-
+9	15	O	O	-
+10	mars	O	O	-
+11	1860	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0141
+# text = Presidenti është komandanti i përgjithshëm i ushtrisë dhe përfaqësuesi i unitetit të popullit shqiptar .
+1	Presidenti	O	O	-
+2	është	O	O	-
+3	komandanti	O	B-MISC	-
+4	i	O	I-MISC	-
+5	përgjithshëm	O	I-MISC	-
+6	i	O	O	-
+7	ushtrisë	O	O	-
+8	dhe	O	O	-
+9	përfaqësuesi	O	O	-
+10	i	O	O	-
+11	unitetit	O	O	-
+12	të	O	O	-
+13	popullit	O	B-MISC	-
+14	shqiptar	O	I-MISC	-
+15	.	O	O	-
+
+# sent_id = albner-test-0142
+# text = Në vitin 1992 Shqipëria shpalli publikisht dëshirën e saj për t'u bërë anëtare e NATO-s , dëshirë e cila u pasua me ndërmarrjen e hapave konkrete në këtë drejtim .
+1	Në	O	O	-
+2	vitin	O	O	-
+3	1992	O	O	-
+4	Shqipëria	B-ORG	B-LOC	both
+5	shpalli	O	O	-
+6	publikisht	O	O	-
+7	dëshirën	O	O	-
+8	e	O	O	-
+9	saj	O	O	-
+10	për	O	O	-
+11	t'u	O	O	-
+12	bërë	O	O	-
+13	anëtare	O	O	-
+14	e	O	O	-
+15	NATO-s	B-ORG	B-ORG	both
+16	,	O	O	-
+17	dëshirë	O	O	-
+18	e	O	O	-
+19	cila	O	O	-
+20	u	O	O	-
+21	pasua	O	O	-
+22	me	O	O	-
+23	ndërmarrjen	O	O	-
+24	e	O	O	-
+25	hapave	O	O	-
+26	konkrete	O	O	-
+27	në	O	O	-
+28	këtë	O	O	-
+29	drejtim	O	O	-
+30	.	O	O	-
+
+# sent_id = albner-test-0143
+# text = U formua Lidhja e Lezhës , një aleancë politike dhe ushtarake kryetar i së cilës u zgjodh Skënderbeu .
+1	U	O	O	-
+2	formua	O	O	-
+3	Lidhja	B-ORG	B-ORG	both
+4	e	I-ORG	I-ORG	both
+5	Lezhës	I-ORG	I-ORG	both
+6	,	O	O	-
+7	një	O	O	-
+8	aleancë	O	O	-
+9	politike	O	O	-
+10	dhe	O	O	-
+11	ushtarake	O	O	-
+12	kryetar	O	O	-
+13	i	O	O	-
+14	së	O	O	-
+15	cilës	O	O	-
+16	u	O	O	-
+17	zgjodh	O	O	-
+18	Skënderbeu	B-PER	B-PER	both
+19	.	O	O	-
+
+# sent_id = albner-test-0144
+# text = Shteti iranian në shenjë nderimi për kontributin e tij në gjuhën perse i kushtoi një emetim special pullash postare me imazhin e tij .
+1	Shteti	O	O	-
+2	iranian	O	B-MISC	-
+3	në	O	O	-
+4	shenjë	O	O	-
+5	nderimi	O	O	-
+6	për	O	O	-
+7	kontributin	O	O	-
+8	e	O	O	-
+9	tij	O	O	-
+10	në	O	O	-
+11	gjuhën	O	B-MISC	-
+12	perse	O	I-MISC	-
+13	i	O	O	-
+14	kushtoi	O	O	-
+15	një	O	O	-
+16	emetim	O	O	-
+17	special	O	O	-
+18	pullash	O	O	-
+19	postare	O	O	-
+20	me	O	O	-
+21	imazhin	O	O	-
+22	e	O	O	-
+23	tij	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0145
+# text = Në bashkëpunim me qarqet patriotike , ata parashtruan në Memorandumin e Greçës .
+1	Në	O	O	-
+2	bashkëpunim	O	O	-
+3	me	O	O	-
+4	qarqet	O	B-ORG	-
+5	patriotike	O	I-ORG	-
+6	,	O	O	-
+7	ata	O	O	-
+8	parashtruan	O	O	-
+9	në	O	O	-
+10	Memorandumin	O	B-ORG	-
+11	e	O	I-ORG	-
+12	Greçës	B-LOC	I-ORG	alex
+13	.	O	O	-
+
+# sent_id = albner-test-0146
+# text = Ajo ishte anëtare e shumë shoqërive të studiuesve , të tilla si Akademia Italiane .
+1	Ajo	O	O	-
+2	ishte	O	O	-
+3	anëtare	O	O	-
+4	e	O	O	-
+5	shumë	O	O	-
+6	shoqërive	O	O	-
+7	të	O	O	-
+8	studiuesve	O	O	-
+9	,	O	O	-
+10	të	O	O	-
+11	tilla	O	O	-
+12	si	O	O	-
+13	Akademia	B-ORG	B-ORG	both
+14	Italiane	I-ORG	I-ORG	both
+15	.	O	O	-
+
+# sent_id = albner-test-0147
+# text = Në vitin 1443 trupat hungareze të komanduara nga Janosh Huniadi u futën në thellësi të Ballkanit .
+1	Në	O	O	-
+2	vitin	O	O	-
+3	1443	O	O	-
+4	trupat	O	O	-
+5	hungareze	O	B-MISC	-
+6	të	O	O	-
+7	komanduara	O	O	-
+8	nga	O	O	-
+9	Janosh	B-PER	B-PER	both
+10	Huniadi	I-PER	I-PER	both
+11	u	O	O	-
+12	futën	O	O	-
+13	në	O	O	-
+14	thellësi	O	O	-
+15	të	O	O	-
+16	Ballkanit	B-LOC	B-LOC	both
+17	.	O	O	-
+
+# sent_id = albner-test-0148
+# text = Në fillim të vitit 1970 shtëpia botuese franceze Albin Michel botoi në frëngjisht romanin `` Gjenerali i ushtrisë së vdekur '' .
+1	Në	O	O	-
+2	fillim	O	O	-
+3	të	O	O	-
+4	vitit	O	O	-
+5	1970	O	O	-
+6	shtëpia	O	O	-
+7	botuese	O	O	-
+8	franceze	O	B-MISC	-
+9	Albin	B-ORG	B-MISC	both
+10	Michel	I-ORG	I-MISC	both
+11	botoi	O	O	-
+12	në	O	O	-
+13	frëngjisht	O	O	-
+14	romanin	O	O	-
+15	``	O	O	-
+16	Gjenerali	O	B-MISC	-
+17	i	O	I-MISC	-
+18	ushtrisë	O	I-MISC	-
+19	së	O	I-MISC	-
+20	vdekur	O	I-MISC	-
+21	''	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0149
+# text = Jeronim de Rada ( 29 dhjetor 1814 - 28 shkurt , 1903 ) , ishte mësues , botues , folklorist , filolog , poet dhe shkrimtar italo-arbëresh .
+1	Jeronim	B-PER	B-PER	both
+2	de	I-PER	I-PER	both
+3	Rada	I-PER	I-PER	both
+4	(	O	O	-
+5	29	O	O	-
+6	dhjetor	O	O	-
+7	1814	O	O	-
+8	-	O	O	-
+9	28	O	O	-
+10	shkurt	O	O	-
+11	,	O	O	-
+12	1903	O	O	-
+13	)	O	O	-
+14	,	O	O	-
+15	ishte	O	O	-
+16	mësues	O	O	-
+17	,	O	O	-
+18	botues	O	O	-
+19	,	O	O	-
+20	folklorist	O	O	-
+21	,	O	O	-
+22	filolog	O	O	-
+23	,	O	O	-
+24	poet	O	O	-
+25	dhe	O	O	-
+26	shkrimtar	O	O	-
+27	italo-arbëresh	O	B-MISC	-
+28	.	O	O	-
+
+# sent_id = albner-test-0150
+# text = Zhillimet në termodinamikë çuan në zhvillimin e mjeteve të motorizuara për transportin , si motori me avull .
+1	Zhillimet	O	O	-
+2	në	O	O	-
+3	termodinamikë	O	O	-
+4	çuan	O	O	-
+5	në	O	O	-
+6	zhvillimin	O	O	-
+7	e	O	O	-
+8	mjeteve	O	O	-
+9	të	O	O	-
+10	motorizuara	O	O	-
+11	për	O	O	-
+12	transportin	O	O	-
+13	,	O	O	-
+14	si	O	O	-
+15	motori	O	O	-
+16	me	O	O	-
+17	avull	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0151
+# text = Asim Vokshi u lind në Gjakovë , Kosovë në një familje me tradita patriotike .
+1	Asim	B-PER	B-PER	both
+2	Vokshi	I-PER	I-PER	both
+3	u	O	O	-
+4	lind	O	O	-
+5	në	O	O	-
+6	Gjakovë	B-LOC	B-LOC	both
+7	,	O	O	-
+8	Kosovë	B-LOC	B-LOC	both
+9	në	O	O	-
+10	një	O	O	-
+11	familje	O	O	-
+12	me	O	O	-
+13	tradita	O	O	-
+14	patriotike	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0152
+# text = U lind më 13 tetor 1931 në Menkulas të rrethit të Devollit afër Korçës dhe u nda nga jeta më 3 shkurt 2017 në Tiranë .
+1	U	O	O	-
+2	lind	O	O	-
+3	më	O	O	-
+4	13	O	O	-
+5	tetor	O	O	-
+6	1931	O	O	-
+7	në	O	O	-
+8	Menkulas	B-LOC	B-LOC	both
+9	të	O	O	-
+10	rrethit	O	B-LOC	-
+11	të	O	I-LOC	-
+12	Devollit	B-LOC	I-LOC	both
+13	afër	O	O	-
+14	Korçës	B-LOC	B-LOC	both
+15	dhe	O	O	-
+16	u	O	O	-
+17	nda	O	O	-
+18	nga	O	O	-
+19	jeta	O	O	-
+20	më	O	O	-
+21	3	O	O	-
+22	shkurt	O	O	-
+23	2017	O	O	-
+24	në	O	O	-
+25	Tiranë	B-LOC	B-LOC	both
+26	.	O	O	-
+
+# sent_id = albner-test-0153
+# text = Dhjetori ( ose dimërori ose shënëndreu ) është muaji i dymbëdhjetë dhe i fundit në Kalendarin Gregorian dhe ka 31 ditë .
+1	Dhjetori	O	B-MISC	-
+2	(	O	O	-
+3	ose	O	O	-
+4	dimërori	O	B-MISC	-
+5	ose	O	O	-
+6	shënëndreu	O	B-MISC	-
+7	)	O	O	-
+8	është	O	O	-
+9	muaji	O	O	-
+10	i	O	O	-
+11	dymbëdhjetë	O	O	-
+12	dhe	O	O	-
+13	i	O	O	-
+14	fundit	O	O	-
+15	në	O	O	-
+16	Kalendarin	O	B-MISC	-
+17	Gregorian	O	I-MISC	-
+18	dhe	O	O	-
+19	ka	O	O	-
+20	31	O	O	-
+21	ditë	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0154
+# text = Fillimi i krijimeve të vendbanimeve në Australi saktësisht ende nuk dihet .
+1	Fillimi	O	O	-
+2	i	O	O	-
+3	krijimeve	O	O	-
+4	të	O	O	-
+5	vendbanimeve	O	O	-
+6	në	O	O	-
+7	Australi	B-LOC	B-LOC	both
+8	saktësisht	O	O	-
+9	ende	O	O	-
+10	nuk	O	O	-
+11	dihet	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0155
+# text = Një zhvillim i mëvonshëm është elektrodinamika kuantike , e cila përfshin ligjet e teorisë kuantike në mënyrë që të shpjegojë bashkëveprimin e rrezatimit me lëndën .
+1	Një	O	O	-
+2	zhvillim	O	O	-
+3	i	O	O	-
+4	mëvonshëm	O	O	-
+5	është	O	O	-
+6	elektrodinamika	O	O	-
+7	kuantike	O	O	-
+8	,	O	O	-
+9	e	O	O	-
+10	cila	O	O	-
+11	përfshin	O	O	-
+12	ligjet	O	O	-
+13	e	O	O	-
+14	teorisë	O	O	-
+15	kuantike	O	O	-
+16	në	O	O	-
+17	mënyrë	O	O	-
+18	që	O	O	-
+19	të	O	O	-
+20	shpjegojë	O	O	-
+21	bashkëveprimin	O	O	-
+22	e	O	O	-
+23	rrezatimit	O	O	-
+24	me	O	O	-
+25	lëndën	O	O	-
+26	.	O	O	-
+
+# sent_id = albner-test-0156
+# text = Mërgimi i tij në Paris qe i frytshëm dhe i mundësoi sukses të mëtejshëm , si në shqip ashtu edhe në frëngjisht .
+1	Mërgimi	O	O	-
+2	i	O	O	-
+3	tij	O	O	-
+4	në	O	O	-
+5	Paris	B-LOC	B-LOC	both
+6	qe	O	O	-
+7	i	O	O	-
+8	frytshëm	O	O	-
+9	dhe	O	O	-
+10	i	O	O	-
+11	mundësoi	O	O	-
+12	sukses	O	O	-
+13	të	O	O	-
+14	mëtejshëm	O	O	-
+15	,	O	O	-
+16	si	O	O	-
+17	në	O	O	-
+18	shqip	O	B-MISC	-
+19	ashtu	O	O	-
+20	edhe	O	O	-
+21	në	O	O	-
+22	frëngjisht	O	B-MISC	-
+23	.	O	O	-
+
+# sent_id = albner-test-0157
+# text = Më tej u internua së bashku me familjen e tij në Balliqeser e në Bandërma të Anadollit për afro dy vite të tjera .
+1	Më	O	O	-
+2	tej	O	O	-
+3	u	O	O	-
+4	internua	O	O	-
+5	së	O	O	-
+6	bashku	O	O	-
+7	me	O	O	-
+8	familjen	O	O	-
+9	e	O	O	-
+10	tij	O	O	-
+11	në	O	O	-
+12	Balliqeser	B-LOC	B-LOC	both
+13	e	O	O	-
+14	në	O	O	-
+15	Bandërma	B-LOC	B-LOC	both
+16	të	O	O	-
+17	Anadollit	B-LOC	B-LOC	both
+18	për	O	O	-
+19	afro	O	O	-
+20	dy	O	O	-
+21	vite	O	O	-
+22	të	O	O	-
+23	tjera	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0158
+# text = Më 1884 u kthye në Shqipëri dhe i ndërpreu marrëdhëniet me Shoqërinë Biblike njëherë e përgjithmonë .
+1	Më	O	O	-
+2	1884	O	O	-
+3	u	O	O	-
+4	kthye	O	O	-
+5	në	O	O	-
+6	Shqipëri	B-LOC	B-LOC	both
+7	dhe	O	O	-
+8	i	O	O	-
+9	ndërpreu	O	O	-
+10	marrëdhëniet	O	O	-
+11	me	O	O	-
+12	Shoqërinë	B-ORG	B-ORG	both
+13	Biblike	I-ORG	I-ORG	both
+14	njëherë	O	O	-
+15	e	O	O	-
+16	përgjithmonë	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0159
+# text = Ishte gjithashtu funksionar i Perandorisë Osmane dhe kryetar ushtarak i Lidhjes së Prizrenit .
+1	Ishte	O	O	-
+2	gjithashtu	O	O	-
+3	funksionar	O	O	-
+4	i	O	O	-
+5	Perandorisë	B-LOC	B-MISC	both
+6	Osmane	I-LOC	I-MISC	both
+7	dhe	O	O	-
+8	kryetar	O	O	-
+9	ushtarak	O	O	-
+10	i	O	O	-
+11	Lidhjes	B-ORG	B-ORG	both
+12	së	I-ORG	I-ORG	both
+13	Prizrenit	I-ORG	I-ORG	both
+14	.	O	O	-
+
+# sent_id = albner-test-0160
+# text = Ishte i biri i Halit beut ( 1797–1859 ) dhe Emine hanëmit ( 1814–1861 ) .
+1	Ishte	O	O	-
+2	i	O	O	-
+3	biri	O	O	-
+4	i	O	O	-
+5	Halit	B-PER	B-PER	both
+6	beut	O	I-PER	-
+7	(	O	O	-
+8	1797–1859	O	O	-
+9	)	O	O	-
+10	dhe	O	O	-
+11	Emine	B-PER	B-PER	both
+12	hanëmit	O	I-PER	-
+13	(	O	O	-
+14	1814–1861	O	O	-
+15	)	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0161
+# text = Nga Londra nuk erdhi ndonjë përgjigje inkurajuese .
+1	Nga	O	O	-
+2	Londra	B-ORG	B-LOC	megi
+3	nuk	O	O	-
+4	erdhi	O	O	-
+5	ndonjë	O	O	-
+6	përgjigje	O	O	-
+7	inkurajuese	O	O	-
+8	.	O	O	-
+
+# sent_id = albner-test-0162
+# text = Në mes tyre ka mjaftë fjalë të sferave të jetës mendore .
+1	Në	O	O	-
+2	mes	O	O	-
+3	tyre	O	O	-
+4	ka	O	O	-
+5	mjaftë	O	O	-
+6	fjalë	O	O	-
+7	të	O	O	-
+8	sferave	O	O	-
+9	të	O	O	-
+10	jetës	O	O	-
+11	mendore	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0163
+# text = Ai është nderuar me shumë çmime ndërkombëtare .
+1	Ai	O	O	-
+2	është	O	O	-
+3	nderuar	O	O	-
+4	me	O	O	-
+5	shumë	O	O	-
+6	çmime	O	O	-
+7	ndërkombëtare	O	O	-
+8	.	O	O	-
+
+# sent_id = albner-test-0164
+# text = Janari ( ose kallnori ose kollozheku ) është muaji i parë i vitit në Kalendarin Gregorian dhe ka 31 ditë .
+1	Janari	O	B-MISC	-
+2	(	O	O	-
+3	ose	O	O	-
+4	kallnori	O	B-MISC	-
+5	ose	O	O	-
+6	kollozheku	O	B-MISC	-
+7	)	O	O	-
+8	është	O	O	-
+9	muaji	O	O	-
+10	i	O	O	-
+11	parë	O	O	-
+12	i	O	O	-
+13	vitit	O	O	-
+14	në	O	O	-
+15	Kalendarin	O	B-MISC	-
+16	Gregorian	O	I-MISC	-
+17	dhe	O	O	-
+18	ka	O	O	-
+19	31	O	O	-
+20	ditë	O	O	-
+21	.	O	O	-
+
+# sent_id = albner-test-0165
+# text = Ekonomisti i parë në kuptimin e vërtetë modern të fjalës ishte skocezi Adam Smith ( 1723-1790 ) .
+1	Ekonomisti	O	O	-
+2	i	O	O	-
+3	parë	O	O	-
+4	në	O	O	-
+5	kuptimin	O	O	-
+6	e	O	O	-
+7	vërtetë	O	O	-
+8	modern	O	O	-
+9	të	O	O	-
+10	fjalës	O	O	-
+11	ishte	O	O	-
+12	skocezi	O	B-MISC	-
+13	Adam	B-PER	B-PER	both
+14	Smith	I-PER	I-PER	both
+15	(	O	O	-
+16	1723-1790	O	O	-
+17	)	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0166
+# text = Më 1920 themeloi `` Shoqërinë e Miqve '' , e cila në vitin 1928 e ngriti zërin kundër shpalljes së monarkisë nga Ahmet Zogu .
+1	Më	O	O	-
+2	1920	O	O	-
+3	themeloi	O	O	-
+4	``	O	O	-
+5	Shoqërinë	B-ORG	B-ORG	both
+6	e	I-ORG	I-ORG	both
+7	Miqve	I-ORG	I-ORG	both
+8	''	O	O	-
+9	,	O	O	-
+10	e	O	O	-
+11	cila	O	O	-
+12	në	O	O	-
+13	vitin	O	O	-
+14	1928	O	O	-
+15	e	O	O	-
+16	ngriti	O	O	-
+17	zërin	O	O	-
+18	kundër	O	O	-
+19	shpalljes	O	O	-
+20	së	O	O	-
+21	monarkisë	O	O	-
+22	nga	O	O	-
+23	Ahmet	B-PER	B-PER	both
+24	Zogu	I-PER	I-PER	both
+25	.	O	O	-
+
+# sent_id = albner-test-0167
+# text = Pas 4 viteve duke lënguar , ndërroi jetë ndaj të gdhirë në orën 2 pas mesnate duke hyrë e shtuna , më 20 tetor 1900 në shtëpinë e tij në Këzëll Toprak , Kadikoy .
+1	Pas	O	O	-
+2	4	O	O	-
+3	viteve	O	O	-
+4	duke	O	O	-
+5	lënguar	O	O	-
+6	,	O	O	-
+7	ndërroi	O	O	-
+8	jetë	O	O	-
+9	ndaj	O	O	-
+10	të	O	O	-
+11	gdhirë	O	O	-
+12	në	O	O	-
+13	orën	O	O	-
+14	2	O	O	-
+15	pas	O	O	-
+16	mesnate	O	O	-
+17	duke	O	O	-
+18	hyrë	O	O	-
+19	e	O	O	-
+20	shtuna	O	O	-
+21	,	O	O	-
+22	më	O	O	-
+23	20	O	O	-
+24	tetor	O	O	-
+25	1900	O	O	-
+26	në	O	O	-
+27	shtëpinë	O	O	-
+28	e	O	O	-
+29	tij	O	O	-
+30	në	O	O	-
+31	Këzëll	B-LOC	B-LOC	both
+32	Toprak	I-LOC	I-LOC	both
+33	,	O	O	-
+34	Kadikoy	B-LOC	B-LOC	both
+35	.	O	O	-
+
+# sent_id = albner-test-0168
+# text = Në 1924 , Luiz de Brojli propozoi se valët dritore nuk janë të vetmet të cilat shfaqin një karaker të dyfishtë .
+1	Në	O	O	-
+2	1924	O	O	-
+3	,	O	O	-
+4	Luiz	B-PER	B-PER	both
+5	de	I-PER	I-PER	both
+6	Brojli	I-PER	I-PER	both
+7	propozoi	O	O	-
+8	se	O	O	-
+9	valët	O	O	-
+10	dritore	O	O	-
+11	nuk	O	O	-
+12	janë	O	O	-
+13	të	O	O	-
+14	vetmet	O	O	-
+15	të	O	O	-
+16	cilat	O	O	-
+17	shfaqin	O	O	-
+18	një	O	O	-
+19	karaker	O	O	-
+20	të	O	O	-
+21	dyfishtë	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0169
+# text = Kadareja është laureat i shumë çmimeve letrare kombëtare dhe ndërkombëtare .
+1	Kadareja	B-PER	B-PER	both
+2	është	O	O	-
+3	laureat	O	O	-
+4	i	O	O	-
+5	shumë	O	O	-
+6	çmimeve	O	O	-
+7	letrare	O	O	-
+8	kombëtare	O	O	-
+9	dhe	O	O	-
+10	ndërkombëtare	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0170
+# text = Shkrimet e De Radës në gjuhën italiane vijnë përpara atyre në arbërisht .
+1	Shkrimet	O	O	-
+2	e	O	O	-
+3	De	B-PER	B-PER	both
+4	Radës	I-PER	I-PER	both
+5	në	O	O	-
+6	gjuhën	O	O	-
+7	italiane	O	B-MISC	-
+8	vijnë	O	O	-
+9	përpara	O	O	-
+10	atyre	O	O	-
+11	në	O	O	-
+12	arbërisht	O	B-MISC	-
+13	.	O	O	-
+
+# sent_id = albner-test-0171
+# text = Këtë projekt e kishte financuar personalisht .
+1	Këtë	O	O	-
+2	projekt	O	O	-
+3	e	O	O	-
+4	kishte	O	O	-
+5	financuar	O	O	-
+6	personalisht	O	O	-
+7	.	O	O	-
+
+# sent_id = albner-test-0172
+# text = Algjebra studion strukturat algjebrike ( Grupet , Unazat , Trupat , Hapësirat vektoriale , etj . ) .
+1	Algjebra	O	O	-
+2	studion	O	O	-
+3	strukturat	O	O	-
+4	algjebrike	O	O	-
+5	(	O	O	-
+6	Grupet	O	O	-
+7	,	O	O	-
+8	Unazat	O	O	-
+9	,	O	O	-
+10	Trupat	O	O	-
+11	,	O	O	-
+12	Hapësirat	O	O	-
+13	vektoriale	O	O	-
+14	,	O	O	-
+15	etj	O	O	-
+16	.	O	O	-
+17	)	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0173
+# text = Ismaili iu shmang realizmit socialist dhe censurës shtetërore përmes mjeteve alegorike , simbolike , historike dhe mitologjike .
+1	Ismaili	B-PER	B-PER	both
+2	iu	O	O	-
+3	shmang	O	O	-
+4	realizmit	O	B-MISC	-
+5	socialist	O	I-MISC	-
+6	dhe	O	O	-
+7	censurës	O	O	-
+8	shtetërore	O	O	-
+9	përmes	O	O	-
+10	mjeteve	O	O	-
+11	alegorike	O	O	-
+12	,	O	O	-
+13	simbolike	O	O	-
+14	,	O	O	-
+15	historike	O	O	-
+16	dhe	O	O	-
+17	mitologjike	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0174
+# text = Më 1824 ose 1825 , nisi të krijonte alfabetin e tij për gjuhën shqipe .
+1	Më	O	O	-
+2	1824	O	O	-
+3	ose	O	O	-
+4	1825	O	O	-
+5	,	O	O	-
+6	nisi	O	O	-
+7	të	O	O	-
+8	krijonte	O	O	-
+9	alfabetin	O	O	-
+10	e	O	O	-
+11	tij	O	O	-
+12	për	O	O	-
+13	gjuhën	O	B-MISC	-
+14	shqipe	O	I-MISC	-
+15	.	O	O	-
+
+# sent_id = albner-test-0175
+# text = Më 1456 Gjergjit i lindi djalë .
+1	Më	O	O	-
+2	1456	O	O	-
+3	Gjergjit	B-PER	B-PER	both
+4	i	O	O	-
+5	lindi	O	O	-
+6	djalë	O	O	-
+7	.	O	O	-
+
+# sent_id = albner-test-0176
+# text = Romani ishte frymëzuar nga demonstratat e shqiptarëve të Kosovës më 1981 .
+1	Romani	O	O	-
+2	ishte	O	O	-
+3	frymëzuar	O	O	-
+4	nga	O	O	-
+5	demonstratat	O	O	-
+6	e	O	O	-
+7	shqiptarëve	O	B-MISC	-
+8	të	O	I-MISC	-
+9	Kosovës	B-LOC	I-MISC	both
+10	më	O	O	-
+11	1981	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0177
+# text = Bujqësia është praktikë e kultivimit të bimëve .
+1	Bujqësia	O	O	-
+2	është	O	O	-
+3	praktikë	O	O	-
+4	e	O	O	-
+5	kultivimit	O	O	-
+6	të	O	O	-
+7	bimëve	O	O	-
+8	.	O	O	-
+
+# sent_id = albner-test-0178
+# text = Tirana ndodhet në të njëjtin paralel me Napolin , Madridin dhe Stambollin dhe në të njëjtin meridian me Budapestin dhe Krakovin .
+1	Tirana	B-LOC	B-LOC	both
+2	ndodhet	O	O	-
+3	në	O	O	-
+4	të	O	O	-
+5	njëjtin	O	O	-
+6	paralel	O	O	-
+7	me	O	O	-
+8	Napolin	B-LOC	B-LOC	both
+9	,	O	O	-
+10	Madridin	B-LOC	B-LOC	both
+11	dhe	O	O	-
+12	Stambollin	B-LOC	B-LOC	both
+13	dhe	O	O	-
+14	në	O	O	-
+15	të	O	O	-
+16	njëjtin	O	O	-
+17	meridian	O	O	-
+18	me	O	O	-
+19	Budapestin	B-LOC	B-LOC	both
+20	dhe	O	O	-
+21	Krakovin	B-LOC	B-LOC	both
+22	.	O	O	-
+
+# sent_id = albner-test-0179
+# text = Elena Gjika ishte gjithashtu piktore .
+1	Elena	B-PER	B-PER	both
+2	Gjika	I-PER	I-PER	both
+3	ishte	O	O	-
+4	gjithashtu	O	O	-
+5	piktore	O	O	-
+6	.	O	O	-
+
+# sent_id = albner-test-0180
+# text = Inxhinieria është shkenca , aftësia , apo profesioni për përvetësimin e diturisë shkencore , ekonomike , sociale , apo praktike , për të projektuar dhe ndërtuar ndërtesa , makina , paisje , sisteme , materiale , dhe procese .
+1	Inxhinieria	O	O	-
+2	është	O	O	-
+3	shkenca	O	O	-
+4	,	O	O	-
+5	aftësia	O	O	-
+6	,	O	O	-
+7	apo	O	O	-
+8	profesioni	O	O	-
+9	për	O	O	-
+10	përvetësimin	O	O	-
+11	e	O	O	-
+12	diturisë	O	O	-
+13	shkencore	O	O	-
+14	,	O	O	-
+15	ekonomike	O	O	-
+16	,	O	O	-
+17	sociale	O	O	-
+18	,	O	O	-
+19	apo	O	O	-
+20	praktike	O	O	-
+21	,	O	O	-
+22	për	O	O	-
+23	të	O	O	-
+24	projektuar	O	O	-
+25	dhe	O	O	-
+26	ndërtuar	O	O	-
+27	ndërtesa	O	O	-
+28	,	O	O	-
+29	makina	O	O	-
+30	,	O	O	-
+31	paisje	O	O	-
+32	,	O	O	-
+33	sisteme	O	O	-
+34	,	O	O	-
+35	materiale	O	O	-
+36	,	O	O	-
+37	dhe	O	O	-
+38	procese	O	O	-
+39	.	O	O	-
+
+# sent_id = albner-test-0181
+# text = Vitet që vijuan e gjetën mësues në shkollat greke në Tiranë , Elbasan e Berat .
+1	Vitet	O	O	-
+2	që	O	O	-
+3	vijuan	O	O	-
+4	e	O	O	-
+5	gjetën	O	O	-
+6	mësues	O	O	-
+7	në	O	O	-
+8	shkollat	O	O	-
+9	greke	O	B-MISC	-
+10	në	O	O	-
+11	Tiranë	B-LOC	B-LOC	both
+12	,	O	O	-
+13	Elbasan	B-LOC	B-LOC	both
+14	e	O	O	-
+15	Berat	B-LOC	B-LOC	both
+16	.	O	O	-
+
+# sent_id = albner-test-0182
+# text = Marin Barleti ka qenë historian dhe prift katolik nga Shkodra .
+1	Marin	B-PER	B-PER	both
+2	Barleti	I-PER	I-PER	both
+3	ka	O	O	-
+4	qenë	O	O	-
+5	historian	O	O	-
+6	dhe	O	O	-
+7	prift	O	O	-
+8	katolik	O	O	-
+9	nga	O	O	-
+10	Shkodra	B-LOC	B-LOC	both
+11	.	O	O	-
+
+# sent_id = albner-test-0183
+# text = Vera është një nga katër stinët e vitit .
+1	Vera	O	O	-
+2	është	O	O	-
+3	një	O	O	-
+4	nga	O	O	-
+5	katër	O	O	-
+6	stinët	O	O	-
+7	e	O	O	-
+8	vitit	O	O	-
+9	.	O	O	-
+
+# sent_id = albner-test-0184
+# text = U lind në Elbasan më 1827 , i biri i tregtarit e kujunxhiut Anastas Ndelkas .
+1	U	O	O	-
+2	lind	O	O	-
+3	në	O	O	-
+4	Elbasan	B-LOC	B-LOC	both
+5	më	O	O	-
+6	1827	O	O	-
+7	,	O	O	-
+8	i	O	O	-
+9	biri	O	O	-
+10	i	O	O	-
+11	tregtarit	O	O	-
+12	e	O	O	-
+13	kujunxhiut	O	O	-
+14	Anastas	B-PER	B-PER	both
+15	Ndelkas	I-PER	I-PER	both
+16	.	O	O	-
+
+# sent_id = albner-test-0185
+# text = Më pas Ali Pasha çoi të rinj shqiptar që të shërbenin në gardën e sulltanit .
+1	Më	O	O	-
+2	pas	O	O	-
+3	Ali	B-PER	B-PER	both
+4	Pasha	O	I-PER	-
+5	çoi	O	O	-
+6	të	O	O	-
+7	rinj	O	O	-
+8	shqiptar	O	B-MISC	-
+9	që	O	O	-
+10	të	O	O	-
+11	shërbenin	O	O	-
+12	në	O	O	-
+13	gardën	O	B-ORG	-
+14	e	O	I-ORG	-
+15	sulltanit	O	I-ORG	-
+16	.	O	O	-
+
+# sent_id = albner-test-0186
+# text = Rivaliteti midis Vezirit të Janinës dhe atij të Shkodrës e shpuri Mustafa Pashë Bushatlliun të merrte haptazi anën e Portës .
+1	Rivaliteti	O	O	-
+2	midis	O	O	-
+3	Vezirit	O	O	-
+4	të	O	O	-
+5	Janinës	B-LOC	B-LOC	both
+6	dhe	O	O	-
+7	atij	O	O	-
+8	të	O	O	-
+9	Shkodrës	B-LOC	B-LOC	both
+10	e	O	O	-
+11	shpuri	O	O	-
+12	Mustafa	B-PER	B-PER	both
+13	Pashë	I-PER	I-PER	both
+14	Bushatlliun	I-PER	I-PER	both
+15	të	O	O	-
+16	merrte	O	O	-
+17	haptazi	O	O	-
+18	anën	O	O	-
+19	e	O	O	-
+20	Portës	B-ORG	B-ORG	both
+21	.	O	O	-
+
+# sent_id = albner-test-0187
+# text = Më tej iu ofrua që të vijonte studimet në kolegjin e Shoqërisë Biblike në Maltë .
+1	Më	O	O	-
+2	tej	O	O	-
+3	iu	O	O	-
+4	ofrua	O	O	-
+5	që	O	O	-
+6	të	O	O	-
+7	vijonte	O	O	-
+8	studimet	O	O	-
+9	në	O	O	-
+10	kolegjin	O	B-ORG	-
+11	e	O	I-ORG	-
+12	Shoqërisë	B-ORG	I-ORG	both
+13	Biblike	I-ORG	I-ORG	both
+14	në	O	O	-
+15	Maltë	B-LOC	B-LOC	both
+16	.	O	O	-
+
+# sent_id = albner-test-0188
+# text = Detyrohet të shesë gjithçka dhe vendoset në Durrës ku punoi te nuni i tij Mimi Xhufka .
+1	Detyrohet	O	O	-
+2	të	O	O	-
+3	shesë	O	O	-
+4	gjithçka	O	O	-
+5	dhe	O	O	-
+6	vendoset	O	O	-
+7	në	O	O	-
+8	Durrës	B-LOC	B-LOC	both
+9	ku	O	O	-
+10	punoi	O	O	-
+11	te	O	O	-
+12	nuni	O	O	-
+13	i	O	O	-
+14	tij	O	O	-
+15	Mimi	B-PER	B-PER	both
+16	Xhufka	I-PER	I-PER	both
+17	.	O	O	-
+
+# sent_id = albner-test-0189
+# text = Ndërroi jetë në Peruxhia , ku ndodhej i ftuar nga Qeveria Italiane për të arritur një bashkëpunim mbi të ardhmen e Shqipërisë .
+1	Ndërroi	O	O	-
+2	jetë	O	O	-
+3	në	O	O	-
+4	Peruxhia	B-LOC	B-LOC	both
+5	,	O	O	-
+6	ku	O	O	-
+7	ndodhej	O	O	-
+8	i	O	O	-
+9	ftuar	O	O	-
+10	nga	O	O	-
+11	Qeveria	O	B-ORG	-
+12	Italiane	O	I-ORG	-
+13	për	O	O	-
+14	të	O	O	-
+15	arritur	O	O	-
+16	një	O	O	-
+17	bashkëpunim	O	O	-
+18	mbi	O	O	-
+19	të	O	O	-
+20	ardhmen	O	O	-
+21	e	O	O	-
+22	Shqipërisë	B-LOC	B-LOC	both
+23	.	O	O	-
+
+# sent_id = albner-test-0190
+# text = Shqipëria është e njohur për tolerancë fetare .
+1	Shqipëria	B-LOC	B-LOC	both
+2	është	O	O	-
+3	e	O	O	-
+4	njohur	O	O	-
+5	për	O	O	-
+6	tolerancë	O	O	-
+7	fetare	O	O	-
+8	.	O	O	-
+
+# sent_id = albner-test-0191
+# text = Më 1978 , me rastin e njëqind vjetorit të Lidhjes së Prizrenit , eshtrat e tij u atdhesuan .
+1	Më	O	O	-
+2	1978	O	O	-
+3	,	O	O	-
+4	me	O	O	-
+5	rastin	O	O	-
+6	e	O	O	-
+7	njëqind	O	O	-
+8	vjetorit	O	O	-
+9	të	O	O	-
+10	Lidhjes	B-ORG	B-ORG	both
+11	së	I-ORG	I-ORG	both
+12	Prizrenit	I-ORG	I-ORG	both
+13	,	O	O	-
+14	eshtrat	O	O	-
+15	e	O	O	-
+16	tij	O	O	-
+17	u	O	O	-
+18	atdhesuan	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0192
+# text = Më 1869 u kthye në Perandorinë Osmane .
+1	Më	O	O	-
+2	1869	O	O	-
+3	u	O	O	-
+4	kthye	O	O	-
+5	në	O	O	-
+6	Perandorinë	B-LOC	B-MISC	both
+7	Osmane	I-LOC	I-MISC	both
+8	.	O	O	-
+
+# sent_id = albner-test-0193
+# text = Nuk u martua dhe nuk u mor në jetë me tjetër gjë përveç shkencës .
+1	Nuk	O	O	-
+2	u	O	O	-
+3	martua	O	O	-
+4	dhe	O	O	-
+5	nuk	O	O	-
+6	u	O	O	-
+7	mor	O	O	-
+8	në	O	O	-
+9	jetë	O	O	-
+10	me	O	O	-
+11	tjetër	O	O	-
+12	gjë	O	O	-
+13	përveç	O	O	-
+14	shkencës	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0194
+# text = Për shkrimin e gjuhës shqipe përdoret alfabeti shqip me 36 shkronja .
+1	Për	O	O	-
+2	shkrimin	O	O	-
+3	e	O	O	-
+4	gjuhës	O	B-MISC	-
+5	shqipe	O	I-MISC	-
+6	përdoret	O	O	-
+7	alfabeti	O	B-MISC	-
+8	shqip	O	I-MISC	-
+9	me	O	O	-
+10	36	O	O	-
+11	shkronja	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0195
+# text = Ai u zgjodh edhe komandant i përgjithshëm i ushtrisë së përbashkët e cila do të formohej .
+1	Ai	O	O	-
+2	u	O	O	-
+3	zgjodh	O	O	-
+4	edhe	O	O	-
+5	komandant	O	O	-
+6	i	O	O	-
+7	përgjithshëm	O	O	-
+8	i	O	O	-
+9	ushtrisë	O	B-ORG	-
+10	së	O	I-ORG	-
+11	përbashkët	O	I-ORG	-
+12	e	O	O	-
+13	cila	O	O	-
+14	do	O	O	-
+15	të	O	O	-
+16	formohej	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0196
+# text = Gjatë Revolucionit Xhonturk më 1908 , u bë një mbledhje e madhe e ulemave dhe parisë shqiptare njohur si Kuvendi i Ferizajt .
+1	Gjatë	O	O	-
+2	Revolucionit	O	B-MISC	-
+3	Xhonturk	O	I-MISC	-
+4	më	O	O	-
+5	1908	O	O	-
+6	,	O	O	-
+7	u	O	O	-
+8	bë	O	O	-
+9	një	O	O	-
+10	mbledhje	O	O	-
+11	e	O	O	-
+12	madhe	O	O	-
+13	e	O	O	-
+14	ulemave	O	O	-
+15	dhe	O	O	-
+16	parisë	O	B-ORG	-
+17	shqiptare	O	I-ORG	-
+18	njohur	O	O	-
+19	si	O	O	-
+20	Kuvendi	B-ORG	B-ORG	both
+21	i	I-ORG	I-ORG	both
+22	Ferizajt	I-ORG	I-ORG	both
+23	.	O	O	-
+
+# sent_id = albner-test-0197
+# text = Që nga lashtësia , njerëzit janë përpjekur për të kuptuar sjelljen e dukurive natyrore .
+1	Që	O	O	-
+2	nga	O	O	-
+3	lashtësia	O	O	-
+4	,	O	O	-
+5	njerëzit	O	O	-
+6	janë	O	O	-
+7	përpjekur	O	O	-
+8	për	O	O	-
+9	të	O	O	-
+10	kuptuar	O	O	-
+11	sjelljen	O	O	-
+12	e	O	O	-
+13	dukurive	O	O	-
+14	natyrore	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0198
+# text = U varros në Katedralen e Shën Kollit në Lezhë , po në atë vend ku u mbajt Kuvendi i Lezhës .
+1	U	O	O	-
+2	varros	O	O	-
+3	në	O	O	-
+4	Katedralen	B-LOC	B-LOC	both
+5	e	I-LOC	I-LOC	both
+6	Shën	I-LOC	I-LOC	both
+7	Kollit	I-LOC	I-LOC	both
+8	në	O	O	-
+9	Lezhë	B-LOC	B-LOC	both
+10	,	O	O	-
+11	po	O	O	-
+12	në	O	O	-
+13	atë	O	O	-
+14	vend	O	O	-
+15	ku	O	O	-
+16	u	O	O	-
+17	mbajt	O	O	-
+18	Kuvendi	B-ORG	B-MISC	both
+19	i	I-ORG	I-MISC	both
+20	Lezhës	I-ORG	I-MISC	both
+21	.	O	O	-
+
+# sent_id = albner-test-0199
+# text = Fundi i Luftës së Parë Botërore e gjen në Vjenë .
+1	Fundi	O	O	-
+2	i	O	O	-
+3	Luftës	O	B-MISC	-
+4	së	O	I-MISC	-
+5	Parë	O	I-MISC	-
+6	Botërore	O	I-MISC	-
+7	e	O	O	-
+8	gjen	O	O	-
+9	në	O	O	-
+10	Vjenë	B-LOC	B-LOC	both
+11	.	O	O	-
+
+# sent_id = albner-test-0200
+# text = Vaso Pasha apo Vasa pashë Shkodrani ( Shkodër , 17 shtator 1825 - Bejrut , 29 qershor 1892 ) i njohur në letërsinë shqipe thjesht si Pashko Vasa , qe nëpunës i konsullatës britanike në Shkodrën osmane .
+1	Vaso	B-PER	B-PER	both
+2	Pasha	O	I-PER	-
+3	apo	O	O	-
+4	Vasa	B-PER	B-PER	both
+5	pashë	I-PER	I-PER	both
+6	Shkodrani	I-PER	I-PER	both
+7	(	O	O	-
+8	Shkodër	B-LOC	B-LOC	both
+9	,	O	O	-
+10	17	O	O	-
+11	shtator	O	O	-
+12	1825	O	O	-
+13	-	O	O	-
+14	Bejrut	B-LOC	B-LOC	both
+15	,	O	O	-
+16	29	O	O	-
+17	qershor	O	O	-
+18	1892	O	O	-
+19	)	O	O	-
+20	i	O	O	-
+21	njohur	O	O	-
+22	në	O	O	-
+23	letërsinë	O	O	-
+24	shqipe	O	O	-
+25	thjesht	O	O	-
+26	si	O	O	-
+27	Pashko	B-PER	B-PER	both
+28	Vasa	I-PER	I-PER	both
+29	,	O	O	-
+30	qe	O	O	-
+31	nëpunës	O	O	-
+32	i	O	O	-
+33	konsullatës	O	B-ORG	-
+34	britanike	O	I-ORG	-
+35	në	O	O	-
+36	Shkodrën	B-LOC	B-LOC	both
+37	osmane	O	B-MISC	-
+38	.	O	O	-
+
+# sent_id = albner-test-0201
+# text = Si kryetar i Komitetit Shqiptar të Janinës që u formua po atë vit , hartoi projektin e shpalljes së pavarësisë së Shqipërisë me anën e kryengritjes çlirimtare antiosmane .
+1	Si	O	O	-
+2	kryetar	O	O	-
+3	i	O	O	-
+4	Komitetit	B-ORG	B-ORG	both
+5	Shqiptar	I-ORG	I-ORG	both
+6	të	I-ORG	I-ORG	both
+7	Janinës	I-ORG	I-ORG	both
+8	që	O	O	-
+9	u	O	O	-
+10	formua	O	O	-
+11	po	O	O	-
+12	atë	O	O	-
+13	vit	O	O	-
+14	,	O	O	-
+15	hartoi	O	O	-
+16	projektin	O	O	-
+17	e	O	O	-
+18	shpalljes	O	O	-
+19	së	O	O	-
+20	pavarësisë	O	B-MISC	-
+21	së	O	I-MISC	-
+22	Shqipërisë	B-LOC	I-MISC	both
+23	me	O	O	-
+24	anën	O	O	-
+25	e	O	O	-
+26	kryengritjes	O	B-MISC	-
+27	çlirimtare	O	I-MISC	-
+28	antiosmane	O	I-MISC	-
+29	.	O	O	-
+
+# sent_id = albner-test-0202
+# text = Ali Pashë Tepelena u orvat për të krijuar një besëlidhje me sundimtarët feudalë të Shqipërisë së Veriut e sidomos me Bushatllinjtë .
+1	Ali	B-PER	B-PER	both
+2	Pashë	I-PER	I-PER	both
+3	Tepelena	I-PER	I-PER	both
+4	u	O	O	-
+5	orvat	O	O	-
+6	për	O	O	-
+7	të	O	O	-
+8	krijuar	O	O	-
+9	një	O	O	-
+10	besëlidhje	O	B-MISC	-
+11	me	O	O	-
+12	sundimtarët	O	O	-
+13	feudalë	O	O	-
+14	të	O	O	-
+15	Shqipërisë	B-LOC	B-LOC	both
+16	së	I-LOC	I-LOC	both
+17	Veriut	I-LOC	I-LOC	both
+18	e	O	O	-
+19	sidomos	O	O	-
+20	me	O	O	-
+21	Bushatllinjtë	B-PER	B-MISC	both
+22	.	O	O	-
+
+# sent_id = albner-test-0203
+# text = Shkollimin e mesëm e nisi në Manastir por nuk mundi ta përfundojë për shkak të Luftës Ballkanike .
+1	Shkollimin	O	O	-
+2	e	O	O	-
+3	mesëm	O	O	-
+4	e	O	O	-
+5	nisi	O	O	-
+6	në	O	O	-
+7	Manastir	B-LOC	B-LOC	both
+8	por	O	O	-
+9	nuk	O	O	-
+10	mundi	O	O	-
+11	ta	O	O	-
+12	përfundojë	O	O	-
+13	për	O	O	-
+14	shkak	O	O	-
+15	të	O	O	-
+16	Luftës	O	B-MISC	-
+17	Ballkanike	O	I-MISC	-
+18	.	O	O	-
+
+# sent_id = albner-test-0204
+# text = Së bashku me figura të tjera kombëtare në Stamboll , si Hoxhë Hasan Tahsini , Jani Vreto dhe Sami Frashëri , ai luajti rol në krijimin e një alfabeti të shqipes .
+1	Së	O	O	-
+2	bashku	O	O	-
+3	me	O	O	-
+4	figura	O	O	-
+5	të	O	O	-
+6	tjera	O	O	-
+7	kombëtare	O	O	-
+8	në	O	O	-
+9	Stamboll	B-LOC	B-LOC	both
+10	,	O	O	-
+11	si	O	O	-
+12	Hoxhë	O	B-PER	-
+13	Hasan	B-PER	I-PER	both
+14	Tahsini	I-PER	I-PER	both
+15	,	O	O	-
+16	Jani	B-PER	B-PER	both
+17	Vreto	I-PER	I-PER	both
+18	dhe	O	O	-
+19	Sami	B-PER	B-PER	both
+20	Frashëri	I-PER	I-PER	both
+21	,	O	O	-
+22	ai	O	O	-
+23	luajti	O	O	-
+24	rol	O	O	-
+25	në	O	O	-
+26	krijimin	O	O	-
+27	e	O	O	-
+28	një	O	O	-
+29	alfabeti	O	O	-
+30	të	O	O	-
+31	shqipes	O	B-MISC	-
+32	.	O	O	-
+
+# sent_id = albner-test-0205
+# text = Në Bolonjë u caktua si oficer i Rojës Qytetare .
+1	Në	O	O	-
+2	Bolonjë	B-LOC	B-LOC	both
+3	u	O	O	-
+4	caktua	O	O	-
+5	si	O	O	-
+6	oficer	O	O	-
+7	i	O	O	-
+8	Rojës	B-ORG	B-ORG	both
+9	Qytetare	I-ORG	I-ORG	both
+10	.	O	O	-
+
+# sent_id = albner-test-0206
+# text = Fjala gjeometri vjen nga greqishtja dhe ka kuptimin `` matje e tokës '' .
+1	Fjala	O	O	-
+2	gjeometri	O	O	-
+3	vjen	O	O	-
+4	nga	O	O	-
+5	greqishtja	O	B-MISC	-
+6	dhe	O	O	-
+7	ka	O	O	-
+8	kuptimin	O	O	-
+9	``	O	O	-
+10	matje	O	O	-
+11	e	O	O	-
+12	tokës	O	O	-
+13	''	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0207
+# text = Shqipëria ishte anëtare e Traktatit te Varshavës nga vitet 1955 deri 1968 .
+1	Shqipëria	B-ORG	B-LOC	megi
+2	ishte	O	O	-
+3	anëtare	O	O	-
+4	e	O	O	-
+5	Traktatit	B-ORG	B-ORG	both
+6	te	I-ORG	I-ORG	both
+7	Varshavës	I-ORG	I-ORG	both
+8	nga	O	O	-
+9	vitet	O	O	-
+10	1955	O	O	-
+11	deri	O	O	-
+12	1968	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0208
+# text = Gjatë kryengritjeve të vitit 1911 Grameno kryente ndërlidhjen mes grupeve të çetave ndër viset shqiptare dhe prijësve të lëvizjes kombëtare në Stamboll për të koordinuar kryengritjet .
+1	Gjatë	O	O	-
+2	kryengritjeve	O	O	-
+3	të	O	O	-
+4	vitit	O	O	-
+5	1911	O	O	-
+6	Grameno	B-PER	B-PER	both
+7	kryente	O	O	-
+8	ndërlidhjen	O	O	-
+9	mes	O	O	-
+10	grupeve	O	O	-
+11	të	O	O	-
+12	çetave	O	O	-
+13	ndër	O	O	-
+14	viset	O	B-LOC	-
+15	shqiptare	O	I-LOC	-
+16	dhe	O	O	-
+17	prijësve	O	O	-
+18	të	O	O	-
+19	lëvizjes	O	O	-
+20	kombëtare	O	O	-
+21	në	O	O	-
+22	Stamboll	B-LOC	B-LOC	both
+23	për	O	O	-
+24	të	O	O	-
+25	koordinuar	O	O	-
+26	kryengritjet	O	O	-
+27	.	O	O	-
+
+# sent_id = albner-test-0209
+# text = Nisi punë si nëpunës në Berat dhe më pas qe drejtor dogane në Sarandë në vitet 1874-1877 .
+1	Nisi	O	O	-
+2	punë	O	O	-
+3	si	O	O	-
+4	nëpunës	O	O	-
+5	në	O	O	-
+6	Berat	B-LOC	B-LOC	both
+7	dhe	O	O	-
+8	më	O	O	-
+9	pas	O	O	-
+10	qe	O	O	-
+11	drejtor	O	O	-
+12	dogane	O	O	-
+13	në	O	O	-
+14	Sarandë	B-LOC	B-LOC	both
+15	në	O	O	-
+16	vitet	O	O	-
+17	1874-1877	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0210
+# text = Skënderbeu u konsiderua nga shumë njerëz në Evropën Perëndimore si një model i rezistencës së krishterë ndaj myslimanëve .
+1	Skënderbeu	B-PER	B-PER	both
+2	u	O	O	-
+3	konsiderua	O	O	-
+4	nga	O	O	-
+5	shumë	O	O	-
+6	njerëz	O	O	-
+7	në	O	O	-
+8	Evropën	B-LOC	B-LOC	both
+9	Perëndimore	I-LOC	I-LOC	both
+10	si	O	O	-
+11	një	O	O	-
+12	model	O	O	-
+13	i	O	O	-
+14	rezistencës	O	O	-
+15	së	O	O	-
+16	krishterë	O	O	-
+17	ndaj	O	O	-
+18	myslimanëve	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0211
+# text = Shumica e mediave tradicionale të komunikimit , duke përfshirë telefoninë , radion , televizionin , postën në letër dhe gazetat , riformësohen , ripërcaktohen , apo edhe tejkalohen nga interneti .
+1	Shumica	O	O	-
+2	e	O	O	-
+3	mediave	O	O	-
+4	tradicionale	O	O	-
+5	të	O	O	-
+6	komunikimit	O	O	-
+7	,	O	O	-
+8	duke	O	O	-
+9	përfshirë	O	O	-
+10	telefoninë	O	O	-
+11	,	O	O	-
+12	radion	O	O	-
+13	,	O	O	-
+14	televizionin	O	O	-
+15	,	O	O	-
+16	postën	O	O	-
+17	në	O	O	-
+18	letër	O	O	-
+19	dhe	O	O	-
+20	gazetat	O	O	-
+21	,	O	O	-
+22	riformësohen	O	O	-
+23	,	O	O	-
+24	ripërcaktohen	O	O	-
+25	,	O	O	-
+26	apo	O	O	-
+27	edhe	O	O	-
+28	tejkalohen	O	O	-
+29	nga	O	O	-
+30	interneti	O	O	-
+31	.	O	O	-
+
+# sent_id = albner-test-0212
+# text = Më 1897 Jeronimi merr pjesë në kongresin e dytë të gjuhës shqipe në Lungro .
+1	Më	O	O	-
+2	1897	O	O	-
+3	Jeronimi	B-PER	B-PER	both
+4	merr	O	O	-
+5	pjesë	O	O	-
+6	në	O	O	-
+7	kongresin	O	B-ORG	-
+8	e	O	I-ORG	-
+9	dytë	O	I-ORG	-
+10	të	O	I-ORG	-
+11	gjuhës	O	I-ORG	-
+12	shqipe	O	I-ORG	-
+13	në	O	O	-
+14	Lungro	B-LOC	B-LOC	both
+15	.	O	O	-
+
+# sent_id = albner-test-0213
+# text = Disa teori u propozuan , shumica e të cilave u hodhën poshtë .
+1	Disa	O	O	-
+2	teori	O	O	-
+3	u	O	O	-
+4	propozuan	O	O	-
+5	,	O	O	-
+6	shumica	O	O	-
+7	e	O	O	-
+8	të	O	O	-
+9	cilave	O	O	-
+10	u	O	O	-
+11	hodhën	O	O	-
+12	poshtë	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0214
+# text = Shtëpia ku lindi Migjeni ishte e ndërtuar në oborrin e shtëpisë së Trimçeve .
+1	Shtëpia	O	O	-
+2	ku	O	O	-
+3	lindi	O	O	-
+4	Migjeni	B-PER	B-PER	both
+5	ishte	O	O	-
+6	e	O	O	-
+7	ndërtuar	O	O	-
+8	në	O	O	-
+9	oborrin	O	O	-
+10	e	O	O	-
+11	shtëpisë	O	B-LOC	-
+12	së	O	I-LOC	-
+13	Trimçeve	B-PER	I-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0215
+# text = Minsku është kryeqyteti i Bjellorusisë .
+1	Minsku	B-LOC	B-LOC	both
+2	është	O	O	-
+3	kryeqyteti	O	O	-
+4	i	O	O	-
+5	Bjellorusisë	B-LOC	B-LOC	both
+6	.	O	O	-
+
+# sent_id = albner-test-0216
+# text = Në prill të 1881 , duke përkrahur krahun autonomist brenda Lidhjes , njësitë e së cilës të komanduara nga Sulejman agë Vokshi u ndeshën me trupat osmane të komanduara nga Dervish Pasha në Slivovë , ku dhe vdiq duke i vënë gjoksin topit .
+1	Në	O	O	-
+2	prill	O	O	-
+3	të	O	O	-
+4	1881	O	O	-
+5	,	O	O	-
+6	duke	O	O	-
+7	përkrahur	O	O	-
+8	krahun	O	O	-
+9	autonomist	O	O	-
+10	brenda	O	O	-
+11	Lidhjes	B-ORG	B-ORG	both
+12	,	O	O	-
+13	njësitë	O	O	-
+14	e	O	O	-
+15	së	O	O	-
+16	cilës	O	O	-
+17	të	O	O	-
+18	komanduara	O	O	-
+19	nga	O	O	-
+20	Sulejman	B-PER	B-PER	both
+21	agë	I-PER	I-PER	both
+22	Vokshi	I-PER	I-PER	both
+23	u	O	O	-
+24	ndeshën	O	O	-
+25	me	O	O	-
+26	trupat	O	O	-
+27	osmane	O	B-MISC	-
+28	të	O	O	-
+29	komanduara	O	O	-
+30	nga	O	O	-
+31	Dervish	B-PER	B-PER	both
+32	Pasha	O	I-PER	-
+33	në	O	O	-
+34	Slivovë	B-LOC	B-LOC	both
+35	,	O	O	-
+36	ku	O	O	-
+37	dhe	O	O	-
+38	vdiq	O	O	-
+39	duke	O	O	-
+40	i	O	O	-
+41	vënë	O	O	-
+42	gjoksin	O	O	-
+43	topit	O	O	-
+44	.	O	O	-
+
+# sent_id = albner-test-0217
+# text = Bajram Curri ( Krushë e Madhe , 16 janar 1862 – Dragobi , 29 mars 1925 ) ka qenë ushtarak i Perandorisë Osmane , politikan dhe aktivist shqiptar .
+1	Bajram	B-PER	B-PER	both
+2	Curri	I-PER	I-PER	both
+3	(	O	O	-
+4	Krushë	B-LOC	B-LOC	both
+5	e	I-LOC	I-LOC	both
+6	Madhe	I-LOC	I-LOC	both
+7	,	O	O	-
+8	16	O	O	-
+9	janar	O	O	-
+10	1862	O	O	-
+11	–	O	O	-
+12	Dragobi	B-LOC	B-LOC	both
+13	,	O	O	-
+14	29	O	O	-
+15	mars	O	O	-
+16	1925	O	O	-
+17	)	O	O	-
+18	ka	O	O	-
+19	qenë	O	O	-
+20	ushtarak	O	O	-
+21	i	O	O	-
+22	Perandorisë	B-LOC	B-MISC	both
+23	Osmane	I-LOC	I-MISC	both
+24	,	O	O	-
+25	politikan	O	O	-
+26	dhe	O	O	-
+27	aktivist	O	O	-
+28	shqiptar	O	B-MISC	-
+29	.	O	O	-
+
+# sent_id = albner-test-0218
+# text = Poeti Risto Siliqi do të shkruante fjalë zëmre për luftëtarin e madh .
+1	Poeti	O	O	-
+2	Risto	B-PER	B-PER	both
+3	Siliqi	I-PER	I-PER	both
+4	do	O	O	-
+5	të	O	O	-
+6	shkruante	O	O	-
+7	fjalë	O	O	-
+8	zëmre	O	O	-
+9	për	O	O	-
+10	luftëtarin	O	O	-
+11	e	O	O	-
+12	madh	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0219
+# text = Nuk e shkëputi asnjëherë luftën për mbrojtjen e tërësisë tokësore të atdheut nga lufta për autonominë e Shqipërisë .
+1	Nuk	O	O	-
+2	e	O	O	-
+3	shkëputi	O	O	-
+4	asnjëherë	O	O	-
+5	luftën	O	O	-
+6	për	O	O	-
+7	mbrojtjen	O	O	-
+8	e	O	O	-
+9	tërësisë	O	O	-
+10	tokësore	O	O	-
+11	të	O	O	-
+12	atdheut	O	O	-
+13	nga	O	O	-
+14	lufta	O	O	-
+15	për	O	O	-
+16	autonominë	O	O	-
+17	e	O	O	-
+18	Shqipërisë	B-LOC	B-LOC	both
+19	.	O	O	-
+
+# sent_id = albner-test-0220
+# text = Qëllimi qe që të përballonin bashkërisht politikën centraliste të nisur nga Sulltan Mahmuti II .
+1	Qëllimi	O	O	-
+2	qe	O	O	-
+3	që	O	O	-
+4	të	O	O	-
+5	përballonin	O	O	-
+6	bashkërisht	O	O	-
+7	politikën	O	O	-
+8	centraliste	O	O	-
+9	të	O	O	-
+10	nisur	O	O	-
+11	nga	O	O	-
+12	Sulltan	O	B-PER	-
+13	Mahmuti	B-PER	I-PER	both
+14	II	I-PER	I-PER	both
+15	.	O	O	-
+
+# sent_id = albner-test-0221
+# text = Ajo disa herë e vizitoi edhe Kosovën .
+1	Ajo	O	O	-
+2	disa	O	O	-
+3	herë	O	O	-
+4	e	O	O	-
+5	vizitoi	O	O	-
+6	edhe	O	O	-
+7	Kosovën	B-LOC	B-LOC	both
+8	.	O	O	-
+
+# sent_id = albner-test-0222
+# text = Kadareja që i përkiste brezit të ri mbrojti letërsinë e re .
+1	Kadareja	B-PER	B-PER	both
+2	që	O	O	-
+3	i	O	O	-
+4	përkiste	O	O	-
+5	brezit	O	O	-
+6	të	O	O	-
+7	ri	O	O	-
+8	mbrojti	O	O	-
+9	letërsinë	O	O	-
+10	e	O	O	-
+11	re	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0223
+# text = Më 22 dhjetor 1937 shkoi në Torino .
+1	Më	O	O	-
+2	22	O	O	-
+3	dhjetor	O	O	-
+4	1937	O	O	-
+5	shkoi	O	O	-
+6	në	O	O	-
+7	Torino	B-LOC	B-LOC	both
+8	.	O	O	-
+
+# sent_id = albner-test-0224
+# text = Agolli krijoi një model të ri vjershërimi në problematikë dhe në mjeshtërinë letrare .
+1	Agolli	B-PER	B-PER	both
+2	krijoi	O	O	-
+3	një	O	O	-
+4	model	O	O	-
+5	të	O	O	-
+6	ri	O	O	-
+7	vjershërimi	O	O	-
+8	në	O	O	-
+9	problematikë	O	O	-
+10	dhe	O	O	-
+11	në	O	O	-
+12	mjeshtërinë	O	O	-
+13	letrare	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0225
+# text = Atje i pranëvihet njëri prej kuadrove më të mirë të Zyrës Sekrete , Osman Taraku .
+1	Atje	O	O	-
+2	i	O	O	-
+3	pranëvihet	O	O	-
+4	njëri	O	O	-
+5	prej	O	O	-
+6	kuadrove	O	O	-
+7	më	O	O	-
+8	të	O	O	-
+9	mirë	O	O	-
+10	të	O	O	-
+11	Zyrës	B-ORG	B-ORG	both
+12	Sekrete	I-ORG	I-ORG	both
+13	,	O	O	-
+14	Osman	B-PER	B-PER	both
+15	Taraku	I-PER	I-PER	both
+16	.	O	O	-
+
+# sent_id = albner-test-0226
+# text = Ali Pasha i njohur edhe si Ali pashë Janina , Ali pashë Tepelena ose Ali pashë Tepelenjoti ( 1743 - 24 janar 1822 ) qe një sundimtar i fuqishëm fisnik shqiptar i Perandorisë Osmane .
+1	Ali	B-PER	B-PER	both
+2	Pasha	O	I-PER	-
+3	i	O	O	-
+4	njohur	O	O	-
+5	edhe	O	O	-
+6	si	O	O	-
+7	Ali	B-PER	B-PER	both
+8	pashë	I-PER	I-PER	both
+9	Janina	I-PER	I-PER	both
+10	,	O	O	-
+11	Ali	B-PER	B-PER	both
+12	pashë	I-PER	I-PER	both
+13	Tepelena	I-PER	I-PER	both
+14	ose	O	O	-
+15	Ali	B-PER	B-PER	both
+16	pashë	I-PER	I-PER	both
+17	Tepelenjoti	I-PER	I-PER	both
+18	(	O	O	-
+19	1743	O	O	-
+20	-	O	O	-
+21	24	O	O	-
+22	janar	O	O	-
+23	1822	O	O	-
+24	)	O	O	-
+25	qe	O	O	-
+26	një	O	O	-
+27	sundimtar	O	O	-
+28	i	O	O	-
+29	fuqishëm	O	O	-
+30	fisnik	O	O	-
+31	shqiptar	O	B-MISC	-
+32	i	O	O	-
+33	Perandorisë	B-LOC	B-MISC	both
+34	Osmane	I-LOC	I-MISC	both
+35	.	O	O	-
+
+# sent_id = albner-test-0227
+# text = Ismail Kadare ( Gjirokastër , 28 janar 1936 ) është një ndër shkrimtarët më të mëdhenj bashkëkohorë , akademik , ish-deputet i Kuvendit Popullor .
+1	Ismail	B-PER	B-PER	both
+2	Kadare	I-PER	I-PER	both
+3	(	O	O	-
+4	Gjirokastër	B-LOC	B-LOC	both
+5	,	O	O	-
+6	28	O	O	-
+7	janar	O	O	-
+8	1936	O	O	-
+9	)	O	O	-
+10	është	O	O	-
+11	një	O	O	-
+12	ndër	O	O	-
+13	shkrimtarët	O	O	-
+14	më	O	O	-
+15	të	O	O	-
+16	mëdhenj	O	O	-
+17	bashkëkohorë	O	O	-
+18	,	O	O	-
+19	akademik	O	O	-
+20	,	O	O	-
+21	ish-deputet	O	O	-
+22	i	O	O	-
+23	Kuvendit	B-ORG	B-ORG	both
+24	Popullor	I-ORG	I-ORG	both
+25	.	O	O	-
+
+# sent_id = albner-test-0228
+# text = Ato u botuan më 1920 për herë të parë në Londër me titullin `` The Memoirs of Ismail Kemal Bey '' .
+1	Ato	O	O	-
+2	u	O	O	-
+3	botuan	O	O	-
+4	më	O	O	-
+5	1920	O	O	-
+6	për	O	O	-
+7	herë	O	O	-
+8	të	O	O	-
+9	parë	O	O	-
+10	në	O	O	-
+11	Londër	B-LOC	B-LOC	both
+12	me	O	O	-
+13	titullin	O	O	-
+14	``	O	O	-
+15	The	O	B-MISC	-
+16	Memoirs	O	I-MISC	-
+17	of	O	I-MISC	-
+18	Ismail	B-PER	I-MISC	both
+19	Kemal	I-PER	I-MISC	both
+20	Bey	O	I-MISC	-
+21	''	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0229
+# text = Hamza Kastrioti , nipi i Skënderbeut , humbi shpresat se do të trashëgonte principatën pas vdekjes së Skënderbeut dhe iu bashkua osmanëve .
+1	Hamza	B-PER	B-PER	both
+2	Kastrioti	I-PER	I-PER	both
+3	,	O	O	-
+4	nipi	O	O	-
+5	i	O	O	-
+6	Skënderbeut	B-PER	B-PER	both
+7	,	O	O	-
+8	humbi	O	O	-
+9	shpresat	O	O	-
+10	se	O	O	-
+11	do	O	O	-
+12	të	O	O	-
+13	trashëgonte	O	O	-
+14	principatën	O	O	-
+15	pas	O	O	-
+16	vdekjes	O	O	-
+17	së	O	O	-
+18	Skënderbeut	B-PER	B-PER	both
+19	dhe	O	O	-
+20	iu	O	O	-
+21	bashkua	O	O	-
+22	osmanëve	O	B-MISC	-
+23	.	O	O	-
+
+# sent_id = albner-test-0230
+# text = Mekanika klasike është një model fizik i forcave që veprojnë mbi trupat dhe madhesite fizike .
+1	Mekanika	O	O	-
+2	klasike	O	O	-
+3	është	O	O	-
+4	një	O	O	-
+5	model	O	O	-
+6	fizik	O	O	-
+7	i	O	O	-
+8	forcave	O	O	-
+9	që	O	O	-
+10	veprojnë	O	O	-
+11	mbi	O	O	-
+12	trupat	O	O	-
+13	dhe	O	O	-
+14	madhesite	O	O	-
+15	fizike	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0231
+# text = Ali Pashë Tepelena i bëri ballë rrethimit për një vit e gjysmë .
+1	Ali	B-PER	B-PER	both
+2	Pashë	I-PER	I-PER	both
+3	Tepelena	I-PER	I-PER	both
+4	i	O	O	-
+5	bëri	O	O	-
+6	ballë	O	O	-
+7	rrethimit	O	O	-
+8	për	O	O	-
+9	një	O	O	-
+10	vit	O	O	-
+11	e	O	O	-
+12	gjysmë	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0232
+# text = Thjeshtësia e komunikimit , mesazhet universale dhe shprehja e hapur e ndjeshmërisë janë shtyllat e forta ku mbështetet poezia e tij .
+1	Thjeshtësia	O	O	-
+2	e	O	O	-
+3	komunikimit	O	O	-
+4	,	O	O	-
+5	mesazhet	O	O	-
+6	universale	O	O	-
+7	dhe	O	O	-
+8	shprehja	O	O	-
+9	e	O	O	-
+10	hapur	O	O	-
+11	e	O	O	-
+12	ndjeshmërisë	O	O	-
+13	janë	O	O	-
+14	shtyllat	O	O	-
+15	e	O	O	-
+16	forta	O	O	-
+17	ku	O	O	-
+18	mbështetet	O	O	-
+19	poezia	O	O	-
+20	e	O	O	-
+21	tij	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0233
+# text = Vëllimi i dytë i Asdrenit , `` Ëndrra e lotë '' , i botuar në Bukuresht në vitin 1912 , shfaq një pjekuri më të madhe .
+1	Vëllimi	O	O	-
+2	i	O	O	-
+3	dytë	O	O	-
+4	i	O	O	-
+5	Asdrenit	B-PER	B-PER	both
+6	,	O	O	-
+7	``	O	O	-
+8	Ëndrra	O	B-MISC	-
+9	e	O	I-MISC	-
+10	lotë	O	I-MISC	-
+11	''	O	O	-
+12	,	O	O	-
+13	i	O	O	-
+14	botuar	O	O	-
+15	në	O	O	-
+16	Bukuresht	B-LOC	B-LOC	both
+17	në	O	O	-
+18	vitin	O	O	-
+19	1912	O	O	-
+20	,	O	O	-
+21	shfaq	O	O	-
+22	një	O	O	-
+23	pjekuri	O	O	-
+24	më	O	O	-
+25	të	O	O	-
+26	madhe	O	O	-
+27	.	O	O	-
+
+# sent_id = albner-test-0234
+# text = Ajo shkruante me emrin Dora D'Istria .
+1	Ajo	O	O	-
+2	shkruante	O	O	-
+3	me	O	O	-
+4	emrin	O	O	-
+5	Dora	B-PER	B-PER	both
+6	D'Istria	I-PER	I-PER	both
+7	.	O	O	-
+
+# sent_id = albner-test-0235
+# text = Ai qe fëmija i fundit midis 4 djemve dhe 5 vajzave .
+1	Ai	O	O	-
+2	qe	O	O	-
+3	fëmija	O	O	-
+4	i	O	O	-
+5	fundit	O	O	-
+6	midis	O	O	-
+7	4	O	O	-
+8	djemve	O	O	-
+9	dhe	O	O	-
+10	5	O	O	-
+11	vajzave	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0236
+# text = Përgjatë viteve '50 dhe në fillimet e viteve '60 u njoh për poezi , kurse duke filluar nga vitet '60 edhe për prozë .
+1	Përgjatë	O	O	-
+2	viteve	O	O	-
+3	'50	O	O	-
+4	dhe	O	O	-
+5	në	O	O	-
+6	fillimet	O	O	-
+7	e	O	O	-
+8	viteve	O	O	-
+9	'60	O	O	-
+10	u	O	O	-
+11	njoh	O	O	-
+12	për	O	O	-
+13	poezi	O	O	-
+14	,	O	O	-
+15	kurse	O	O	-
+16	duke	O	O	-
+17	filluar	O	O	-
+18	nga	O	O	-
+19	vitet	O	O	-
+20	'60	O	O	-
+21	edhe	O	O	-
+22	për	O	O	-
+23	prozë	O	O	-
+24	.	O	O	-
+
+# sent_id = albner-test-0237
+# text = U shqua në krye të aksionit të njësive të Lidhjes në mbrojtje të Plavës dhe Gucisë .
+1	U	O	O	-
+2	shqua	O	O	-
+3	në	O	O	-
+4	krye	O	O	-
+5	të	O	O	-
+6	aksionit	O	O	-
+7	të	O	O	-
+8	njësive	O	O	-
+9	të	O	O	-
+10	Lidhjes	B-ORG	B-ORG	both
+11	në	O	O	-
+12	mbrojtje	O	O	-
+13	të	O	O	-
+14	Plavës	B-LOC	B-LOC	both
+15	dhe	O	O	-
+16	Gucisë	B-LOC	B-LOC	both
+17	.	O	O	-
+
+# sent_id = albner-test-0238
+# text = Humbi punën dhe jetoi në mjerim sa në Shqipëri , sa në Tuniz .
+1	Humbi	O	O	-
+2	punën	O	O	-
+3	dhe	O	O	-
+4	jetoi	O	O	-
+5	në	O	O	-
+6	mjerim	O	O	-
+7	sa	O	O	-
+8	në	O	O	-
+9	Shqipëri	B-LOC	B-LOC	both
+10	,	O	O	-
+11	sa	O	O	-
+12	në	O	O	-
+13	Tuniz	B-LOC	B-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0239
+# text = Të udhëhequra nga bejlerbeu i Rumelisë , Timurtash Pasha , në vitin 1385 ushtritë osmane , pasi morën Sofjen , u futën në Shqipëri .
+1	Të	O	O	-
+2	udhëhequra	O	O	-
+3	nga	O	O	-
+4	bejlerbeu	O	O	-
+5	i	O	O	-
+6	Rumelisë	B-LOC	B-LOC	both
+7	,	O	O	-
+8	Timurtash	B-PER	B-PER	megi
+9	Pasha	O	I-PER	-
+10	,	O	O	-
+11	në	O	O	-
+12	vitin	O	O	-
+13	1385	O	O	-
+14	ushtritë	O	B-ORG	-
+15	osmane	O	I-ORG	-
+16	,	O	O	-
+17	pasi	O	O	-
+18	morën	O	O	-
+19	Sofjen	B-LOC	B-LOC	both
+20	,	O	O	-
+21	u	O	O	-
+22	futën	O	O	-
+23	në	O	O	-
+24	Shqipëri	B-LOC	B-LOC	both
+25	.	O	O	-
+
+# sent_id = albner-test-0240
+# text = Shoqërohej nga Dom Nikollë Kaçorri si përfaqësues i katolikëve shqiptarë me urdhrin e arqipeshkvit të Durrësit .
+1	Shoqërohej	O	O	-
+2	nga	O	O	-
+3	Dom	O	B-PER	-
+4	Nikollë	B-PER	I-PER	both
+5	Kaçorri	I-PER	I-PER	both
+6	si	O	O	-
+7	përfaqësues	O	O	-
+8	i	O	O	-
+9	katolikëve	O	B-ORG	-
+10	shqiptarë	O	I-ORG	-
+11	me	O	O	-
+12	urdhrin	O	O	-
+13	e	O	O	-
+14	arqipeshkvit	O	B-MISC	-
+15	të	O	I-MISC	-
+16	Durrësit	B-LOC	I-MISC	both
+17	.	O	O	-
+
+# sent_id = albner-test-0241
+# text = Gjatë shekullit XIX themelohen katedrat e gjeografisë nëpër universitetet evropiane .
+1	Gjatë	O	O	-
+2	shekullit	O	B-MISC	-
+3	XIX	O	I-MISC	-
+4	themelohen	O	O	-
+5	katedrat	O	O	-
+6	e	O	O	-
+7	gjeografisë	O	O	-
+8	nëpër	O	O	-
+9	universitetet	O	O	-
+10	evropiane	O	O	-
+11	.	O	O	-
+
+# sent_id = albner-test-0242
+# text = Nëntori , brymësi , britmi i tretë , vjeshta e tretë ose shëmëhilli është muaji i njëmbëdhjetë në Kalendarin Gregorian .
+1	Nëntori	O	B-MISC	-
+2	,	O	O	-
+3	brymësi	O	B-MISC	-
+4	,	O	O	-
+5	britmi	O	B-MISC	-
+6	i	O	I-MISC	-
+7	tretë	O	I-MISC	-
+8	,	O	O	-
+9	vjeshta	O	B-MISC	-
+10	e	O	I-MISC	-
+11	tretë	O	I-MISC	-
+12	ose	O	O	-
+13	shëmëhilli	O	B-MISC	-
+14	është	O	O	-
+15	muaji	O	O	-
+16	i	O	O	-
+17	njëmbëdhjetë	O	O	-
+18	në	O	O	-
+19	Kalendarin	O	B-MISC	-
+20	Gregorian	O	I-MISC	-
+21	.	O	O	-
+
+# sent_id = albner-test-0243
+# text = U lind në fshatin Ljarje të Krajës në sundimin e Perandorisë Osmane , trevë shqiptare ende sot në Malin e Zi .
+1	U	O	O	-
+2	lind	O	O	-
+3	në	O	O	-
+4	fshatin	O	O	-
+5	Ljarje	B-LOC	B-LOC	both
+6	të	O	O	-
+7	Krajës	B-LOC	B-LOC	both
+8	në	O	O	-
+9	sundimin	O	O	-
+10	e	O	O	-
+11	Perandorisë	B-LOC	B-MISC	both
+12	Osmane	I-LOC	I-MISC	both
+13	,	O	O	-
+14	trevë	O	O	-
+15	shqiptare	O	B-MISC	-
+16	ende	O	O	-
+17	sot	O	O	-
+18	në	O	O	-
+19	Malin	B-LOC	B-LOC	both
+20	e	I-LOC	I-LOC	both
+21	Zi	I-LOC	I-LOC	both
+22	.	O	O	-
+
+# sent_id = albner-test-0244
+# text = Nënë Tereza u admirua gjerësisht nga shumë njerëz për veprat e saj bamirëse .
+1	Nënë	O	B-PER	-
+2	Tereza	B-PER	I-PER	both
+3	u	O	O	-
+4	admirua	O	O	-
+5	gjerësisht	O	O	-
+6	nga	O	O	-
+7	shumë	O	O	-
+8	njerëz	O	O	-
+9	për	O	O	-
+10	veprat	O	O	-
+11	e	O	O	-
+12	saj	O	O	-
+13	bamirëse	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0245
+# text = Ushtria përbëhet nga 150 ushtarë dhe një marinë prej 25 ushtarësh ( 2 barka të shpejta ) .
+1	Ushtria	O	O	-
+2	përbëhet	O	O	-
+3	nga	O	O	-
+4	150	O	O	-
+5	ushtarë	O	O	-
+6	dhe	O	O	-
+7	një	O	O	-
+8	marinë	O	O	-
+9	prej	O	O	-
+10	25	O	O	-
+11	ushtarësh	O	O	-
+12	(	O	O	-
+13	2	O	O	-
+14	barka	O	O	-
+15	të	O	O	-
+16	shpejta	O	O	-
+17	)	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0246
+# text = Përfundimisht Tirana u shpall kryeqytet i Shqipërsisë në vitin 1925 nga Asambleja Kushtetuese .
+1	Përfundimisht	O	O	-
+2	Tirana	B-LOC	B-LOC	both
+3	u	O	O	-
+4	shpall	O	O	-
+5	kryeqytet	O	B-MISC	-
+6	i	O	I-MISC	-
+7	Shqipërsisë	B-LOC	I-MISC	both
+8	në	O	O	-
+9	vitin	O	O	-
+10	1925	O	O	-
+11	nga	O	O	-
+12	Asambleja	B-ORG	B-ORG	both
+13	Kushtetuese	I-ORG	I-ORG	both
+14	.	O	O	-
+
+# sent_id = albner-test-0247
+# text = U shqua si prijës ushtarak me kontribut në mbrojtjen e Plavës dhe Gucisë .
+1	U	O	O	-
+2	shqua	O	O	-
+3	si	O	O	-
+4	prijës	O	O	-
+5	ushtarak	O	O	-
+6	me	O	O	-
+7	kontribut	O	O	-
+8	në	O	O	-
+9	mbrojtjen	O	O	-
+10	e	O	O	-
+11	Plavës	B-LOC	B-LOC	both
+12	dhe	O	O	-
+13	Gucisë	B-LOC	B-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0248
+# text = Pasi vrau një turk të pasur vendas , u shpërngul në Pejë dhe jetoi me Haxhi Zekën .
+1	Pasi	O	O	-
+2	vrau	O	O	-
+3	një	O	O	-
+4	turk	O	B-MISC	-
+5	të	O	O	-
+6	pasur	O	O	-
+7	vendas	O	O	-
+8	,	O	O	-
+9	u	O	O	-
+10	shpërngul	O	O	-
+11	në	O	O	-
+12	Pejë	B-LOC	B-LOC	both
+13	dhe	O	O	-
+14	jetoi	O	O	-
+15	me	O	O	-
+16	Haxhi	O	B-PER	-
+17	Zekën	B-PER	I-PER	megi
+18	.	O	O	-
+
+# sent_id = albner-test-0249
+# text = U shqua si personalitet politik qysh më 1877 , sapo u duk se Kriza Lindore po rrezikonte trojet shqiptare .
+1	U	O	O	-
+2	shqua	O	O	-
+3	si	O	O	-
+4	personalitet	O	O	-
+5	politik	O	O	-
+6	qysh	O	O	-
+7	më	O	O	-
+8	1877	O	O	-
+9	,	O	O	-
+10	sapo	O	O	-
+11	u	O	O	-
+12	duk	O	O	-
+13	se	O	O	-
+14	Kriza	O	B-MISC	-
+15	Lindore	O	I-MISC	-
+16	po	O	O	-
+17	rrezikonte	O	O	-
+18	trojet	O	O	-
+19	shqiptare	O	B-MISC	-
+20	.	O	O	-
+
+# sent_id = albner-test-0250
+# text = Po atë vjeshtë kishte dorëzuar për botim romanin `` Koncerti '' .
+1	Po	O	O	-
+2	atë	O	O	-
+3	vjeshtë	O	O	-
+4	kishte	O	O	-
+5	dorëzuar	O	O	-
+6	për	O	O	-
+7	botim	O	O	-
+8	romanin	O	O	-
+9	``	O	O	-
+10	Koncerti	O	B-PER	-
+11	''	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0251
+# text = Vllahët kanë ruajtur zakonet dhe traditat e tyre .
+1	Vllahët	O	B-MISC	-
+2	kanë	O	O	-
+3	ruajtur	O	O	-
+4	zakonet	O	O	-
+5	dhe	O	O	-
+6	traditat	O	O	-
+7	e	O	O	-
+8	tyre	O	O	-
+9	.	O	O	-
+
+# sent_id = albner-test-0252
+# text = Gjergj Kastrioti ( 1405 – 17 janar 1468 ) , i njohur si Skënderbeu ishte një feudal dhe udhëheqës ushtarak arbër .
+1	Gjergj	B-PER	B-PER	both
+2	Kastrioti	I-PER	I-PER	both
+3	(	O	O	-
+4	1405	O	O	-
+5	–	O	O	-
+6	17	O	O	-
+7	janar	O	O	-
+8	1468	O	O	-
+9	)	O	O	-
+10	,	O	O	-
+11	i	O	O	-
+12	njohur	O	O	-
+13	si	O	O	-
+14	Skënderbeu	B-PER	O	both
+15	ishte	O	O	-
+16	një	O	O	-
+17	feudal	O	O	-
+18	dhe	O	O	-
+19	udhëheqës	O	O	-
+20	ushtarak	O	O	-
+21	arbër	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0253
+# text = Pushteti ekzekutiv ushtrohet nga presidenti dhe kryeministri , ku pushteti i presidentit është shumë i kufizuar .
+1	Pushteti	O	B-MISC	-
+2	ekzekutiv	O	I-MISC	-
+3	ushtrohet	O	O	-
+4	nga	O	O	-
+5	presidenti	O	B-MISC	-
+6	dhe	O	O	-
+7	kryeministri	O	B-MISC	-
+8	,	O	O	-
+9	ku	O	O	-
+10	pushteti	O	O	-
+11	i	O	O	-
+12	presidentit	O	B-MISC	-
+13	është	O	O	-
+14	shumë	O	O	-
+15	i	O	O	-
+16	kufizuar	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0254
+# text = Ajo vuri në dukje nëpërmjet këngëve popullore historike luftën shumëshekullore të popullit Shqiptar kundër sundimit osman .
+1	Ajo	O	O	-
+2	vuri	O	O	-
+3	në	O	O	-
+4	dukje	O	O	-
+5	nëpërmjet	O	O	-
+6	këngëve	O	O	-
+7	popullore	O	O	-
+8	historike	O	O	-
+9	luftën	O	O	-
+10	shumëshekullore	O	O	-
+11	të	O	O	-
+12	popullit	O	B-MISC	-
+13	Shqiptar	O	I-MISC	-
+14	kundër	O	O	-
+15	sundimit	O	B-MISC	-
+16	osman	O	I-MISC	-
+17	.	O	O	-
+
+# sent_id = albner-test-0255
+# text = Hipokrati hodhi idenë se problemet mendore janë të një natyre fizike dhe jo me prejardhje hyjnore .
+1	Hipokrati	B-PER	B-PER	both
+2	hodhi	O	O	-
+3	idenë	O	O	-
+4	se	O	O	-
+5	problemet	O	O	-
+6	mendore	O	O	-
+7	janë	O	O	-
+8	të	O	O	-
+9	një	O	O	-
+10	natyre	O	O	-
+11	fizike	O	O	-
+12	dhe	O	O	-
+13	jo	O	O	-
+14	me	O	O	-
+15	prejardhje	O	O	-
+16	hyjnore	O	O	-
+17	.	O	O	-
+
+# sent_id = albner-test-0256
+# text = U rishtyp disa herë në gjuhën italiane , frënge , polake dhe angleze .
+1	U	O	O	-
+2	rishtyp	O	O	-
+3	disa	O	O	-
+4	herë	O	O	-
+5	në	O	O	-
+6	gjuhën	O	O	-
+7	italiane	O	B-MISC	-
+8	,	O	O	-
+9	frënge	O	B-MISC	-
+10	,	O	O	-
+11	polake	O	B-MISC	-
+12	dhe	O	O	-
+13	angleze	O	B-MISC	-
+14	.	O	O	-
+
+# sent_id = albner-test-0257
+# text = Arkivoli u mbulua me flamurin e kuq me shqiponjën e zezë .
+1	Arkivoli	O	O	-
+2	u	O	O	-
+3	mbulua	O	O	-
+4	me	O	O	-
+5	flamurin	O	O	-
+6	e	O	O	-
+7	kuq	O	O	-
+8	me	O	O	-
+9	shqiponjën	O	O	-
+10	e	O	O	-
+11	zezë	O	O	-
+12	.	O	O	-
+
+# sent_id = albner-test-0258
+# text = Në një varg shkrimesh , Migjeni fshikulloi ashpër indiferentizmin e klasave të kamura ndaj vuajtjeve që hiqte populli .
+1	Në	O	O	-
+2	një	O	O	-
+3	varg	O	O	-
+4	shkrimesh	O	O	-
+5	,	O	O	-
+6	Migjeni	B-PER	B-PER	both
+7	fshikulloi	O	O	-
+8	ashpër	O	O	-
+9	indiferentizmin	O	O	-
+10	e	O	O	-
+11	klasave	O	O	-
+12	të	O	O	-
+13	kamura	O	O	-
+14	ndaj	O	O	-
+15	vuajtjeve	O	O	-
+16	që	O	O	-
+17	hiqte	O	O	-
+18	populli	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0259
+# text = Më 17 dhjetor 1981 kryeministri i Shqipërisë Mehmet Shehu u gjet i vdekur .
+1	Më	O	O	-
+2	17	O	O	-
+3	dhjetor	O	O	-
+4	1981	O	O	-
+5	kryeministri	O	O	-
+6	i	O	O	-
+7	Shqipërisë	B-LOC	B-LOC	both
+8	Mehmet	B-PER	B-PER	both
+9	Shehu	I-PER	I-PER	both
+10	u	O	O	-
+11	gjet	O	O	-
+12	i	O	O	-
+13	vdekur	O	O	-
+14	.	O	O	-
+
+# sent_id = albner-test-0260
+# text = Diplomatët austo-hungarezë i pohuan Esad Pashës se kompetencat që Europa i njihte Qeverisë së Vlorës përfshinin qeverisjen në gjithë Shqipërinë .
+1	Diplomatët	O	O	-
+2	austo-hungarezë	O	B-MISC	-
+3	i	O	O	-
+4	pohuan	O	O	-
+5	Esad	B-PER	B-PER	megi
+6	Pashës	O	I-PER	-
+7	se	O	O	-
+8	kompetencat	O	O	-
+9	që	O	O	-
+10	Europa	B-LOC	B-LOC	both
+11	i	O	O	-
+12	njihte	O	O	-
+13	Qeverisë	B-ORG	B-ORG	both
+14	së	I-ORG	I-ORG	both
+15	Vlorës	I-ORG	I-ORG	both
+16	përfshinin	O	O	-
+17	qeverisjen	O	O	-
+18	në	O	O	-
+19	gjithë	O	O	-
+20	Shqipërinë	B-LOC	B-LOC	both
+21	.	O	O	-
+
+# sent_id = albner-test-0261
+# text = Migjeni shkroi për malësorë që qëndronin në zgrip të jetës , të mjerë që nuk u kishte ecur në jetë dhe ishin flakur jashtë shoqërisë .
+1	Migjeni	B-PER	B-PER	both
+2	shkroi	O	O	-
+3	për	O	O	-
+4	malësorë	O	O	-
+5	që	O	O	-
+6	qëndronin	O	O	-
+7	në	O	O	-
+8	zgrip	O	O	-
+9	të	O	O	-
+10	jetës	O	O	-
+11	,	O	O	-
+12	të	O	O	-
+13	mjerë	O	O	-
+14	që	O	O	-
+15	nuk	O	O	-
+16	u	O	O	-
+17	kishte	O	O	-
+18	ecur	O	O	-
+19	në	O	O	-
+20	jetë	O	O	-
+21	dhe	O	O	-
+22	ishin	O	O	-
+23	flakur	O	O	-
+24	jashtë	O	O	-
+25	shoqërisë	O	O	-
+26	.	O	O	-
+
+# sent_id = albner-test-0262
+# text = Relievi i Andorrës është malor .
+1	Relievi	O	O	-
+2	i	O	O	-
+3	Andorrës	B-LOC	B-LOC	both
+4	është	O	O	-
+5	malor	O	O	-
+6	.	O	O	-
+
+# sent_id = albner-test-0263
+# text = Veprimtaria e tij nuk qe pjesë e dogmës nacionaliste .
+1	Veprimtaria	O	O	-
+2	e	O	O	-
+3	tij	O	O	-
+4	nuk	O	O	-
+5	qe	O	O	-
+6	pjesë	O	O	-
+7	e	O	O	-
+8	dogmës	O	O	-
+9	nacionaliste	O	O	-
+10	.	O	O	-
+
+# sent_id = albner-test-0264
+# text = Ky kuvend arriti ta pengonte lëshimin e Çamërisë në favor të Greqisë .
+1	Ky	O	O	-
+2	kuvend	O	B-ORG	-
+3	arriti	O	O	-
+4	ta	O	O	-
+5	pengonte	O	O	-
+6	lëshimin	O	O	-
+7	e	O	O	-
+8	Çamërisë	B-LOC	B-LOC	both
+9	në	O	O	-
+10	favor	O	O	-
+11	të	O	O	-
+12	Greqisë	B-LOC	B-LOC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0265
+# text = Qëndresa e tij mbajti në vendnumëro zgjërimin e Perandorisë Osmane .
+1	Qëndresa	O	O	-
+2	e	O	O	-
+3	tij	O	O	-
+4	mbajti	O	O	-
+5	në	O	O	-
+6	vendnumëro	O	O	-
+7	zgjërimin	O	O	-
+8	e	O	O	-
+9	Perandorisë	B-LOC	B-MISC	both
+10	Osmane	I-LOC	I-MISC	both
+11	.	O	O	-
+
+# sent_id = albner-test-0266
+# text = U shpall kërkesa për autonominë territoriale-administrative të mbarë Shqipërisë .
+1	U	O	O	-
+2	shpall	O	O	-
+3	kërkesa	O	O	-
+4	për	O	O	-
+5	autonominë	O	O	-
+6	territoriale-administrative	O	O	-
+7	të	O	O	-
+8	mbarë	O	O	-
+9	Shqipërisë	B-LOC	B-LOC	both
+10	.	O	O	-
+
+# sent_id = albner-test-0267
+# text = Në shkurt 1990 Kadareja kërkoi një takim me Ramiz Alinë ku i kërkoi të respektonte të drejtat e njeriut .
+1	Në	O	O	-
+2	shkurt	O	O	-
+3	1990	O	O	-
+4	Kadareja	B-PER	B-PER	both
+5	kërkoi	O	O	-
+6	një	O	O	-
+7	takim	O	O	-
+8	me	O	O	-
+9	Ramiz	B-PER	B-PER	both
+10	Alinë	I-PER	I-PER	both
+11	ku	O	O	-
+12	i	O	O	-
+13	kërkoi	O	O	-
+14	të	O	O	-
+15	respektonte	O	O	-
+16	të	O	O	-
+17	drejtat	O	O	-
+18	e	O	O	-
+19	njeriut	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0268
+# text = Kortezhi prihej nga dymbëdhjetë kurora që mbaheshin nga Djelmoshat e Vlorës , të shoqërisë me po këtë emër .
+1	Kortezhi	O	O	-
+2	prihej	O	O	-
+3	nga	O	O	-
+4	dymbëdhjetë	O	O	-
+5	kurora	O	O	-
+6	që	O	O	-
+7	mbaheshin	O	O	-
+8	nga	O	O	-
+9	Djelmoshat	B-ORG	B-ORG	both
+10	e	I-ORG	I-ORG	both
+11	Vlorës	I-ORG	I-ORG	both
+12	,	O	O	-
+13	të	O	O	-
+14	shoqërisë	O	O	-
+15	me	O	O	-
+16	po	O	O	-
+17	këtë	O	O	-
+18	emër	O	O	-
+19	.	O	O	-
+
+# sent_id = albner-test-0269
+# text = Ato postulojnë që energjia mund të shkëmbehet midis sistemeve fizike si nxehtësi ose punë .
+1	Ato	O	O	-
+2	postulojnë	O	O	-
+3	që	O	O	-
+4	energjia	O	O	-
+5	mund	O	O	-
+6	të	O	O	-
+7	shkëmbehet	O	O	-
+8	midis	O	O	-
+9	sistemeve	O	O	-
+10	fizike	O	O	-
+11	si	O	O	-
+12	nxehtësi	O	O	-
+13	ose	O	O	-
+14	punë	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0270
+# text = Dritëro Agolli gërshetoi natyrshëm vlerat tradicionale të poezisë me mënyra të reja të shprehjes poetike .
+1	Dritëro	B-PER	B-PER	both
+2	Agolli	I-PER	I-PER	both
+3	gërshetoi	O	O	-
+4	natyrshëm	O	O	-
+5	vlerat	O	O	-
+6	tradicionale	O	O	-
+7	të	O	O	-
+8	poezisë	O	O	-
+9	me	O	O	-
+10	mënyra	O	O	-
+11	të	O	O	-
+12	reja	O	O	-
+13	të	O	O	-
+14	shprehjes	O	O	-
+15	poetike	O	O	-
+16	.	O	O	-
+
+# sent_id = albner-test-0271
+# text = Pandehet se qëndroi në oborrin e Muratit II për afro tre vjet .
+1	Pandehet	O	O	-
+2	se	O	O	-
+3	qëndroi	O	O	-
+4	në	O	O	-
+5	oborrin	O	B-LOC	-
+6	e	O	O	-
+7	Muratit	B-PER	B-PER	both
+8	II	I-PER	I-PER	both
+9	për	O	O	-
+10	afro	O	O	-
+11	tre	O	O	-
+12	vjet	O	O	-
+13	.	O	O	-
+
+# sent_id = albner-test-0272
+# text = Shtiu në dorë Janinë dhe Porta e Lartë e emëroi vali pasi qe e zënë me telashe të tjera .
+1	Shtiu	O	O	-
+2	në	O	O	-
+3	dorë	O	O	-
+4	Janinë	B-LOC	B-LOC	both
+5	dhe	O	O	-
+6	Porta	B-ORG	B-ORG	both
+7	e	I-ORG	I-ORG	both
+8	Lartë	I-ORG	I-ORG	both
+9	e	O	O	-
+10	emëroi	O	O	-
+11	vali	O	O	-
+12	pasi	O	O	-
+13	qe	O	O	-
+14	e	O	O	-
+15	zënë	O	O	-
+16	me	O	O	-
+17	telashe	O	O	-
+18	të	O	O	-
+19	tjera	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0273
+# text = Ai kishte lindur në Prizren .
+1	Ai	O	O	-
+2	kishte	O	O	-
+3	lindur	O	O	-
+4	në	O	O	-
+5	Prizren	B-LOC	B-LOC	both
+6	.	O	O	-
+
+# sent_id = albner-test-0274
+# text = Meqenëse nuk pranoi ta dënonte veprimtarinë e Lidhjes , Dervish pasha e vari po atë ditë , para fshatit .
+1	Meqenëse	O	O	-
+2	nuk	O	O	-
+3	pranoi	O	O	-
+4	ta	O	O	-
+5	dënonte	O	O	-
+6	veprimtarinë	O	O	-
+7	e	O	O	-
+8	Lidhjes	B-ORG	B-ORG	both
+9	,	O	O	-
+10	Dervish	B-PER	B-PER	both
+11	pasha	O	I-PER	-
+12	e	O	O	-
+13	vari	O	O	-
+14	po	O	O	-
+15	atë	O	O	-
+16	ditë	O	O	-
+17	,	O	O	-
+18	para	O	O	-
+19	fshatit	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0275
+# text = Përpara varrimit flamurin e morën djemtë e Ismail Qemalit .
+1	Përpara	O	O	-
+2	varrimit	O	O	-
+3	flamurin	O	O	-
+4	e	O	O	-
+5	morën	O	O	-
+6	djemtë	O	O	-
+7	e	O	O	-
+8	Ismail	B-PER	B-PER	both
+9	Qemalit	I-PER	I-PER	both
+10	.	O	O	-
+
+# sent_id = albner-test-0276
+# text = Në Kajro , ku u vendos , punoi për një farë kohe si avokat .
+1	Në	O	O	-
+2	Kajro	B-LOC	B-LOC	both
+3	,	O	O	-
+4	ku	O	O	-
+5	u	O	O	-
+6	vendos	O	O	-
+7	,	O	O	-
+8	punoi	O	O	-
+9	për	O	O	-
+10	një	O	O	-
+11	farë	O	O	-
+12	kohe	O	O	-
+13	si	O	O	-
+14	avokat	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0277
+# text = Gjatë shekujve VII–XII Durrësi ishte skela kryesore në perëndim të Perandorisë Bizantine .
+1	Gjatë	O	O	-
+2	shekujve	O	B-MISC	-
+3	VII–XII	O	I-MISC	-
+4	Durrësi	B-LOC	B-LOC	both
+5	ishte	O	O	-
+6	skela	O	O	-
+7	kryesore	O	O	-
+8	në	O	O	-
+9	perëndim	O	B-LOC	-
+10	të	O	I-LOC	-
+11	Perandorisë	B-LOC	B-MISC	both
+12	Bizantine	I-LOC	I-MISC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0278
+# text = Ajo pati një goditje në zemër në Romë në 1983 ndërsa ajo ishte duke vizituar Papën .
+1	Ajo	O	O	-
+2	pati	O	O	-
+3	një	O	O	-
+4	goditje	O	O	-
+5	në	O	O	-
+6	zemër	O	O	-
+7	në	O	O	-
+8	Romë	B-LOC	B-LOC	both
+9	në	O	O	-
+10	1983	O	O	-
+11	ndërsa	O	O	-
+12	ajo	O	O	-
+13	ishte	O	O	-
+14	duke	O	O	-
+15	vizituar	O	O	-
+16	Papën	O	B-MISC	-
+17	.	O	O	-
+
+# sent_id = albner-test-0279
+# text = Bashkëpunimi me diplomacinë austro-hungareze , kolonia shqiptare në Rumani dhe ndihma rumune .
+1	Bashkëpunimi	O	O	-
+2	me	O	O	-
+3	diplomacinë	O	O	-
+4	austro-hungareze	O	B-MISC	-
+5	,	O	O	-
+6	kolonia	O	B-ORG	-
+7	shqiptare	O	I-ORG	-
+8	në	O	I-ORG	-
+9	Rumani	B-LOC	I-ORG	both
+10	dhe	O	O	-
+11	ndihma	O	O	-
+12	rumune	O	B-MISC	-
+13	.	O	O	-
+
+# sent_id = albner-test-0280
+# text = Kalendari Gregorian ose kalendari i ri , është kalendari që përdoret në botën perëndimore .
+1	Kalendari	O	B-MISC	-
+2	Gregorian	O	I-MISC	-
+3	ose	O	O	-
+4	kalendari	O	O	-
+5	i	O	O	-
+6	ri	O	O	-
+7	,	O	O	-
+8	është	O	O	-
+9	kalendari	O	O	-
+10	që	O	O	-
+11	përdoret	O	O	-
+12	në	O	O	-
+13	botën	O	O	-
+14	perëndimore	O	O	-
+15	.	O	O	-
+
+# sent_id = albner-test-0281
+# text = Frejzer thekson së magjia ishte një formë e bindjes parafetare , me veti të mbinatyrshme e të pakuptueshme të sendeve e dukurive të natyrës e të gjallesave .
+1	Frejzer	B-PER	B-PER	both
+2	thekson	O	O	-
+3	së	O	O	-
+4	magjia	O	O	-
+5	ishte	O	O	-
+6	një	O	O	-
+7	formë	O	O	-
+8	e	O	O	-
+9	bindjes	O	O	-
+10	parafetare	O	O	-
+11	,	O	O	-
+12	me	O	O	-
+13	veti	O	O	-
+14	të	O	O	-
+15	mbinatyrshme	O	O	-
+16	e	O	O	-
+17	të	O	O	-
+18	pakuptueshme	O	O	-
+19	të	O	O	-
+20	sendeve	O	O	-
+21	e	O	O	-
+22	dukurive	O	O	-
+23	të	O	O	-
+24	natyrës	O	O	-
+25	e	O	O	-
+26	të	O	O	-
+27	gjallesave	O	O	-
+28	.	O	O	-
+
+# sent_id = albner-test-0282
+# text = Fizika mbeti burimi i vetëm formal i shkencës deri kur Galileo Galilei filloi të eksperimentonte për të provuar vërtetësinë e pohimeve .
+1	Fizika	O	O	-
+2	mbeti	O	O	-
+3	burimi	O	O	-
+4	i	O	O	-
+5	vetëm	O	O	-
+6	formal	O	O	-
+7	i	O	O	-
+8	shkencës	O	O	-
+9	deri	O	O	-
+10	kur	O	O	-
+11	Galileo	B-PER	B-PER	both
+12	Galilei	I-PER	I-PER	both
+13	filloi	O	O	-
+14	të	O	O	-
+15	eksperimentonte	O	O	-
+16	për	O	O	-
+17	të	O	O	-
+18	provuar	O	O	-
+19	vërtetësinë	O	O	-
+20	e	O	O	-
+21	pohimeve	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0283
+# text = Ai vazhdoi studimet e tij në Fakultetin e Arteve në Shën Petersburg .
+1	Ai	O	O	-
+2	vazhdoi	O	O	-
+3	studimet	O	O	-
+4	e	O	O	-
+5	tij	O	O	-
+6	në	O	O	-
+7	Fakultetin	B-ORG	B-ORG	both
+8	e	I-ORG	I-ORG	both
+9	Arteve	I-ORG	I-ORG	both
+10	në	O	O	-
+11	Shën	B-LOC	B-LOC	both
+12	Petersburg	I-LOC	I-LOC	both
+13	.	O	O	-
+
+# sent_id = albner-test-0284
+# text = Bregdeti i Adriatikut shtrihet nga gryka e Bunës deri në Kepin e Gjuhëzes .
+1	Bregdeti	O	B-LOC	-
+2	i	O	I-LOC	-
+3	Adriatikut	B-LOC	I-LOC	both
+4	shtrihet	O	O	-
+5	nga	O	O	-
+6	gryka	O	B-LOC	-
+7	e	O	I-LOC	-
+8	Bunës	B-LOC	I-LOC	both
+9	deri	O	O	-
+10	në	O	O	-
+11	Kepin	B-LOC	B-LOC	both
+12	e	I-LOC	I-LOC	both
+13	Gjuhëzes	I-LOC	I-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0285
+# text = Skënderbeu u ngrit sipas gradave , duke kulminuar në emërimin si sanxhakbej i Sanxhakut të Dibrës në vitin 1440 .
+1	Skënderbeu	B-PER	B-PER	both
+2	u	O	O	-
+3	ngrit	O	O	-
+4	sipas	O	O	-
+5	gradave	O	O	-
+6	,	O	O	-
+7	duke	O	O	-
+8	kulminuar	O	O	-
+9	në	O	O	-
+10	emërimin	O	O	-
+11	si	O	O	-
+12	sanxhakbej	O	O	-
+13	i	O	O	-
+14	Sanxhakut	O	B-LOC	-
+15	të	O	I-LOC	-
+16	Dibrës	B-LOC	I-LOC	both
+17	në	O	O	-
+18	vitin	O	O	-
+19	1440	O	O	-
+20	.	O	O	-
+
+# sent_id = albner-test-0286
+# text = Më 1849 Jeronimi u emërua profesor i arbërishtes në Shën Adrian .
+1	Më	O	O	-
+2	1849	O	O	-
+3	Jeronimi	B-PER	B-PER	both
+4	u	O	O	-
+5	emërua	O	O	-
+6	profesor	O	B-MISC	-
+7	i	O	I-MISC	-
+8	arbërishtes	O	I-MISC	-
+9	në	O	O	-
+10	Shën	B-ORG	B-LOC	both
+11	Adrian	I-ORG	I-LOC	both
+12	.	O	O	-
+
+# sent_id = albner-test-0287
+# text = Muslimanët në krye me profetin e tyre arritën të krijojnë një perandori që shtrihej nga Spanja deri në Indi .
+1	Muslimanët	O	B-MISC	-
+2	në	O	O	-
+3	krye	O	O	-
+4	me	O	O	-
+5	profetin	O	O	-
+6	e	O	O	-
+7	tyre	O	O	-
+8	arritën	O	O	-
+9	të	O	O	-
+10	krijojnë	O	O	-
+11	një	O	O	-
+12	perandori	O	O	-
+13	që	O	O	-
+14	shtrihej	O	O	-
+15	nga	O	O	-
+16	Spanja	B-LOC	B-LOC	both
+17	deri	O	O	-
+18	në	O	O	-
+19	Indi	B-LOC	B-LOC	both
+20	.	O	O	-
+
+# sent_id = albner-test-0288
+# text = Pa humbur kohë hyri në bisedime me zotërit arbër dhe me ndihmën e tyre çliroi edhe një varg kështjellash tjera .
+1	Pa	O	O	-
+2	humbur	O	O	-
+3	kohë	O	O	-
+4	hyri	O	O	-
+5	në	O	O	-
+6	bisedime	O	O	-
+7	me	O	O	-
+8	zotërit	O	O	-
+9	arbër	O	B-MISC	-
+10	dhe	O	O	-
+11	me	O	O	-
+12	ndihmën	O	O	-
+13	e	O	O	-
+14	tyre	O	O	-
+15	çliroi	O	O	-
+16	edhe	O	O	-
+17	një	O	O	-
+18	varg	O	O	-
+19	kështjellash	O	O	-
+20	tjera	O	O	-
+21	.	O	O	-
+
+# sent_id = albner-test-0289
+# text = Gjatë shekullit të XIX nga shumë kërkime të kryera në Francë , Afrikë dhe Australi , është arritur në përfundim se në tempujt parahistorike , zhvilloheshin ceremoni dhe rituale të cilat përfshinin aktivitet fizik nga ana e pjesëmarrësve .
+1	Gjatë	O	O	-
+2	shekullit	O	B-MISC	-
+3	të	O	I-MISC	-
+4	XIX	O	I-MISC	-
+5	nga	O	O	-
+6	shumë	O	O	-
+7	kërkime	O	O	-
+8	të	O	O	-
+9	kryera	O	O	-
+10	në	O	O	-
+11	Francë	B-LOC	B-LOC	both
+12	,	O	O	-
+13	Afrikë	B-LOC	B-LOC	both
+14	dhe	O	O	-
+15	Australi	B-LOC	B-LOC	both
+16	,	O	O	-
+17	është	O	O	-
+18	arritur	O	O	-
+19	në	O	O	-
+20	përfundim	O	O	-
+21	se	O	O	-
+22	në	O	O	-
+23	tempujt	O	O	-
+24	parahistorike	O	B-MISC	-
+25	,	O	O	-
+26	zhvilloheshin	O	O	-
+27	ceremoni	O	O	-
+28	dhe	O	O	-
+29	rituale	O	O	-
+30	të	O	O	-
+31	cilat	O	O	-
+32	përfshinin	O	O	-
+33	aktivitet	O	O	-
+34	fizik	O	O	-
+35	nga	O	O	-
+36	ana	O	O	-
+37	e	O	O	-
+38	pjesëmarrësve	O	O	-
+39	.	O	O	-
+
+# sent_id = albner-test-0290
+# text = Zhvillimet në fizikë janë të lidhura ngushtë me sektorin teknologjik , si dhe kanë ndikime shumë të thellë në shkencat e tjera , përfshirë matematikën dhe filozofinë .
+1	Zhvillimet	O	O	-
+2	në	O	O	-
+3	fizikë	O	O	-
+4	janë	O	O	-
+5	të	O	O	-
+6	lidhura	O	O	-
+7	ngushtë	O	O	-
+8	me	O	O	-
+9	sektorin	O	O	-
+10	teknologjik	O	O	-
+11	,	O	O	-
+12	si	O	O	-
+13	dhe	O	O	-
+14	kanë	O	O	-
+15	ndikime	O	O	-
+16	shumë	O	O	-
+17	të	O	O	-
+18	thellë	O	O	-
+19	në	O	O	-
+20	shkencat	O	O	-
+21	e	O	O	-
+22	tjera	O	O	-
+23	,	O	O	-
+24	përfshirë	O	O	-
+25	matematikën	O	O	-
+26	dhe	O	O	-
+27	filozofinë	O	O	-
+28	.	O	O	-
+
+# sent_id = albner-test-0291
+# text = U lind më 11 prill 1872 në Drenovë , 5 km larg Korçës .
+1	U	O	O	-
+2	lind	O	O	-
+3	më	O	O	-
+4	11	O	O	-
+5	prill	O	O	-
+6	1872	O	O	-
+7	në	O	O	-
+8	Drenovë	B-LOC	B-LOC	both
+9	,	O	O	-
+10	5	O	O	-
+11	km	O	O	-
+12	larg	O	O	-
+13	Korçës	B-LOC	B-LOC	both
+14	.	O	O	-
+
+# sent_id = albner-test-0292
+# text = Gjergj Kastrioti ishte djali më i vogël i Gjon Kastriotit dhe i princeshës Vojsava .
+1	Gjergj	B-PER	B-PER	both
+2	Kastrioti	I-PER	I-PER	both
+3	ishte	O	O	-
+4	djali	O	O	-
+5	më	O	O	-
+6	i	O	O	-
+7	vogël	O	O	-
+8	i	O	O	-
+9	Gjon	B-PER	B-PER	both
+10	Kastriotit	I-PER	I-PER	both
+11	dhe	O	O	-
+12	i	O	O	-
+13	princeshës	O	B-MISC	-
+14	Vojsava	B-PER	B-PER	both
+15	.	O	O	-
+
+# sent_id = albner-test-0293
+# text = Prozat e Agollit janë sa të çuditshëm aq dhe të zakonshëm , sa tragjikë aq edhe komikë , sa të thjeshtë aq edhe madhështorë .
+1	Prozat	O	O	-
+2	e	O	O	-
+3	Agollit	B-PER	B-PER	both
+4	janë	O	O	-
+5	sa	O	O	-
+6	të	O	O	-
+7	çuditshëm	O	O	-
+8	aq	O	O	-
+9	dhe	O	O	-
+10	të	O	O	-
+11	zakonshëm	O	O	-
+12	,	O	O	-
+13	sa	O	O	-
+14	tragjikë	O	O	-
+15	aq	O	O	-
+16	edhe	O	O	-
+17	komikë	O	O	-
+18	,	O	O	-
+19	sa	O	O	-
+20	të	O	O	-
+21	thjeshtë	O	O	-
+22	aq	O	O	-
+23	edhe	O	O	-
+24	madhështorë	O	O	-
+25	.	O	O	-
+
+# sent_id = albner-test-0294
+# text = Qe mik i Jani Vretos .
+1	Qe	O	O	-
+2	mik	O	O	-
+3	i	O	O	-
+4	Jani	B-PER	B-PER	both
+5	Vretos	I-PER	I-PER	both
+6	.	O	O	-
+
+# sent_id = albner-test-0295
+# text = Sulejman Vokshi ( 1815 – 1890 ) ishte komandant ushtarak shqiptar dhe udhëheqës i Lidhjes së Prizrenit .
+1	Sulejman	B-PER	B-PER	both
+2	Vokshi	I-PER	I-PER	both
+3	(	O	O	-
+4	1815	O	O	-
+5	–	O	O	-
+6	1890	O	O	-
+7	)	O	O	-
+8	ishte	O	O	-
+9	komandant	O	O	-
+10	ushtarak	O	O	-
+11	shqiptar	O	B-MISC	-
+12	dhe	O	O	-
+13	udhëheqës	O	O	-
+14	i	O	O	-
+15	Lidhjes	B-ORG	B-ORG	both
+16	së	I-ORG	I-ORG	both
+17	Prizrenit	I-ORG	I-ORG	both
+18	.	O	O	-
+
+# sent_id = albner-test-0296
+# text = Përfundoi përkthimin e Dhjatës së Re në të dy dialektet e shqipes .
+1	Përfundoi	O	O	-
+2	përkthimin	O	O	-
+3	e	O	O	-
+4	Dhjatës	O	B-MISC	-
+5	së	O	I-MISC	-
+6	Re	O	I-MISC	-
+7	në	O	O	-
+8	të	O	O	-
+9	dy	O	O	-
+10	dialektet	O	O	-
+11	e	O	O	-
+12	shqipes	O	B-MISC	-
+13	.	O	O	-
+
+# sent_id = albner-test-0297
+# text = Zhvillimet në mekanikë motivuan dhe ndihmuan në zhvillimin e analizës matematike , kimisë kuantike , dhe përdorimit të pajisjeve eksperimentale si mikroskopi elektronik në mikrobiologji .
+1	Zhvillimet	O	O	-
+2	në	O	O	-
+3	mekanikë	O	O	-
+4	motivuan	O	O	-
+5	dhe	O	O	-
+6	ndihmuan	O	O	-
+7	në	O	O	-
+8	zhvillimin	O	O	-
+9	e	O	O	-
+10	analizës	O	O	-
+11	matematike	O	O	-
+12	,	O	O	-
+13	kimisë	O	O	-
+14	kuantike	O	O	-
+15	,	O	O	-
+16	dhe	O	O	-
+17	përdorimit	O	O	-
+18	të	O	O	-
+19	pajisjeve	O	O	-
+20	eksperimentale	O	O	-
+21	si	O	O	-
+22	mikroskopi	O	O	-
+23	elektronik	O	O	-
+24	në	O	O	-
+25	mikrobiologji	O	O	-
+26	.	O	O	-
+
+# sent_id = albner-test-0298
+# text = Ndër to përmenden si gramatika gjuhe , tekste divulgative shkencore e arsimore , përkthime dhe krijime origjinale .
+1	Ndër	O	O	-
+2	to	O	O	-
+3	përmenden	O	O	-
+4	si	O	O	-
+5	gramatika	O	O	-
+6	gjuhe	O	O	-
+7	,	O	O	-
+8	tekste	O	O	-
+9	divulgative	O	O	-
+10	shkencore	O	O	-
+11	e	O	O	-
+12	arsimore	O	O	-
+13	,	O	O	-
+14	përkthime	O	O	-
+15	dhe	O	O	-
+16	krijime	O	O	-
+17	origjinale	O	O	-
+18	.	O	O	-
+
+# sent_id = albner-test-0299
+# text = Vepra themelore e Kristoforidhit , fryt i një punë njëzetvjeçare , është `` Fjalori i gjuhës shqipe '' me 11675 leksema .
+1	Vepra	O	O	-
+2	themelore	O	O	-
+3	e	O	O	-
+4	Kristoforidhit	B-PER	B-PER	both
+5	,	O	O	-
+6	fryt	O	O	-
+7	i	O	O	-
+8	një	O	O	-
+9	punë	O	O	-
+10	njëzetvjeçare	O	O	-
+11	,	O	O	-
+12	është	O	O	-
+13	``	O	O	-
+14	Fjalori	O	O	-
+15	i	O	O	-
+16	gjuhës	O	B-MISC	-
+17	shqipe	O	I-MISC	-
+18	''	O	O	-
+19	me	O	O	-
+20	11675	O	O	-
+21	leksema	O	O	-
+22	.	O	O	-
+
+# sent_id = albner-test-0300
+# text = Termodinamika studion efektet e ndryshimit të temperaturës , shtypjes , dhe vëllimit në një sistem fizik në një shkallë makroskopike , si dhe transferimin e energjisë si nxehtësia .
+1	Termodinamika	O	O	-
+2	studion	O	O	-
+3	efektet	O	O	-
+4	e	O	O	-
+5	ndryshimit	O	O	-
+6	të	O	O	-
+7	temperaturës	O	O	-
+8	,	O	O	-
+9	shtypjes	O	O	-
+10	,	O	O	-
+11	dhe	O	O	-
+12	vëllimit	O	O	-
+13	në	O	O	-
+14	një	O	O	-
+15	sistem	O	O	-
+16	fizik	O	O	-
+17	në	O	O	-
+18	një	O	O	-
+19	shkallë	O	O	-
+20	makroskopike	O	O	-
+21	,	O	O	-
+22	si	O	O	-
+23	dhe	O	O	-
+24	transferimin	O	O	-
+25	e	O	O	-
+26	energjisë	O	O	-
+27	si	O	O	-
+28	nxehtësia	O	O	-
+29	.	O	O	-
+
