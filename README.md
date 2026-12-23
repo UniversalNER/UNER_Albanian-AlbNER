@@ -23,7 +23,7 @@ label was set afterwards to follow the written rules (adjudication of the test s
 consistency pass on the training set).
 The annotator ids are `megi` (Megi Nuhaj) and `alex` (Alex Thomo).
 
-Labels: PER, ORG, LOC, as in all UNER data. The type OTH, used while annotating
+Labels: PER, ORG, LOC, the UNER entity types. The type OTH, used while annotating
 (nationalities, languages, named events), is removed from the released files.
 
 ## Source and changes
@@ -33,10 +33,10 @@ The sentences and the original labels (fourth column) are from AlbNER (Çano, 20
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original labels use the
 CoNLL-2003 scheme (PER, ORG, LOC, MISC) and are kept for comparison.
 
-Before relabelling, five format defects in the released files were fixed and every change
-logged (`CLEANUP_LOG.md`): one token with two labels, two duplicate training sentences
+Before relabelling, five kinds of format defects in the released files were fixed and every
+change logged (`CLEANUP_LOG.md`): one token with two labels, two duplicate training sentences
 (removed, so train has 498 sentences instead of 500), four words with punctuation attached,
-and two I- labels without a preceding B-. The text of the sentences was not changed. The
+two I- labels without a preceding B-, and stray spaces at the ends of lines. The text of the sentences was not changed. The
 original split is kept.
 
 ## Annotation
